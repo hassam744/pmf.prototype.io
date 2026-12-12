@@ -123,3 +123,4 @@ The web app needs only `api/`, `core/`, `web/`, `config.py` and `db.py`. The ing
    - Network Access → add `0.0.0.0/0`, because free hosts have no fixed IP. The read-only user limits what that exposes.
 3. **Render (free):** New → Blueprint → choose the repo. `render.yaml` sets up everything. Enter `MONGODB_USERNAME` and `MONGODB_PASSWORD` (the read-only user) when prompted. The app is served at `https://<name>.onrender.com`.
 4. **Other options:** the `Dockerfile` works on Koyeb or Hugging Face Spaces (Docker Space). The `Procfile` works on Railway-style hosts.
+# pmf_prototype.io
