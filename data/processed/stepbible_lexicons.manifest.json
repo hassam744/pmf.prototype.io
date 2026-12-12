@@ -1,0 +1,17 @@
+{
+  "source": "stepbible_lexicons",
+  "source_info": {
+    "name": "STEPBible lexicons: TBESH (abridged BDB), TBESG (abridged Abbott-Smith), TFLSJ (Liddell-Scott-Jones)",
+    "type": "dataset",
+    "url": "https://github.com/STEPBible/STEPBible-Data",
+    "license": "CC BY 4.0 – STEPBible.org / Tyndale House, Cambridge"
+  },
+  "source_version": "STEPBible-Data git 5de0a47",
+  "extracted_at": "2026-12-11T23:15:41Z",
+  "counts": {
+    "word_knowledge_base": 31038
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "file_sha256": "6197f21056c8ff90db21b3fdebb66b117cdcf8f7221a2022c03ae01869a7b3b4"
+}

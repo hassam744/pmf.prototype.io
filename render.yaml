@@ -1,0 +1,20 @@
+# Render Blueprint: New + > Blueprint > pick this repo. Free plan, URL like https://ancient-word-research.onrender.com
+services:
+  - type: web
+    name: ancient-word-research
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-web.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT --proxy-headers
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: MONGODB_USERNAME
+        sync: false
+      - key: MONGODB_PASSWORD
+        sync: false
+      - key: MONGODB_CLUSTER
+        value: cluster0.kg9bwrw.mongodb.net
+      - key: MONGODB_DATABASE
+        value: ancient_word_research

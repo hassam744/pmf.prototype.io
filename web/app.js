@@ -1,0 +1,309 @@
+/* Ancient Word Research – prototype UI (no build step). */
+(() => {
+  "use strict";
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const LANG = { en: "English", hbo: "Hebrew", grc: "Greek" };
+  const SRC = { strongs: "Strong's", tbesh: "BDB (abridged)", tbesg: "Abbott-Smith (abridged)", tflsj: "LSJ", tflsj_extra: "LSJ",
+    vines: "Vine's", critical_lexicon: "Critical Lexicon", bullinger_nis: "Number in Scripture", alphabets: "Alphabet table" };
+  let lang = "auto";
+  const sigCache = new Map();
+
+  // ---------- helpers ----------
+  async function api(path) {
+    const r = await fetch(path);
+    if (!r.ok) {
+      let msg = r.statusText;
+      try { const j = await r.json(); msg = j.detail || j.error || msg; } catch (_) {}
+      throw new Error(msg);
+    }
+    return r.json();
+  }
+  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; setTimeout(() => (t.hidden = true), 4500); }
+  const loading = (txt) => `<div class="panel"><span class="spinner"></span>${esc(txt)}</div>`;
+  const dir = (l) => (l === "hbo" ? ' dir="rtl" lang="he"' : l === "grc" ? ' lang="grc"' : "");
+  const pageRef = (p, pdf) => (p ? `p. ${esc(p)}` : "") + (pdf ? ` <span class="muted">(PDF p. ${esc(pdf)})</span>` : "");
+  function statusPill(s) {
+    if (!s) return "";
+    if (s === "verified" || s === "source_stated" || s === "approved") return `<span class="pill ok">${esc(s.replace("_", " "))}</span>`;
+    return `<span class="pill warn">${esc(s.replace("_", " "))}</span>`;
+  }
+  function sourceCite(src) {
+    if (!src) return "";
+    const parts = [`<b>${esc(src.name || SRC[src.key] || src.key)}</b>`];
+    if (src.page) parts.push(pageRef(src.page, src.pdf_page));
+    if (src.entry_label) parts.push(`entry ${esc(src.entry_label)}`);
+    if (src.url) parts.push(`<a class="link" href="${esc(src.url)}" target="_blank" rel="noopener">source</a>`);
+    if (src.license) parts.push(`<span class="muted">${esc(src.license)}</span>`);
+    return parts.join(" · ");
+  }
+
+  // ---------- history (per-browser, optional) ----------
+  function getHistory() { try { return JSON.parse(localStorage.getItem("awr_history") || "[]"); } catch (_) { return []; } }
+  function pushHistory(q) {
+    try { const h = [q, ...getHistory().filter((x) => x !== q)].slice(0, 12); localStorage.setItem("awr_history", JSON.stringify(h)); } catch (_) {}
+    renderHistory();
+  }
+  function renderHistory() {
+    const h = getHistory();
+    $("#history").innerHTML = h.length ? `<span class="small muted">Recent:</span> ` + h.map((x) => `<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join("") : "";
+  }
+  $("#history").addEventListener("click", (e) => { const b = e.target.closest("button[data-q]"); if (b) { $("#q").value = b.dataset.q; runSearch(); } });
+
+  // ---------- tabs ----------
+  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x === t));
+    document.querySelectorAll(".view").forEach((v) => v.classList.toggle("active", v.id === "view-" + t.dataset.view));
+    if (t.dataset.view === "sources") loadSources();
+  }));
+  $("#lang-seg").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-lang]"); if (!b) return;
+    lang = b.dataset.lang; document.querySelectorAll("#lang-seg button").forEach((x) => x.classList.toggle("on", x === b));
+  });
+
+  // ---------- search ----------
+  $("#search-form").addEventListener("submit", (e) => { e.preventDefault(); runSearch(); });
+  async function runSearch() {
+    const q = $("#q").value.trim(); if (!q) return;
+    const out = $("#results"); out.innerHTML = loading("Searching the knowledge base…");
+    try {
+      const sys = $("#hsys").value;
+      const data = await api(`/api/search?q=${encodeURIComponent(q)}&lang=${lang}&system=${encodeURIComponent(sys)}`);
+      pushHistory(q);
+      history.replaceState(null, "", `?q=${encodeURIComponent(q)}&lang=${lang}`);
+      out.innerHTML = renderResults(data);
+    } catch (err) { out.innerHTML = ""; toast("Search failed: " + err.message); }
+  }
+
+  function renderResults(d) {
+    let h = "";
+    const groups = d.groups || [];
+    const heb = groups.filter((g) => g.language === "hbo"), grc = groups.filter((g) => g.language === "grc");
+    h += `<div class="panel overview">
+      <div><div class="kv">Searched word</div><div class="big"${dir(d.language)}>${esc(d.query)}</div>
+        <div class="meta"><span class="pill lang">${esc(LANG[d.detected_language] || "Unknown")} detected</span>
+        ${d.language !== d.detected_language ? `<span class="pill lang">searched as ${esc(LANG[d.language])}</span>` : ""}</div></div>
+      <div><div class="kv">English meaning(s) used for mapping <span class="pill app">App</span></div><div style="font:16px var(--grc)">${(d.english_terms || []).map((t) => `<button class="link" data-search="${esc(t)}" data-lang="en">${esc(t)}</button>`).join(", ") || "—"}</div>
+        ${d.other_english_renderings?.length ? `<div class="small muted" style="margin-top:4px">Other KJV renderings (click to search): ${d.other_english_renderings.map((t) => `<button class="link" data-search="${esc(t)}" data-lang="en">${esc(t)}</button>`).join(", ")}</div>` : ""}</div>
+      <div><div class="kv">Equivalents found</div>
+        <div class="kv"><b>${d.counts?.hebrew ?? 0}</b> Hebrew · <b>${d.counts?.greek ?? 0}</b> Greek</div>
+        <div class="kv"><b>${d.counts?.direct ?? 0}</b> direct · <b>${d.counts?.linked ?? 0}</b> linked via English</div></div>
+    </div>`;
+    (d.notices || []).forEach((n) => (h += `<div class="notice">${esc(n)}</div>`));
+    if (d.suggestion) h += `<div class="notice info">${esc(d.suggestion.message)} <button class="link" data-search="${esc(d.suggestion.lemma || "")}" data-lang="${esc(d.suggestion.language)}">Search it</button></div>`;
+    if (d.did_you_mean?.length) h += `<div class="notice info">Similar entries: ${d.did_you_mean.map((t) => `<button class="link" data-search="${esc(t)}" data-lang="en">${esc(t)}</button>`).join(", ")}</div>`;
+    const section = (title, list, l) => {
+      if (!list.length) return `<h2 class="section">${title} <span class="count">none found</span></h2>`;
+      const direct = list.filter((g) => g.match !== "linked_via_english"), linked = list.filter((g) => g.match === "linked_via_english");
+      let s = `<h2 class="section">${title} <span class="count">${list.length} word${list.length > 1 ? "s" : ""}, each shown separately</span></h2>`;
+      s += `<div class="cards">${direct.map(renderCard).join("")}</div>`;
+      if (linked.length) s += `<details class="linked-wrap" ${direct.length ? "" : "open"}><summary>${linked.length} ${LANG[l]} word(s) linked through a shared English rendering</summary>
+        <p class="small muted">These are not translations of your word. They share an English rendering (shown on each card) in the source dictionaries.</p>
+        <div class="cards">${linked.map(renderCard).join("")}</div></details>`;
+      return s;
+    };
+    h += section("Hebrew analysis", heb, "hbo");
+    h += section("Greek analysis", grc, "grc");
+    return h;
+  }
+
+  function renderCard(g, idx) {
+    const id = "c" + Math.random().toString(36).slice(2, 9);
+    const c = g.calculation;
+    const matchPill = g.match === "linked_via_english"
+      ? `<span class="pill app">linked via English “${esc(g.via_english)}”</span>`
+      : `<span class="pill ok">direct match</span>`;
+    let head = `<div class="card-head"><div>
+        <div class="lemma ${g.language}"${dir(g.language)}>${esc(g.lemma || "(spelling not verified)")}</div>
+        <div class="translit">${esc(g.transliteration || "")}</div>
+        <div class="meta"><span class="pill lang">${esc(g.language_name)}</span>
+          ${g.strongs ? `<span class="pill src">Strong's ${esc(g.strongs)}</span>` : ""} ${matchPill}
+          <span class="small muted">${esc((g.english_terms || []).slice(0, 8).join(", "))}</span></div></div>
+        ${c ? `<div class="total-badge"><div class="n">${esc(c.total)}</div><div class="lbl">${c.complete ? "total value" : "incomplete total"}</div></div>` : ""}
+      </div>`;
+    // sources
+    const tabs = g.entries.map((e, i) => `<button type="button" class="${i === 0 ? "on" : ""}" data-tab="${id}-${i}">${esc(SRC[e.source.key] || e.source.key)}${e.source.page ? " p." + esc(e.source.page) : ""}${e.entry_label && e.source.key === "vines" ? " " + esc(e.entry_label.split(",")[0]) : ""}</button>`).join("");
+    const panes = g.entries.map((e, i) => {
+      const sense = e.senses?.[0] || {};
+      return `<div class="entry" data-pane="${id}-${i}" ${i ? "hidden" : ""}>
+        ${e.headword ? `<div class="small muted">Headword: <b>${esc(e.headword)}</b>${e.part_of_speech ? " · " + esc(e.part_of_speech) : ""}</div>` : ""}
+        <div class="def">${esc(sense.definition || "")}</div>
+        ${sense.explanation ? `<div class="small" style="margin-top:6px"><b>Derivation / note:</b> ${esc(sense.explanation)}</div>` : ""}
+        ${sense.kjv_renderings ? `<div class="small" style="margin-top:4px"><b>KJV renderings:</b> ${esc(sense.kjv_renderings)}</div>` : ""}
+        ${sense.references?.length ? `<div class="refs">${esc(sense.references.slice(0, 30).join("; "))}${sense.references.length > 30 ? " …" : ""}</div>` : ""}
+        ${e.greek_as_printed_ocr ? `<div class="small muted">Greek as printed (OCR): <span lang="grc">${esc(e.greek_as_printed_ocr)}</span></div>` : ""}
+        ${e.lemma_provenance ? `<div class="small muted">Spelling: ${esc(e.lemma_provenance.note || "")}</div>` : ""}
+        <div class="cite"><span class="pill src">Source text</span> ${sourceCite(e.source)} ${statusPill(e.status)}</div>
+      </div>`;
+    }).join("");
+    let body = `<div class="card-body"><div><div class="srctabs">${tabs}</div>${panes}</div><div>${c ? renderCalc(c, g) : `<div class="notice">${esc(g.calculation_note || "No calculation.")}</div>`}</div></div>`;
+    const sig = c && c.complete ? `<div class="sig" id="${id}-sig"><button class="link" data-sig="${esc(c.total)}" data-target="${id}-sig">Show numerical significance of ${esc(c.total)} (Bullinger)</button></div>` : "";
+    const occ = g.strongs && g.bible_occurrences ? `<div class="sig" id="${id}-occ"><button class="link" data-occ="${esc(g.strongs)}" data-target="${id}-occ" data-skip="0">Bible occurrences of ${esc(g.strongs)} (${esc(g.bible_occurrences.toLocaleString())}) with each form's value</button></div>` : "";
+    return `<article class="card" data-card="${id}">${head}${body}${sig}${occ}</article>`;
+  }
+
+  function renderCalc(c, g) {
+    const rows = c.letters.map((l) => `<tr><td class="ch ${c.language}"${dir(c.language)}>${esc(l.char)}</td><td>${esc(l.name)}</td><td class="v">${esc(l.value)}</td></tr>`).join("");
+    const others = (c.other_characters || []);
+    const alts = (g?.calculation_alternatives || []).map((a) => `${esc(a.system_label)}: <b>${esc(a.total)}</b>`).join(" · ");
+    return `<div class="small muted">Letter-by-letter calculation <span class="pill app">App</span></div>
+      <table class="calc"><thead><tr><th>Letter</th><th>Name</th><th style="text-align:right">Value</th></tr></thead>
+      <tbody>${rows}<tr class="total"><td></td><td>Total</td><td class="v">${esc(c.total)}</td></tr></tbody></table>
+      <div class="sysline">System: ${esc(c.system_label)} · values from the stored alphabet table</div>
+      ${c.flags?.length ? `<div class="flags">${c.flags.map((f) => `<span class="pill warn">${esc(f.replaceAll("_", " "))}</span>`).join("")}</div>` : ""}
+      ${others.length ? `<details><summary>${others.length} non-counted character(s)</summary><div class="small">${others.map((o) => `${esc(o.kind)}: “${esc(o.char)}” ${esc(o.name || "")} – ${esc(o.note || "")}`).join("<br>")}</div></details>` : ""}
+      ${alts ? `<div class="alts">Other systems: ${alts}</div>` : ""}`;
+  }
+
+  // tab switching + significance + inline search links (event delegation)
+  document.addEventListener("click", async (e) => {
+    const t = e.target.closest("button[data-tab]");
+    if (t) {
+      const card = t.closest(".card, .panel"); const [cid] = t.dataset.tab.split(/-(?=\d+$)/);
+      card.querySelectorAll(".srctabs button").forEach((b) => b.classList.toggle("on", b === t));
+      card.querySelectorAll(".entry").forEach((p) => (p.hidden = p.dataset.pane !== t.dataset.tab));
+      return;
+    }
+    const o = e.target.closest("button[data-occ]");
+    if (o) { loadOccurrences(o.dataset.occ, $("#" + o.dataset.target), +o.dataset.skip || 0); return; }
+    const vr = e.target.closest("button[data-verse]");
+    if (vr) { loadVerse(vr.dataset.verse, vr.closest(".occ-row")); return; }
+    const s = e.target.closest("button[data-sig]");
+    if (s) { loadSignificance(+s.dataset.sig, $("#" + s.dataset.target)); return; }
+    const q = e.target.closest("[data-search]");
+    if (q) {
+      $("#q").value = q.dataset.search; lang = q.dataset.lang || "auto";
+      document.querySelectorAll("#lang-seg button").forEach((x) => x.classList.toggle("on", x.dataset.lang === lang));
+      document.querySelector('.tab[data-view="search"]').click(); runSearch(); return;
+    }
+    const n = e.target.closest("[data-number]");
+    if (n) { $("#num-q").value = n.dataset.number; document.querySelector('.tab[data-view="number"]').click(); runNumber(); return; }
+    const full = e.target.closest("button[data-full]");
+    if (full) {
+      const box = $("#" + full.dataset.box); box.innerHTML = loading("Loading chapter text…");
+      try {
+        const d = await api(`/api/number/${full.dataset.full}?full=true`);
+        box.innerHTML = `<div class="blocks">${(d.exact?.explanation_blocks || []).map((b) => `<div class="blk"><div class="pg">Printed p. ${esc(b.printed_page)} · PDF p. ${esc(b.pdf_page)}</div><div class="txt">${esc(b.text)}</div></div>`).join("")}</div>`;
+      } catch (err) { box.innerHTML = ""; toast(err.message); }
+    }
+  });
+
+  async function loadOccurrences(strongs, el, skip) {
+    const listId = el.id + "-list";
+    if (!skip) el.innerHTML = loading(`Loading occurrences of ${strongs}…`);
+    try {
+      const d = await api(`/api/occurrences/${encodeURIComponent(strongs)}?skip=${skip}&limit=50`);
+      const rows = d.rows.map((r) => `<div class="occ-row rel"><div class="head"><span><button class="link" data-verse="${esc(r.ref)}">${esc(r.ref)}</button>${r.alt_ref ? ` <span class="muted small">(Heb. ${esc(r.alt_ref)})</span>` : ""}
+          <span class="w"${dir(r.language)} style="font-size:20px;margin:0 8px">${esc(r.text)}</span> <span class="muted">${esc(r.transliteration || "")}</span> · ${esc(r.english || "")}</span>
+          <span>${esc(r.calc?.total ?? "")}</span></div><div class="small muted">${esc(r.grammar || "")}${r.editions ? " · editions: " + esc(r.editions) : ""}</div><div class="verse-box"></div></div>`).join("");
+      const more = d.skip + d.rows.length < d.total ? `<button class="link" data-occ="${esc(strongs)}" data-target="${el.id}" data-skip="${d.skip + d.rows.length}">Load more (${(d.total - d.skip - d.rows.length).toLocaleString()} left)</button>` : "";
+      if (!skip) {
+        el.innerHTML = `<h4>Occurrences of ${esc(strongs)} in the Hebrew OT / Greek NT · ${esc(d.total.toLocaleString())} <span class="pill src">Source text</span></h4>
+          <div class="small"><b>Forms as written, with their values</b> <span class="pill app">App</span>: ${d.forms.map((f) => `<span${dir(d.rows[0]?.language)} style="font-size:17px">${esc(f.text)}</span> = ${esc(f.total)} <span class="muted">(${esc(f.count)}×)</span>`).join(" · ")}</div>
+          <div id="${listId}">${rows}</div><div class="more">${more}</div>
+          <div class="small muted">${esc(d.source.name)} · ${esc(d.source.license)} · <a class="link" href="${esc(d.source.url)}" target="_blank" rel="noopener">source</a></div>`;
+      } else {
+        $("#" + listId).insertAdjacentHTML("beforeend", rows);
+        el.querySelector(".more").innerHTML = more;
+      }
+    } catch (err) { toast(err.message); }
+  }
+
+  async function loadVerse(ref, row) {
+    const box = row.querySelector(".verse-box");
+    if (box.innerHTML) { box.innerHTML = ""; return; }
+    box.innerHTML = '<span class="spinner"></span>';
+    try {
+      const v = await api(`/api/verse/${encodeURIComponent(ref)}`);
+      box.innerHTML = `<div class="quote" style="margin-top:6px;font-size:18px"${dir(v.language)}>${esc(v.text)}</div><div class="small muted">${esc(v.english_gloss)} <span class="pill src">word-by-word gloss</span></div>`;
+    } catch (err) { box.innerHTML = ""; toast(err.message); }
+  }
+
+  async function loadSignificance(n, el) {
+    el.innerHTML = loading(`Looking up ${n} in Number in Scripture…`);
+    try {
+      const d = sigCache.get(n) || await api(`/api/number/${n}`);
+      sigCache.set(n, d);
+      el.innerHTML = renderSignificance(d);
+    } catch (err) { el.innerHTML = ""; toast(err.message); }
+  }
+
+  function renderSignificance(d) {
+    const n = d.number; const boxId = "full" + Math.random().toString(36).slice(2, 8);
+    let h = `<h4>A · Exact match for ${esc(n)}</h4>`;
+    if (d.exact) {
+      const x = d.exact;
+      h += `<div class="exact"><div class="title">${esc(x.title)} <span class="pill src">Source text</span></div>
+        ${x.summary ? `<div class="summary">“${esc(x.summary.text)}” <span class="small muted">${pageRef(x.summary.printed_page, x.summary.pdf_page)}${x.summary.ocr_corrected ? " · OCR typo corrected (printed scan reads “" + esc(x.summary.ocr_text) + "”)" : ""}</span></div>` : ""}
+        <div class="quote">“${esc(x.excerpt)}”</div>
+        <div class="small muted">Chapter opening, Number in Scripture, pp. ${esc(x.page_range?.printed?.[0])}–${esc(x.page_range?.printed?.[1])} (PDF ${esc(x.page_range?.pdf?.[0])}–${esc(x.page_range?.pdf?.[1])}) · <a class="link" href="${esc(d.source?.url)}" target="_blank" rel="noopener">source</a></div>
+        ${x.themes?.length ? `<div class="small" style="margin-top:6px"><b>Section topics (running headers):</b> ${esc(x.themes.join(" · "))}</div>` : ""}
+        <button class="link small" data-full="${esc(n)}" data-box="${boxId}">Read the full chapter text (${esc(x.block_count)} page${x.block_count === 1 ? "" : "s"})</button>
+        <div id="${boxId}"></div></div>`;
+    } else {
+      h += `<div class="notice">No exact match: <i>Number in Scripture</i> has no chapter on ${esc(n)}. No meaning is generated.</div>`;
+    }
+    const stated = d.related.filter((r) => r.status !== "candidate"), cand = d.related.filter((r) => r.status === "candidate");
+    const relHtml = (r) => `<div class="rel ${r.status === "candidate" ? "cand" : ""}">
+        <div class="head"><span>${esc(r.relation_text)}${r.formula ? ` <span class="muted">(${esc(r.formula)})</span>` : ""}</span>${statusPill(r.status)}</div>
+        ${r.evidence_quote ? `<div class="quote small">“${esc(r.evidence_quote)}”</div>` : ""}
+        <div class="small muted">${esc(r.basis || "")} · ${pageRef(r.printed_page, r.pdf_page)}</div>
+        ${r.related_has_chapter ? `<div class="small" style="margin-top:4px">→ <button class="link" data-number="${esc(r.number)}">${esc(r.related_title || r.number)}</button>${r.related_summary ? ": “" + esc(r.related_summary) + "”" : r.related_excerpt ? ": “" + esc(r.related_excerpt) + "…”" : ""}</div>` : ""}
+      </div>`;
+    h += `<h4>B · Related numbers documented in the book</h4>`;
+    h += stated.length ? stated.map(relHtml).join("") : `<div class="small muted">No relation to another number is stated for ${esc(n)} in the extracted text.</div>`;
+    if (cand.length) h += `<details><summary>${cand.length} unreviewed candidate relation(s) found in the text</summary><p class="small muted">Arithmetic statements found inside the chapter. They have not been reviewed by a person yet.</p>${cand.map(relHtml).join("")}</details>`;
+    if (d.gematria_examples?.length) h += `<h4>Words Bullinger gives this value</h4>` + d.gematria_examples.map((g) => `<div class="rel"><div class="head"><span>“${esc(g.word_as_printed)}” = ${esc(g.value)}</span><span class="pill warn">OCR text</span></div><div class="quote small">…${esc(g.context)}…</div><div class="small muted">${pageRef(g.printed_page, g.pdf_page)}</div></div>`).join("");
+    if (d.mentions?.length) h += `<details><summary>${d.mentions.length} other mention(s) of ${esc(n)} in the book</summary>${d.mentions.map((m) => `<div class="rel"><div class="small"><b>${esc(n)} (${esc(m.formula)})</b> · ${pageRef(m.printed_page, m.pdf_page)}</div><div class="quote small">…${esc(m.context)}…</div></div>`).join("")}</details>`;
+    if (d.addenda?.length) h += `<details><summary>Addenda (additional illustrations)</summary>${d.addenda.map((a) => `<div class="rel"><div class="small muted">${pageRef(a.printed_page, a.pdf_page)}</div><div class="quote small">${esc(a.text)}</div></div>`).join("")}</details>`;
+    if (d.same_value_words?.length) h += `<details><summary>Other words with the value ${esc(n)} <span class="pill app">App</span></summary><div class="grid2 same">${d.same_value_words.map((w) => `<div><span class="w"${dir(w.language)}>${esc(w.lemma)}</span> <span class="muted">${esc(w.transliteration || "")} · ${esc(w.strongs)}</span><br><span class="small">${esc((w.english_terms || []).slice(0, 4).join(", "))}</span></div>`).join("")}</div></details>`;
+    if (d.ocr_note) h += `<p class="small muted">${esc(d.ocr_note)}</p>`;
+    return h;
+  }
+
+  // ---------- calculator ----------
+  $("#calc-form").addEventListener("submit", async (e) => {
+    e.preventDefault(); const w = $("#calc-q").value.trim(); if (!w) return;
+    const out = $("#calc-out"); out.innerHTML = loading("Calculating…");
+    try {
+      const d = await api(`/api/calculate?word=${encodeURIComponent(w)}`);
+      const sigId = "csig" + Date.now();
+      out.innerHTML = `<div class="panel" style="margin-top:16px"><div class="lemma ${d.result.language}"${dir(d.result.language)}>${esc(w)}</div>
+        <div class="card-body" style="grid-template-columns:1fr 1fr">${d.all_systems.map((r) => `<div>${renderCalc(r)}</div>`).join("")}</div>
+        ${d.result.complete ? `<div class="sig" id="${sigId}"><button class="link" data-sig="${esc(d.result.total)}" data-target="${sigId}">Show numerical significance of ${esc(d.result.total)}</button></div>` : ""}</div>`;
+    } catch (err) { out.innerHTML = ""; toast(err.message); }
+  });
+
+  // ---------- number lookup ----------
+  $("#num-form").addEventListener("submit", (e) => { e.preventDefault(); runNumber(); });
+  async function runNumber() {
+    const n = parseInt($("#num-q").value, 10); if (!n) return;
+    const out = $("#num-out"); out.innerHTML = loading("Looking up…");
+    try { const d = await api(`/api/number/${n}`); out.innerHTML = `<div class="panel sig" style="margin-top:16px">${renderSignificance(d)}</div>`; }
+    catch (err) { out.innerHTML = ""; toast(err.message); }
+  }
+
+  // ---------- sources ----------
+  async function loadSources() {
+    const out = $("#sources-out"); out.innerHTML = loading("Loading sources…");
+    try {
+      const list = await api("/api/sources");
+      out.innerHTML = list.map((s) => `<div class="panel"><h2 class="section" style="margin-top:0">${esc(s.info.name)}</h2>
+        <div class="kv">Type: <b>${esc(s.info.type)}</b> · Version: <b>${esc(s.version)}</b></div>
+        <div class="kv">Extracted: <b>${esc(s.extracted_at)}</b> · Records: <b>${esc(JSON.stringify(s.counts))}</b> · Extraction warnings: <b>${esc(s.warnings)}</b></div>
+        ${s.info.url ? `<div class="kv"><a class="link" href="${esc(s.info.url)}" target="_blank" rel="noopener">${esc(s.info.url)}</a></div>` : ""}
+        ${s.info.license ? `<div class="kv">Licence: ${esc(s.info.license)}</div>` : ""}
+        ${s.last_load ? `<div class="kv">Last load: <b>${esc(s.last_load.status)}</b> at ${esc(s.last_load.started_at)} · ${esc(JSON.stringify(s.last_load.counts))}</div>` : `<div class="kv">Not loaded into the database yet.</div>`}
+      </div>`).join("");
+    } catch (err) { out.innerHTML = ""; toast(err.message); }
+  }
+
+  // ---------- init ----------
+  renderHistory();
+  const params = new URLSearchParams(location.search);
+  if (params.get("q")) {
+    $("#q").value = params.get("q"); lang = params.get("lang") || "auto";
+    document.querySelectorAll("#lang-seg button").forEach((x) => x.classList.toggle("on", x.dataset.lang === lang));
+    runSearch();
+  }
+})();

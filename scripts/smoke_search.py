@@ -1,0 +1,127 @@
+"""Search smoke test against the live database (Atlas).
+
+    python scripts/smoke_search.py            # prints a table, writes data/review/search_smoke_report.md
+
+Runs English, Hebrew (pointed / unpointed / inflected), Greek (accented / unaccented),
+transliteration and nonsense inputs through the same SearchService the API uses, and
+checks known facts (letter totals, Strong's numbers, Bullinger look-ups).
+Exit code 1 if any check fails.
+"""
+from __future__ import annotations
+
+import sys
+import time
+import warnings
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+warnings.filterwarnings("ignore")
+
+from core.calc import Calculator  # noqa: E402
+from core.search import SearchService, occurrences  # noqa: E402
+from core.significance import SignificanceService  # noqa: E402
+from db import ALPHABET, get_db  # noqa: E402
+
+# (query, forced language or None, expectations)
+CASES = [
+    ("love", None, {"has": [("G25", 886), ("G26", 93), ("H157", 8)]}),
+    ("peace", None, {"has": [("G1515", 181), ("H7965", 376)]}),
+    ("God", None, {"has": [("H430", 86), ("G2316", 284)]}),
+    ("word", None, {"has": [("G3056", 373), ("H1697", 206)]}),
+    ("faith", None, {"has": [("G4102", 800)]}),
+    ("grace", None, {"has": [("G5485", 911), ("H2580", 58)]}),
+    ("light", None, {"has": [("G5457", 1500), ("H216", 207)]}),
+    ("spirit", None, {"has": [("G4151", 576), ("H7307", 214)]}),
+    ("truth", None, {"has": [("G225", 64), ("H571", 441)]}),
+    ("beginning", None, {"has": [("H7225", 911), ("G746", 709)]}),
+    ("abide", None, {"has": [("G3306", 895)]}),
+    ("loved", None, {"min_groups": 1}),                       # stem fallback
+    ("אהב", None, {"has": [("H157", 8)]}),                   # unpointed Hebrew
+    ("אָהַב", None, {"has": [("H157", 8)]}),                 # pointed Hebrew
+    ("שָׁלוֹם", None, {"has": [("H7965", 376)]}),
+    ("אֱלֹהִים", None, {"has": [("H430", 86)]}),
+    ("יהוה", None, {"has": [("H3068", 26)]}),
+    ("בְּרֵאשִׁית", None, {"has": [("H7225", 911)], "inflected": True}),   # prefixed form in Gen 1:1
+    ("ἀγάπη", None, {"has": [("G26", 93)]}),
+    ("αγαπη", None, {"has": [("G26", 93)]}),                 # unaccented
+    ("λόγος", None, {"has": [("G3056", 373)]}),
+    ("Ἰησοῦς", None, {"has": [("G2424", 888)]}),
+    ("Χριστός", None, {"has": [("G5547", 1480)]}),
+    ("πίστις", None, {"has": [("G4102", 800)]}),
+    ("ἠγάπησεν", None, {"has": [("G25", 886)], "inflected": True}),        # inflected form (John 3:16)
+    ("agape", None, {"suggestion": True}),
+    ("xyzzyq", None, {"empty": True}),
+]
+NUMBERS = [
+    (7, {"exact": True}), (14, {"exact": True, "related": [7]}), (13, {"exact": True, "related": [8]}),
+    (153, {"exact": True}), (666, {"exact": True}), (888, {"exact": False, "gematria": True}), (886, {"exact": False}),
+]
+
+
+def main() -> int:
+    db = get_db()
+    calc = Calculator(list(db[ALPHABET].find({})))
+    svc = SearchService(db, calc)
+    sig = SignificanceService(db)
+    lines = ["| Query | Lang | Hebrew | Greek | Top results (Strong's lemma = total) | ms | Check |",
+             "|---|---|---:|---:|---|---:|---|"]
+    failures = 0
+    for q, lang, exp in CASES:
+        t = time.time()
+        r = svc.search(q, lang)
+        ms = int((time.time() - t) * 1000)
+        got = {(g.get("strongs"), (g.get("calculation") or {}).get("total")) for g in r["groups"]}
+        problems = []
+        for strongs, total in exp.get("has", []):
+            if (strongs, total) not in got:
+                found = [x for x in got if x[0] == strongs]
+                problems.append(f"missing {strongs}={total}" + (f" (found {found})" if found else ""))
+        if exp.get("min_groups") and len(r["groups"]) < exp["min_groups"]:
+            problems.append("no results")
+        if exp.get("inflected") and not r.get("inflected_form"):
+            problems.append("not resolved as inflected form")
+        if exp.get("suggestion") and not r.get("suggestion"):
+            problems.append("no transliteration suggestion")
+        if exp.get("empty") and r["groups"]:
+            problems.append("expected no results")
+        top = "; ".join(f"{g.get('strongs') or '-'} {g.get('lemma') or ''} = {(g.get('calculation') or {}).get('total', '–')}"
+                        for g in r["groups"][:4])
+        ok = "OK" if not problems else "FAIL: " + ", ".join(problems)
+        failures += bool(problems)
+        c = r.get("counts", {})
+        lines.append(f"| {q} | {r['language']} | {c.get('hebrew', 0)} | {c.get('greek', 0)} | {top} | {ms} | {ok} |")
+        print(f"{ok:<6} {q:<14} {r['language']:<4} heb={c.get('hebrew', 0):<3} grc={c.get('greek', 0):<3} {ms:>5}ms  {top[:110]}",
+              flush=True)
+
+    lines += ["", "| Number | Exact chapter | Related (documented) | Gematria examples | Check |", "|---:|---|---|---|---|"]
+    for n, exp in NUMBERS:
+        d = sig.lookup(n)
+        rel = sorted({x["number"] for x in d["related"] if x["status"] != "candidate"})
+        problems = []
+        if exp["exact"] != bool(d["exact"]):
+            problems.append("exact mismatch")
+        for want in exp.get("related", []):
+            if want not in rel:
+                problems.append(f"missing related {want}")
+        if exp.get("gematria") and not d["gematria_examples"]:
+            problems.append("no gematria example")
+        ok = "OK" if not problems else "FAIL: " + ", ".join(problems)
+        failures += bool(problems)
+        title = d["exact"]["title"] if d["exact"] else "—"
+        gem = ", ".join(g["word_as_printed"] for g in d["gematria_examples"][:3]) or "—"
+        lines.append(f"| {n} | {title} | {rel or '—'} | {gem} | {ok} |")
+        print(f"{ok:<6} number {n:<6} exact={title:<30} related={rel} gematria={gem}", flush=True)
+
+    o = occurrences(db, "G25", limit=3)
+    print(f"OK     occurrences G25: {o['total']} verses / {o['total_words']} words; first: {[r['ref'] for r in o['rows']]}")
+    lines += ["", f"Occurrences of G25 (ἀγαπάω): {o['total']}; first {[r['ref'] for r in o['rows']]}"]
+    out = ROOT / "data" / "review"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "search_smoke_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"\n{len(CASES) + len(NUMBERS)} checks, {failures} failed. Report: data/review/search_smoke_report.md")
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

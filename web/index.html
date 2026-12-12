@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ancient Word Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark">א·Α</div>
+    <div>
+      <h1>Ancient Word Research</h1>
+      <p class="sub">English · Hebrew · Greek words, letter values, and Bullinger's <i>Number in Scripture</i></p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="search">Word search</button>
+    <button class="tab" data-view="calc">Calculator</button>
+    <button class="tab" data-view="number">Number lookup</button>
+    <button class="tab" data-view="sources">Sources</button>
+  </nav>
+</header>
+
+<main>
+  <!-- WORD SEARCH -->
+  <section id="view-search" class="view active">
+    <form id="search-form" class="searchbar" autocomplete="off">
+      <input id="q" type="search" placeholder="Type a word: love, אהב, ἀγάπη, peace, שלום …" aria-label="Search word">
+      <div class="seg" id="lang-seg" role="radiogroup" aria-label="Input language">
+        <button type="button" data-lang="auto" class="on">Auto</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="hbo">Hebrew</button>
+        <button type="button" data-lang="grc">Greek</button>
+      </div>
+      <select id="hsys" title="Hebrew counting system">
+        <option value="mispar_hechrechi_standard">Hebrew: standard (finals = base)</option>
+        <option value="bullinger_1894_finals">Hebrew: Bullinger finals 500–900</option>
+        <option value="hebrew_ordinal">Hebrew: ordinal</option>
+      </select>
+      <button class="primary" type="submit">Search</button>
+    </form>
+    <div id="history" class="history"></div>
+    <div id="legend" class="legend">
+      <span class="pill src">Source text</span> quoted from a reference work, with its page or URL ·
+      <span class="pill app">App</span> computed or labelled by this application ·
+      <span class="pill warn">Needs review</span> OCR or matching not yet verified by a person
+    </div>
+    <div id="results"></div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section id="view-calc" class="view">
+    <form id="calc-form" class="searchbar">
+      <input id="calc-q" placeholder="Hebrew or Greek text, e.g. שָׁלוֹם or Ἰησοῦς">
+      <button class="primary" type="submit">Calculate</button>
+    </form>
+    <div id="calc-out"></div>
+  </section>
+
+  <!-- NUMBER -->
+  <section id="view-number" class="view">
+    <form id="num-form" class="searchbar">
+      <input id="num-q" type="number" min="1" placeholder="A number, e.g. 7, 14, 153, 888">
+      <button class="primary" type="submit">Look up</button>
+    </form>
+    <div id="num-out"></div>
+  </section>
+
+  <!-- SOURCES -->
+  <section id="view-sources" class="view">
+    <div id="sources-out"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  Prototype. Everything shown comes from the stored knowledge base. Translations and meanings are never generated.
+  Strong's JSON © Open Scriptures (CC-BY-SA). Bullinger texts (1877, 1894) and Vine's are reproduced from public sources with page references.
+</footer>
+<div id="toast" class="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

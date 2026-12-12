@@ -1,0 +1,4555 @@
+{
+  "source": "critical_lexicon",
+  "source_info": {
+    "name": "A Critical Lexicon and Concordance to the English and Greek New Testament (E. W. Bullinger, 1877)",
+    "type": "book_pdf",
+    "url": "https://archive.org/details/criticallexiconc00bull",
+    "local_file": "data/sources/criticallexiconc00bull.pdf"
+  },
+  "source_version": "criticallexiconc00bull.pdf sha256:0529aa6f55553d26",
+  "extracted_at": "2026-12-11T22:32:54Z",
+  "counts": {
+    "word_knowledge_base": 9381
+  },
+  "warnings": [
+    {
+      "key": "cl:abhor:2",
+      "stage": "match",
+      "message": "OCR Greek 'βδελύσσομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:able-as-ye-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'ένειµι' not found in Strong's"
+    },
+    {
+      "key": "cl:abominable:3",
+      "stage": "match",
+      "message": "OCR Greek 'βδελύσσομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:abound:4",
+      "stage": "match",
+      "message": "OCR Greek 'πληθύνομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:accompany:2",
+      "stage": "match",
+      "message": "OCR Greek 'προπέµπω' not found in Strong's"
+    },
+    {
+      "key": "cl:accused-5:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαβάλλομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:adorn:0",
+      "stage": "match",
+      "message": "OCR Greek 'κοσµέω' not found in Strong's"
+    },
+    {
+      "key": "cl:adultery-1ks:2",
+      "stage": "match",
+      "message": "OCR Greek 'µοιχαλίς' not found in Strong's"
+    },
+    {
+      "key": "cl:adultery:2",
+      "stage": "match",
+      "message": "OCR Greek 'μοιχάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:adversity-surrer:0",
+      "stage": "match",
+      "message": "OCR Greek 'κακουχουμένος' not found in Strong's"
+    },
+    {
+      "key": "cl:affection-s:3",
+      "stage": "match",
+      "message": "OCR Greek 'σπλάγχνα' not found in Strong's"
+    },
+    {
+      "key": "cl:affliction-with-surrer:0",
+      "stage": "match",
+      "message": "OCR Greek 'συγκακουχέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:affrighted-sr:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκθαμβέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:afoot:0",
+      "stage": "match",
+      "message": "OCR Greek 'Γ1' not found in Strong's"
+    },
+    {
+      "key": "cl:affrighted:1",
+      "stage": "match",
+      "message": "OCR Greek 'φοβέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:against:5",
+      "stage": "match",
+      "message": "OCR Greek 'µετά' not found in Strong's"
+    },
+    {
+      "key": "cl:agree-p:2",
+      "stage": "match",
+      "message": "OCR Greek 'συντίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:agree-together:0",
+      "stage": "match",
+      "message": "OCR Greek 'συµφωνέω' not found in Strong's"
+    },
+    {
+      "key": "cl:all-these-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'πάντα' not found in Strong's"
+    },
+    {
+      "key": "cl:also:69",
+      "stage": "match",
+      "message": "OCR Greek 'ΤΊ' not found in Strong's"
+    },
+    {
+      "key": "cl:amazed-be-greatly:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκθαμβέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:amazed-be-sore:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκθαμβέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:and-afterward:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'τε...καί' not found in Strong's"
+    },
+    {
+      "key": "cl:and-afterward:2",
+      "stage": "match",
+      "message": "OCR Greek 'καί...καί' not found in Strong's"
+    },
+    {
+      "key": "cl:also:0",
+      "stage": "match",
+      "message": "OCR Greek 'καί...καί...δε' not found in Strong's"
+    },
+    {
+      "key": "cl:angry-be:1",
+      "stage": "match",
+      "message": "OCR Greek 'ὀργίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:ing:3",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπον' not found in Strong's"
+    },
+    {
+      "key": "cl:apostles:0",
+      "stage": "match",
+      "message": "OCR Greek 'ψευδαπόστολοι' not found in Strong's"
+    },
+    {
+      "key": "cl:appear-sp-eth:2",
+      "stage": "match",
+      "message": "OCR Greek 'ὄπτομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:appear-sp-eth:6",
+      "stage": "match",
+      "message": "OCR Greek 'ἀναφαίνομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:appear-things-which-do:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:appoint-xp:2",
+      "stage": "match",
+      "message": "OCR Greek 'διατίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:appointed:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'προθεσμία' not found in Strong's"
+    },
+    {
+      "key": "cl:approve:2",
+      "stage": "match",
+      "message": "OCR Greek 'συνίστημι' not found in Strong's"
+    },
+    {
+      "key": "cl:arms:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἄγκαλαι' not found in Strong's"
+    },
+    {
+      "key": "cl:arm:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'καθοπλίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:armour:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὅπλα' not found in Strong's"
+    },
+    {
+      "key": "cl:armour-att:0",
+      "stage": "match",
+      "message": "OCR Greek 'παγοπλία' not found in Strong's"
+    },
+    {
+      "key": "cl:arts-usrp-curiovs:0",
+      "stage": "match",
+      "message": "OCR Greek 'περίεργον' not found in Strong's"
+    },
+    {
+      "key": "cl:ashamed-88:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἐντρέπομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:aside:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκτρέπομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:asleep-sr:2",
+      "stage": "match",
+      "message": "OCR Greek 'κοιμάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:ask-again:2",
+      "stage": "match",
+      "message": "OCR Greek 'κοιμάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:assembled-together:2",
+      "stage": "match",
+      "message": "OCR Greek 'συναλίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:assent-ep:1",
+      "stage": "match",
+      "message": "OCR Greek 'συντίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:assuredly-gathering:0",
+      "stage": "match",
+      "message": "OCR Greek 'συμβιβάζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:astonished-sr:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκπλήσσομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:astonished-sr:3",
+      "stage": "match",
+      "message": "OCR Greek 'θαμβέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:astray-co-went-etc:0",
+      "stage": "match",
+      "message": "OCR Greek 'πλανάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:aught-to-eat:0",
+      "stage": "match",
+      "message": "OCR Greek 'φαγεῖν' not found in Strong's"
+    },
+    {
+      "key": "cl:avoid-1xg:3-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκτρέπομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:band:2",
+      "stage": "match",
+      "message": "OCR Greek 'δεσμός' not found in Strong's"
+    },
+    {
+      "key": "cl:bar:0",
+      "stage": "match",
+      "message": "OCR Greek 'βάρ' not found in Strong's"
+    },
+    {
+      "key": "cl:bear-about:12",
+      "stage": "match",
+      "message": "OCR Greek 'τροφοφορέω' not found in Strong's"
+    },
+    {
+      "key": "cl:bear-long:0",
+      "stage": "match",
+      "message": "OCR Greek 'µακροθυµέω' not found in Strong's"
+    },
+    {
+      "key": "cl:bed:0",
+      "stage": "match",
+      "message": "OCR Greek 'κράβακτος' not found in Strong's"
+    },
+    {
+      "key": "cl:bed-eke:0",
+      "stage": "match",
+      "message": "OCR Greek 'στρωννύω' not found in Strong's"
+    },
+    {
+      "key": "cl:befall-things-which-shall:0",
+      "stage": "match",
+      "message": "OCR Greek 'συναντήσοντα' not found in Strong's"
+    },
+    {
+      "key": "cl:befallen-to-waar-was:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:before:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'Ρας' not found in Strong's"
+    },
+    {
+      "key": "cl:behead:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'εἶδον' not found in Strong's"
+    },
+    {
+      "key": "cl:belly:1-3",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:best:1",
+      "stage": "match",
+      "message": "OCR Greek 'κρείσσων' not found in Strong's"
+    },
+    {
+      "key": "cl:betrayers:0",
+      "stage": "match",
+      "message": "OCR Greek 'προξότης' not found in Strong's"
+    },
+    {
+      "key": "cl:better:0",
+      "stage": "match",
+      "message": "OCR Greek 'κρείσσων' not found in Strong's"
+    },
+    {
+      "key": "cl:better-country:0",
+      "stage": "match",
+      "message": "OCR Greek 'κρείσσων' not found in Strong's"
+    },
+    {
+      "key": "cl:better-thing:0",
+      "stage": "match",
+      "message": "OCR Greek 'κρείσσων' not found in Strong's"
+    },
+    {
+      "key": "cl:between:4",
+      "stage": "match",
+      "message": "OCR Greek 'ΤΟΥΣ' not found in Strong's"
+    },
+    {
+      "key": "cl:bid-en-bade:3",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπον' not found in Strong's"
+    },
+    {
+      "key": "cl:bind-bounp:3",
+      "stage": "match",
+      "message": "OCR Greek 'δεσµέω' not found in Strong's"
+    },
+    {
+      "key": "cl:blasphemy-speak:0",
+      "stage": "match",
+      "message": "OCR Greek 'βλασῴφημέω' not found in Strong's"
+    },
+    {
+      "key": "cl:blessed-88:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐνευλογέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:blood-with-an-issue-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'αἱμοῤῥοέω' not found in Strong's"
+    },
+    {
+      "key": "cl:bold-88:0",
+      "stage": "match",
+      "message": "OCR Greek 'χω' not found in Strong's"
+    },
+    {
+      "key": "cl:bond-s:1",
+      "stage": "match",
+      "message": "OCR Greek 'δεσμός' not found in Strong's"
+    },
+    {
+      "key": "cl:book-1111:0",
+      "stage": "match",
+      "message": "OCR Greek 'βιβλαρίδιον' not found in Strong's"
+    },
+    {
+      "key": "cl:bowels:0",
+      "stage": "match",
+      "message": "OCR Greek 'σπλάγχνα' not found in Strong's"
+    },
+    {
+      "key": "cl:bread-shew:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἄρτοι' not found in Strong's"
+    },
+    {
+      "key": "cl:bread-unleavened:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἄζωμος' not found in Strong's"
+    },
+    {
+      "key": "cl:briefly:0",
+      "stage": "match",
+      "message": "OCR Greek 'δύ' not found in Strong's"
+    },
+    {
+      "key": "cl:broken-hearted:0",
+      "stage": "match",
+      "message": "OCR Greek 'συντετριμμένους' not found in Strong's"
+    },
+    {
+      "key": "cl:burdensome-88:0",
+      "stage": "match",
+      "message": "OCR Greek 'βάρει' not found in Strong's"
+    },
+    {
+      "key": "cl:burial-my:0",
+      "stage": "match",
+      "message": "OCR Greek '“τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:burn:4",
+      "stage": "match",
+      "message": "OCR Greek 'πυρόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:burst-asunder:0",
+      "stage": "match",
+      "message": "OCR Greek 'λάσκω' not found in Strong's"
+    },
+    {
+      "key": "cl:bushel:0",
+      "stage": "match",
+      "message": "OCR Greek 'μύδιος' not found in Strong's"
+    },
+    {
+      "key": "cl:matters:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀλλοτριοεπίσκοπος' not found in Strong's"
+    },
+    {
+      "key": "cl:but:0",
+      "stage": "match",
+      "message": "OCR Greek 'λλά' not found in Strong's"
+    },
+    {
+      "key": "cl:buy-eth-bought:3",
+      "stage": "match",
+      "message": "OCR Greek 'τιµάω' not found in Strong's"
+    },
+    {
+      "key": "cl:by:5a",
+      "stage": "match",
+      "message": "OCR Greek 'στης' not found in Strong's"
+    },
+    {
+      "key": "cl:call:2",
+      "stage": "match",
+      "message": "OCR Greek 'προσκαλέω' not found in Strong's"
+    },
+    {
+      "key": "cl:call:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπικαλέω' not found in Strong's"
+    },
+    {
+      "key": "cl:call:19",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπον' not found in Strong's"
+    },
+    {
+      "key": "cl:call:14",
+      "stage": "match",
+      "message": "OCR Greek 'ἐρῶ' not found in Strong's"
+    },
+    {
+      "key": "cl:call-on:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπικαλέω' not found in Strong's"
+    },
+    {
+      "key": "cl:call-to:4",
+      "stage": "match",
+      "message": "OCR Greek 'προσκαλέω' not found in Strong's"
+    },
+    {
+      "key": "cl:call-upon:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπικαλέω' not found in Strong's"
+    },
+    {
+      "key": "cl:can:5",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:can-not-be-rt:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐνδέχομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:can-tell:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:canker:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'κατίωμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:captive-lead-away:0",
+      "stage": "match",
+      "message": "OCR Greek 'αιχµαλωτίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:carnal-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:carried:0",
+      "stage": "match",
+      "message": "OCR Greek 'µετοικεδία' not found in Strong's"
+    },
+    {
+      "key": "cl:carrying-away-into:0",
+      "stage": "match",
+      "message": "OCR Greek 'µετοικεσία' not found in Strong's"
+    },
+    {
+      "key": "cl:cast-away:9",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπωθέω' not found in Strong's"
+    },
+    {
+      "key": "cl:cast-one-s-self:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐ.ε' not found in Strong's"
+    },
+    {
+      "key": "cl:catch-caucht:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπιλαμβάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:cause-ror-the-same:0",
+      "stage": "match",
+      "message": "OCR Greek 'λα' not found in Strong's"
+    },
+    {
+      "key": "cl:cattle-fesp:0",
+      "stage": "match",
+      "message": "OCR Greek 'ποιµαίνω' not found in Strong's"
+    },
+    {
+      "key": "cl:cause-patv-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:censure:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑκατόνταρχος' not found in Strong's"
+    },
+    {
+      "key": "cl:chaff:2",
+      "stage": "match",
+      "message": "OCR Greek 'δεσμός' not found in Strong's"
+    },
+    {
+      "key": "cl:change-zp:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἀλλάττω' not found in Strong's"
+    },
+    {
+      "key": "cl:charges-be-at:4",
+      "stage": "match",
+      "message": "OCR Greek 'µαρτυρέω' not found in Strong's"
+    },
+    {
+      "key": "cl:choose-1ng-ose-osen:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκλέγω' not found in Strong's"
+    },
+    {
+      "key": "cl:choose-1ng-ose-osen:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπιλέγω' not found in Strong's"
+    },
+    {
+      "key": "cl:christs:0",
+      "stage": "match",
+      "message": "OCR Greek 'ψευδόχριστοι' not found in Strong's"
+    },
+    {
+      "key": "cl:circumcise-59-1va:0",
+      "stage": "match",
+      "message": "OCR Greek 'περιτέµνω' not found in Strong's"
+    },
+    {
+      "key": "cl:cloak:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπικάλυμμα' not found in Strong's"
+    },
+    {
+      "key": "cl:cloak:4",
+      "stage": "match",
+      "message": "OCR Greek 'φαιλόνης' not found in Strong's"
+    },
+    {
+      "key": "cl:clothed-upon-58:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπενδύνομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:cold-water:0",
+      "stage": "match",
+      "message": "OCR Greek 'εἶχ' not found in Strong's"
+    },
+    {
+      "key": "cl:colony:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἠλέκτωρ' not found in Strong's"
+    },
+    {
+      "key": "cl:come-again:3",
+      "stage": "match",
+      "message": "OCR Greek 'ὑποστέφω' not found in Strong's"
+    },
+    {
+      "key": "cl:come-forth:2",
+      "stage": "match",
+      "message": "OCR Greek 'παρέρχοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:come-in:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἐφίσπημι' not found in Strong's"
+    },
+    {
+      "key": "cl:come-in-privily:0",
+      "stage": "match",
+      "message": "OCR Greek 'παρεισέρχοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:come-nigh-unto:1",
+      "stage": "match",
+      "message": "OCR Greek 'επέρχοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:come-running-together:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπιαυντρέχω' not found in Strong's"
+    },
+    {
+      "key": "cl:come-to-pass:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἔσται' not found in Strong's"
+    },
+    {
+      "key": "cl:come-he-that-shall:0",
+      "stage": "match",
+      "message": "OCR Greek 'χι' not found in Strong's"
+    },
+    {
+      "key": "cl:come-was-for-to:0",
+      "stage": "match",
+      "message": "OCR Greek 'μέλλων' not found in Strong's"
+    },
+    {
+      "key": "cl:commanded-be:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαστέλλω' not found in Strong's"
+    },
+    {
+      "key": "cl:commend-0-eth-ing:1",
+      "stage": "match",
+      "message": "OCR Greek 'συνίστημι' not found in Strong's"
+    },
+    {
+      "key": "cl:committed-to-my-trust-be:0",
+      "stage": "match",
+      "message": "OCR Greek 'πιστείοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:companies-sy:0",
+      "stage": "match",
+      "message": "OCR Greek 'συμπόσιαν' not found in Strong's"
+    },
+    {
+      "key": "cl:compassed-about-with-18:0",
+      "stage": "match",
+      "message": "OCR Greek 'περίκειµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:compassion-on-nave:3",
+      "stage": "match",
+      "message": "OCR Greek 'µετριοπαθέω' not found in Strong's"
+    },
+    {
+      "key": "cl:comprehended-ne:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνακεφαλαιόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:concern-those-things-which:0",
+      "stage": "match",
+      "message": "OCR Greek 'χι]' not found in Strong's"
+    },
+    {
+      "key": "cl:conditions-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:confirm-ep-1nc:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπυστηρίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:consent-to:2",
+      "stage": "match",
+      "message": "OCR Greek 'συγκατατίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:consider-est-1ng:8",
+      "stage": "match",
+      "message": "OCR Greek 'συνεῖδον' not found in Strong's"
+    },
+    {
+      "key": "cl:consolation:0",
+      "stage": "match",
+      "message": "OCR Greek 'ππαράκλησις' not found in Strong's"
+    },
+    {
+      "key": "cl:constrain-eb-eth:2",
+      "stage": "match",
+      "message": "OCR Greek 'παραβιάζοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:consult-ed:1",
+      "stage": "match",
+      "message": "OCR Greek 'βουλεύομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:contented-8:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀρκέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:continually-wait:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:could-not-do-wnat-rue-law:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:counsel-s:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'βουλεύομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:covet-ep:2",
+      "stage": "match",
+      "message": "OCR Greek 'ζηγόω' not found in Strong's"
+    },
+    {
+      "key": "cl:covetous:1",
+      "stage": "match",
+      "message": "OCR Greek 'πγεονέκτης' not found in Strong's"
+    },
+    {
+      "key": "cl:ess:2",
+      "stage": "match",
+      "message": "OCR Greek 'κτίσηα' not found in Strong's"
+    },
+    {
+      "key": "cl:cumber-ep:2",
+      "stage": "match",
+      "message": "OCR Greek 'κατωργέω' not found in Strong's"
+    },
+    {
+      "key": "cl:cursed-15:0",
+      "stage": "match",
+      "message": "OCR Greek 'καταράοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:dance-rp:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὀρχέω' not found in Strong's"
+    },
+    {
+      "key": "cl:day-the-lorp-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'κυριακῆ' not found in Strong's"
+    },
+    {
+      "key": "cl:day-was-farspent-when-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὥρας' not found in Strong's"
+    },
+    {
+      "key": "cl:days-hence-nor-many:0",
+      "stage": "match",
+      "message": "OCR Greek 'πολλὰς' not found in Strong's"
+    },
+    {
+      "key": "cl:dead:0",
+      "stage": "match",
+      "message": "OCR Greek 'θανατύω' not found in Strong's"
+    },
+    {
+      "key": "cl:dead-wahen-was:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:death-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'θανάτου' not found in Strong's"
+    },
+    {
+      "key": "cl:deceive-1ng:7",
+      "stage": "match",
+      "message": "OCR Greek 'ψεύδω' not found in Strong's"
+    },
+    {
+      "key": "cl:declaration:0",
+      "stage": "match",
+      "message": "OCR Greek 'διήγησις' not found in Strong's"
+    },
+    {
+      "key": "cl:dedication-feast-of-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:deeds-ovr:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπραξάμεν' not found in Strong's"
+    },
+    {
+      "key": "cl:depart-p-1ng:5",
+      "stage": "match",
+      "message": "OCR Greek 'πορεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:depart-p-1ng:9",
+      "stage": "match",
+      "message": "OCR Greek 'διαχωρίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:depart-asunder:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποχωρίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:desire-0-1ng:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐξαιτέω' not found in Strong's"
+    },
+    {
+      "key": "cl:desire-0-1ng:12",
+      "stage": "match",
+      "message": "OCR Greek 'ὀρέγω' not found in Strong's"
+    },
+    {
+      "key": "cl:desolate:0",
+      "stage": "match",
+      "message": "OCR Greek 'ογίζοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:despair-zp:0",
+      "stage": "match",
+      "message": "OCR Greek 'έλω' not found in Strong's"
+    },
+    {
+      "key": "cl:despiser-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'καταφρονητής' not found in Strong's"
+    },
+    {
+      "key": "cl:determine-ep:3",
+      "stage": "match",
+      "message": "OCR Greek 'βουλεύομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:devilish:0",
+      "stage": "match",
+      "message": "OCR Greek 'δαιµονώδης' not found in Strong's"
+    },
+    {
+      "key": "cl:differ-things-that:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:discover-rp:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀναφαίνομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:disputings:0",
+      "stage": "match",
+      "message": "OCR Greek 'παραδιατριβάι' not found in Strong's"
+    },
+    {
+      "key": "cl:doubt-kep-1ng:3-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπορέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:doubt-make:0",
+      "stage": "match",
+      "message": "OCR Greek 'ψυχὴν' not found in Strong's"
+    },
+    {
+      "key": "cl:doubt-staanp-in:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπορέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:doubt-be-in:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπορέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:draw-ew-awn:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἕλκω' not found in Strong's"
+    },
+    {
+      "key": "cl:drawn-away-bez:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐξέλκομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:dressed-p:0",
+      "stage": "match",
+      "message": "OCR Greek 'γεωργέοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:driven-se:0",
+      "stage": "match",
+      "message": "OCR Greek 'φερόμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:drown-zp:1",
+      "stage": "match",
+      "message": "OCR Greek 'βοθίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:drunkard:1",
+      "stage": "match",
+      "message": "OCR Greek 'νι' not found in Strong's"
+    },
+    {
+      "key": "cl:ears-come-to-one-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀκονω' not found in Strong's"
+    },
+    {
+      "key": "cl:earnestly-behold:0",
+      "stage": "match",
+      "message": "OCR Greek 'τενίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:earth:2",
+      "stage": "match",
+      "message": "OCR Greek 'οἰκοιμένη' not found in Strong's"
+    },
+    {
+      "key": "cl:eat-up:0",
+      "stage": "match",
+      "message": "OCR Greek 'σινεσθίω' not found in Strong's"
+    },
+    {
+      "key": "cl:eat-with:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:elder-4189:0",
+      "stage": "match",
+      "message": "OCR Greek 'σιμπρεσβύτερος' not found in Strong's"
+    },
+    {
+      "key": "cl:end-the-latter:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:enjoy:2",
+      "stage": "match",
+      "message": "OCR Greek 'ταγχάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:entreaty:0",
+      "stage": "match",
+      "message": "OCR Greek 'παβάκλησις' not found in Strong's"
+    },
+    {
+      "key": "cl:equal:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:espouse-sp:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:even:1",
+      "stage": "match",
+      "message": "OCR Greek 'ὀψία' not found in Strong's"
+    },
+    {
+      "key": "cl:evening:2",
+      "stage": "match",
+      "message": "OCR Greek 'ὀψία' not found in Strong's"
+    },
+    {
+      "key": "cl:evening-1:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὔσης' not found in Strong's"
+    },
+    {
+      "key": "cl:evening-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὀψία' not found in Strong's"
+    },
+    {
+      "key": "cl:ever-and-ever-ror:0",
+      "stage": "match",
+      "message": "OCR Greek 'τοῦς' not found in Strong's"
+    },
+    {
+      "key": "cl:evermore-ror:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸν' not found in Strong's"
+    },
+    {
+      "key": "cl:evil-doer:1",
+      "stage": "match",
+      "message": "OCR Greek 'κακοῦρχος' not found in Strong's"
+    },
+    {
+      "key": "cl:exalt-highly:2",
+      "stage": "match",
+      "message": "OCR Greek 'ὑπεραίρω' not found in Strong's"
+    },
+    {
+      "key": "cl:excellent-things-that-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:exhort-5-1ng:3",
+      "stage": "match",
+      "message": "OCR Greek 'προτρέπω' not found in Strong's"
+    },
+    {
+      "key": "cl:expound-gp:2",
+      "stage": "match",
+      "message": "OCR Greek 'διερµηνεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:fade-away:0",
+      "stage": "match",
+      "message": "OCR Greek 'µαραίνω' not found in Strong's"
+    },
+    {
+      "key": "cl:failing-them-men-s-nearts:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποψυχόντοι' not found in Strong's"
+    },
+    {
+      "key": "cl:fall-en-eth-ing-fell:3",
+      "stage": "match",
+      "message": "OCR Greek 'εµπίπτω' not found in Strong's"
+    },
+    {
+      "key": "cl:falsely:0",
+      "stage": "match",
+      "message": "OCR Greek 'ψεύδω' not found in Strong's"
+    },
+    {
+      "key": "cl:farther-side-rur:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:fashion-on-tuts:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὕτως' not found in Strong's"
+    },
+    {
+      "key": "cl:fashion-one-s-self-according:0",
+      "stage": "match",
+      "message": "OCR Greek 'συσχηµατίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:fast-vsep-10:0",
+      "stage": "match",
+      "message": "OCR Greek 'σαν' not found in Strong's"
+    },
+    {
+      "key": "cl:father-murderer-of-a:0",
+      "stage": "match",
+      "message": "OCR Greek 'πατραλφας' not found in Strong's"
+    },
+    {
+      "key": "cl:fear-withovt:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἄφοβος' not found in Strong's"
+    },
+    {
+      "key": "cl:fellowship:2",
+      "stage": "match",
+      "message": "OCR Greek 'µετοχή' not found in Strong's"
+    },
+    {
+      "key": "cl:female:0",
+      "stage": "match",
+      "message": "OCR Greek 'θῆλυ' not found in Strong's"
+    },
+    {
+      "key": "cl:fif:2",
+      "stage": "match",
+      "message": "OCR Greek 'πυρόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:fifteen-three-score-and:3",
+      "stage": "match",
+      "message": "OCR Greek 'πυκτεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:fifty:0",
+      "stage": "match",
+      "message": "OCR Greek '11πα' not found in Strong's"
+    },
+    {
+      "key": "cl:sense:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἀντίτυπος' not found in Strong's"
+    },
+    {
+      "key": "cl:tesoutces-neces:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπαρτισμόν' not found in Strong's"
+    },
+    {
+      "key": "cl:fire-on:0",
+      "stage": "match",
+      "message": "OCR Greek 'πυρόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:first-88:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'µία' not found in Strong's"
+    },
+    {
+      "key": "cl:flood-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'μι' not found in Strong's"
+    },
+    {
+      "key": "cl:flood-carried-away-of-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'ποταµορφόρητος' not found in Strong's"
+    },
+    {
+      "key": "cl:folk:1",
+      "stage": "match",
+      "message": "OCR Greek 'πετάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:following:0",
+      "stage": "match",
+      "message": "OCR Greek '“επιων' not found in Strong's"
+    },
+    {
+      "key": "cl:follow-after:2",
+      "stage": "match",
+      "message": "OCR Greek 'κατακηλουθέω' not found in Strong's"
+    },
+    {
+      "key": "cl:food:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐσόμενον' not found in Strong's"
+    },
+    {
+      "key": "cl:for-to:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἕνα' not found in Strong's"
+    },
+    {
+      "key": "cl:force-be-gotten-by:0",
+      "stage": "match",
+      "message": "OCR Greek 'βιάζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:foreordain:2",
+      "stage": "match",
+      "message": "OCR Greek 'προτίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:foretell:1",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:forewarn-sp:1",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:four-and-twenty:0",
+      "stage": "match",
+      "message": "OCR Greek 'εἰκοσιτέσσαρες' not found in Strong's"
+    },
+    {
+      "key": "cl:friends:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:an:0",
+      "stage": "match",
+      "message": "OCR Greek 'δεσμῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:furlong-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'στάδιος' not found in Strong's"
+    },
+    {
+      "key": "cl:furnish-zp:2",
+      "stage": "match",
+      "message": "OCR Greek 'πίμπλημι' not found in Strong's"
+    },
+    {
+      "key": "cl:furnish:0",
+      "stage": "match",
+      "message": "OCR Greek 'Ξαρτίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:gadarenes-5:1",
+      "stage": "match",
+      "message": "OCR Greek 'Ταδαρήνος' not found in Strong's"
+    },
+    {
+      "key": "cl:gadarenes-5:2",
+      "stage": "match",
+      "message": "OCR Greek 'Τερασήνος' not found in Strong's"
+    },
+    {
+      "key": "cl:gainsay:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἀντεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:gather-together-in-one:0",
+      "stage": "match",
+      "message": "OCR Greek 'ανακεφαλαιόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:gathered-thick-together:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπαθροίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:genealogy-ts:0",
+      "stage": "match",
+      "message": "OCR Greek 'οσο' not found in Strong's"
+    },
+    {
+      "key": "cl:generation-to-generation:0",
+      "stage": "match",
+      "message": "OCR Greek 'γενεὰς' not found in Strong's"
+    },
+    {
+      "key": "cl:give-over:0",
+      "stage": "match",
+      "message": "OCR Greek 'χαρισθέντα' not found in Strong's"
+    },
+    {
+      "key": "cl:glorified-88:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐνδοξάζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:glorious:1",
+      "stage": "match",
+      "message": "OCR Greek 'δόξης' not found in Strong's"
+    },
+    {
+      "key": "cl:glorious:0",
+      "stage": "match",
+      "message": "OCR Greek 'δοξάζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:glory-or:0",
+      "stage": "match",
+      "message": "OCR Greek 'δοξάζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:go:0",
+      "stage": "match",
+      "message": "OCR Greek 'πείρω' not found in Strong's"
+    },
+    {
+      "key": "cl:go:71",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:go-before:2",
+      "stage": "match",
+      "message": "OCR Greek 'προέρχοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:go-with-how-it-will:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:go-on:0",
+      "stage": "match",
+      "message": "OCR Greek 'τα' not found in Strong's"
+    },
+    {
+      "key": "cl:go-in:5",
+      "stage": "match",
+      "message": "OCR Greek 'εξειµι' not found in Strong's"
+    },
+    {
+      "key": "cl:god-to:0",
+      "stage": "match",
+      "message": "OCR Greek 'Θεῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:godly:1",
+      "stage": "match",
+      "message": "OCR Greek 'Θεοῦ' not found in Strong's"
+    },
+    {
+      "key": "cl:gomorrha:0",
+      "stage": "match",
+      "message": "OCR Greek 'Τόμοῤῥα' not found in Strong's"
+    },
+    {
+      "key": "cl:good:3",
+      "stage": "match",
+      "message": "OCR Greek 'καλόν' not found in Strong's"
+    },
+    {
+      "key": "cl:good-that-which-is:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:good-the-thing-which-is:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:good-thing:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἀγαθόν' not found in Strong's"
+    },
+    {
+      "key": "cl:goods:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:goods:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:gospel-before-preach-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'προευαγγελίζοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:graven:0",
+      "stage": "match",
+      "message": "OCR Greek 'χόραγμα' not found in Strong's"
+    },
+    {
+      "key": "cl:great-deal-the-a:0",
+      "stage": "match",
+      "message": "OCR Greek 'πολλῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:great-ones:0",
+      "stage": "match",
+      "message": "OCR Greek 'μεγάλοι' not found in Strong's"
+    },
+    {
+      "key": "cl:great-they-that-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'μεγάλοι' not found in Strong's"
+    },
+    {
+      "key": "cl:great-thing:1",
+      "stage": "match",
+      "message": "OCR Greek 'μέγα' not found in Strong's"
+    },
+    {
+      "key": "cl:gush-out:0",
+      "stage": "match",
+      "message": "OCR Greek 'κχύνω' not found in Strong's"
+    },
+    {
+      "key": "cl:hateful:2",
+      "stage": "match",
+      "message": "OCR Greek 'στυγητός' not found in Strong's"
+    },
+    {
+      "key": "cl:he:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'πα' not found in Strong's"
+    },
+    {
+      "key": "cl:have-thou-nothing-to-do:0",
+      "stage": "match",
+      "message": "OCR Greek 'μηδέν' not found in Strong's"
+    },
+    {
+      "key": "cl:had-no-wen-as-yet-he:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:have-we-to-do-with-thee:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὶ' not found in Strong's"
+    },
+    {
+      "key": "cl:hath-svuch-things-as-one:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:hath-thar-one:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:he-himself:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτός' not found in Strong's"
+    },
+    {
+      "key": "cl:he-that:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὄσγε' not found in Strong's"
+    },
+    {
+      "key": "cl:heal-np-1ng:1-2",
+      "stage": "match",
+      "message": "OCR Greek '---κ.1' not found in Strong's"
+    },
+    {
+      "key": "cl:hear-51-ing-heard:3",
+      "stage": "match",
+      "message": "OCR Greek 'διακούω' not found in Strong's"
+    },
+    {
+      "key": "cl:heat-burning:0",
+      "stage": "match",
+      "message": "OCR Greek 'καυσόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:heavenly-places:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:heavenly-1-that-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:heavenly-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:heavy:1",
+      "stage": "match",
+      "message": "OCR Greek 'βαρέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:heir-55:0",
+      "stage": "match",
+      "message": "OCR Greek 'κληρονοµέω' not found in Strong's"
+    },
+    {
+      "key": "cl:help:5",
+      "stage": "match",
+      "message": "OCR Greek 'συναντιλαμβάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:her:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτής' not found in Strong's"
+    },
+    {
+      "key": "cl:her:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:hence:3",
+      "stage": "match",
+      "message": "OCR Greek 'ταύτην' not found in Strong's"
+    },
+    {
+      "key": "cl:here-same:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοὶ' not found in Strong's"
+    },
+    {
+      "key": "cl:hereof:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὕτη' not found in Strong's"
+    },
+    {
+      "key": "cl:herod:0",
+      "stage": "match",
+      "message": "OCR Greek 'Ἡηρώδης' not found in Strong's"
+    },
+    {
+      "key": "cl:herself:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτή' not found in Strong's"
+    },
+    {
+      "key": "cl:herself:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:higher:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνώτερον' not found in Strong's"
+    },
+    {
+      "key": "cl:highest-the:2",
+      "stage": "match",
+      "message": "OCR Greek 'ὀρειγός' not found in Strong's"
+    },
+    {
+      "key": "cl:highly-esteemed:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:high-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:held-ten:0",
+      "stage": "match",
+      "message": "OCR Greek 'συνέχοντες' not found in Strong's"
+    },
+    {
+      "key": "cl:holiest:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἅγια' not found in Strong's"
+    },
+    {
+      "key": "cl:holiest-of-all:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἅγια' not found in Strong's"
+    },
+    {
+      "key": "cl:holy-5:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἁγιαζόμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:honest-thing:0",
+      "stage": "match",
+      "message": "OCR Greek 'καλόν' not found in Strong's"
+    },
+    {
+      "key": "cl:hook:0",
+      "stage": "match",
+      "message": "OCR Greek 'πα' not found in Strong's"
+    },
+    {
+      "key": "cl:hoped-for-ruryas:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐλπιζομένοι' not found in Strong's"
+    },
+    {
+      "key": "cl:hospitality:0",
+      "stage": "match",
+      "message": "OCR Greek 'φιλοξενία' not found in Strong's"
+    },
+    {
+      "key": "cl:hour-unto-this-present:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:hour-after-rue-space-of-one:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαστάσης' not found in Strong's"
+    },
+    {
+      "key": "cl:house-to-house-rroxw:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἶκον' not found in Strong's"
+    },
+    {
+      "key": "cl:household-are-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:house-holder:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἰκοδεσπύτης' not found in Strong's"
+    },
+    {
+      "key": "cl:house-top:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:how-much-more:0",
+      "stage": "match",
+      "message": "OCR Greek 'µήτις' not found in Strong's"
+    },
+    {
+      "key": "cl:hundred-forr:0",
+      "stage": "match",
+      "message": "OCR Greek 'τετρακόσια' not found in Strong's"
+    },
+    {
+      "key": "cl:hundred-and-fifty-rovr:0",
+      "stage": "match",
+      "message": "OCR Greek 'τετρακόσια' not found in Strong's"
+    },
+    {
+      "key": "cl:hungered-sr:0",
+      "stage": "match",
+      "message": "OCR Greek 'τον' not found in Strong's"
+    },
+    {
+      "key": "cl:hunger-ed:0",
+      "stage": "match",
+      "message": "OCR Greek 'πειγἁω' not found in Strong's"
+    },
+    {
+      "key": "cl:i-to-do-with-thee-wnat-nave:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὶ' not found in Strong's"
+    },
+    {
+      "key": "cl:idle:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀρνός' not found in Strong's"
+    },
+    {
+      "key": "cl:if:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἐάνπερ' not found in Strong's"
+    },
+    {
+      "key": "cl:image:3",
+      "stage": "match",
+      "message": "OCR Greek 'διάγοια' not found in Strong's"
+    },
+    {
+      "key": "cl:immortal:0",
+      "stage": "match",
+      "message": "OCR Greek 'μογικάλος' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'κόσμῳ' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-3",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπολλ' not found in Strong's"
+    },
+    {
+      "key": "cl:in-divers-places:0",
+      "stage": "match",
+      "message": "OCR Greek 'τόπους' not found in Strong's"
+    },
+    {
+      "key": "cl:in-every-house:0",
+      "stage": "match",
+      "message": "OCR Greek 'κατ᾽' not found in Strong's"
+    },
+    {
+      "key": "cl:in-me-is-4s-as:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:in-that-they:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἵτινες' not found in Strong's"
+    },
+    {
+      "key": "cl:in-that-he-is-exalted:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:in-that-instant:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῇ' not found in Strong's"
+    },
+    {
+      "key": "cl:incorruptible:0",
+      "stage": "match",
+      "message": "OCR Greek 'ζᾧ' not found in Strong's"
+    },
+    {
+      "key": "cl:inferior-zr:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἡττάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:inheritance:0",
+      "stage": "match",
+      "message": "OCR Greek 'κληρουομία' not found in Strong's"
+    },
+    {
+      "key": "cl:instruct-ep-1na:8",
+      "stage": "match",
+      "message": "OCR Greek 'μυέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:intent-for-wuhat:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:intent-that-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:do:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἈΔΊΙ' not found in Strong's"
+    },
+    {
+      "key": "cl:inward-part:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἔνεστι' not found in Strong's"
+    },
+    {
+      "key": "cl:inward-part:8",
+      "stage": "match",
+      "message": "OCR Greek 'κειµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:of:0",
+      "stage": "match",
+      "message": "OCR Greek 'τα”' not found in Strong's"
+    },
+    {
+      "key": "cl:issue-rp:4",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:itching-hars-ave:0",
+      "stage": "match",
+      "message": "OCR Greek 'κνηθόμενοι' not found in Strong's"
+    },
+    {
+      "key": "cl:jatlor:0",
+      "stage": "match",
+      "message": "OCR Greek 'εσμοφύλαξ' not found in Strong's"
+    },
+    {
+      "key": "cl:john:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἹἸωάννηζ' not found in Strong's"
+    },
+    {
+      "key": "cl:journey-have-a-prosperous:0",
+      "stage": "match",
+      "message": "OCR Greek 'εὐοδόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:journey-ake-one-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'πορεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:journey-take:2",
+      "stage": "match",
+      "message": "OCR Greek 'πορεζω' not found in Strong's"
+    },
+    {
+      "key": "cl:journey:0-3",
+      "stage": "match",
+      "message": "OCR Greek 'πορεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:joyful-exceeding:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῇ' not found in Strong's"
+    },
+    {
+      "key": "cl:joyous:0",
+      "stage": "match",
+      "message": "OCR Greek 'χαρᾶς' not found in Strong's"
+    },
+    {
+      "key": "cl:justifier:0",
+      "stage": "match",
+      "message": "OCR Greek 'ικαιόω' not found in Strong's"
+    },
+    {
+      "key": "cl:keep-back:1",
+      "stage": "match",
+      "message": "OCR Greek 'νοσφίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:kin:0",
+      "stage": "match",
+      "message": "OCR Greek 'ασίλειος' not found in Strong's"
+    },
+    {
+      "key": "cl:know-st-eth-ing-knew-est:1",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:know-by:0",
+      "stage": "match",
+      "message": "OCR Greek 'σύνοιδα' not found in Strong's"
+    },
+    {
+      "key": "cl:know-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:knowledge-nave:1",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:lacketh-ne-rat:0",
+      "stage": "match",
+      "message": "OCR Greek 'πάρεστι' not found in Strong's"
+    },
+    {
+      "key": "cl:latin-zy:0",
+      "stage": "match",
+      "message": "OCR Greek 'Ἑωμαΐστι' not found in Strong's"
+    },
+    {
+      "key": "cl:law-of-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'γοµοθεεία' not found in Strong's"
+    },
+    {
+      "key": "cl:law-could-not-do-waar-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:lay-apart:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποτίθεμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:lay-aside:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποτίθεμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:lay-un-to:0",
+      "stage": "match",
+      "message": "OCR Greek 'Τροστίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:leaven:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ζυµόω' not found in Strong's"
+    },
+    {
+      "key": "cl:lend:2",
+      "stage": "match",
+      "message": "OCR Greek 'κίχρημι' not found in Strong's"
+    },
+    {
+      "key": "cl:less:2",
+      "stage": "match",
+      "message": "OCR Greek 'μικρότερος' not found in Strong's"
+    },
+    {
+      "key": "cl:life:0",
+      "stage": "match",
+      "message": "OCR Greek 'ια' not found in Strong's"
+    },
+    {
+      "key": "cl:life-or-ruts:0",
+      "stage": "match",
+      "message": "OCR Greek 'θιωτικός' not found in Strong's"
+    },
+    {
+      "key": "cl:life-or-things-pertaining-to-this:0",
+      "stage": "match",
+      "message": "OCR Greek 'ϑιωτικός' not found in Strong's"
+    },
+    {
+      "key": "cl:light:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἔρχομενος' not found in Strong's"
+    },
+    {
+      "key": "cl:like-mane:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀφομοιόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:likewise:4",
+      "stage": "match",
+      "message": "OCR Greek 'οὕτως' not found in Strong's"
+    },
+    {
+      "key": "cl:likewise-so:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὕτως' not found in Strong's"
+    },
+    {
+      "key": "cl:little:3",
+      "stage": "match",
+      "message": "OCR Greek 'ὀλιγον' not found in Strong's"
+    },
+    {
+      "key": "cl:little-a:2",
+      "stage": "match",
+      "message": "OCR Greek 'ὀλίγον' not found in Strong's"
+    },
+    {
+      "key": "cl:little-further-co:0",
+      "stage": "match",
+      "message": "OCR Greek 'βραχὺ' not found in Strong's"
+    },
+    {
+      "key": "cl:live-long:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἰμί' not found in Strong's"
+    },
+    {
+      "key": "cl:loft-rurrp:0",
+      "stage": "match",
+      "message": "OCR Greek 'τρίστεγος' not found in Strong's"
+    },
+    {
+      "key": "cl:look-p-eth:1",
+      "stage": "match",
+      "message": "OCR Greek 'εἶδον' not found in Strong's"
+    },
+    {
+      "key": "cl:lose-erh-lost:0",
+      "stage": "match",
+      "message": "OCR Greek 'κυριακόν' not found in Strong's"
+    },
+    {
+      "key": "cl:low-degree-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'αἰσχρωκερδῶς' not found in Strong's"
+    },
+    {
+      "key": "cl:lusteth-after-twat:0",
+      "stage": "match",
+      "message": "OCR Greek 'επιθυµία' not found in Strong's"
+    },
+    {
+      "key": "cl:lysias:0",
+      "stage": "match",
+      "message": "OCR Greek 'Δυσίας' not found in Strong's"
+    },
+    {
+      "key": "cl:magnificence:5",
+      "stage": "match",
+      "message": "OCR Greek 'ἔσται' not found in Strong's"
+    },
+    {
+      "key": "cl:maintain:0",
+      "stage": "match",
+      "message": "OCR Greek 'προιΐστημι' not found in Strong's"
+    },
+    {
+      "key": "cl:make-s-eth-ing:9",
+      "stage": "match",
+      "message": "OCR Greek 'διατίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:make-as-though:0",
+      "stage": "match",
+      "message": "OCR Greek 'προσποίεω' not found in Strong's"
+    },
+    {
+      "key": "cl:make-for-things-which:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:mammon:5",
+      "stage": "match",
+      "message": "OCR Greek 'ἄρσην' not found in Strong's"
+    },
+    {
+      "key": "cl:manner-as-like:0",
+      "stage": "match",
+      "message": "OCR Greek 'τρόπον' not found in Strong's"
+    },
+    {
+      "key": "cl:of-questions:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὴν' not found in Strong's"
+    },
+    {
+      "key": "cl:many-stripes:0",
+      "stage": "match",
+      "message": "OCR Greek 'πολλοί' not found in Strong's"
+    },
+    {
+      "key": "cl:many-ways:0",
+      "stage": "match",
+      "message": "OCR Greek 'πολλοί' not found in Strong's"
+    },
+    {
+      "key": "cl:marble:0",
+      "stage": "match",
+      "message": "OCR Greek 'µάρµαρος' not found in Strong's"
+    },
+    {
+      "key": "cl:marriage:1",
+      "stage": "match",
+      "message": "OCR Greek 'γαµίσκω' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-5",
+      "stage": "match",
+      "message": "OCR Greek 'εντ' not found in Strong's"
+    },
+    {
+      "key": "cl:me-sorn:0",
+      "stage": "match",
+      "message": "OCR Greek 'κάμε' not found in Strong's"
+    },
+    {
+      "key": "cl:me-ror:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:me:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:me-also:0",
+      "stage": "match",
+      "message": "OCR Greek 'κἀμοί' not found in Strong's"
+    },
+    {
+      "key": "cl:me-also:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ΙΡ' not found in Strong's"
+    },
+    {
+      "key": "cl:me-also-or:0",
+      "stage": "match",
+      "message": "OCR Greek 'κἀμοί' not found in Strong's"
+    },
+    {
+      "key": "cl:mean-while:2",
+      "stage": "match",
+      "message": "OCR Greek 'εἴη' not found in Strong's"
+    },
+    {
+      "key": "cl:mean:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ον' not found in Strong's"
+    },
+    {
+      "key": "cl:means-of-death-sy:0",
+      "stage": "match",
+      "message": "OCR Greek 'γενομένου' not found in Strong's"
+    },
+    {
+      "key": "cl:measure-ruinas-wirnovr:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:meditate-upon:0",
+      "stage": "match",
+      "message": "OCR Greek 'σιτομέτριον' not found in Strong's"
+    },
+    {
+      "key": "cl:these:0",
+      "stage": "match",
+      "message": "OCR Greek 'κα' not found in Strong's"
+    },
+    {
+      "key": "cl:men-you-like:0",
+      "stage": "match",
+      "message": "OCR Greek 'λα' not found in Strong's"
+    },
+    {
+      "key": "cl:mercies-he-5088:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:mercy-seat-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:mid-day:0",
+      "stage": "match",
+      "message": "OCR Greek 'μέση' not found in Strong's"
+    },
+    {
+      "key": "cl:midst-the:2",
+      "stage": "match",
+      "message": "OCR Greek 'µέσον' not found in Strong's"
+    },
+    {
+      "key": "cl:midst-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'μέσον' not found in Strong's"
+    },
+    {
+      "key": "cl:might:1",
+      "stage": "match",
+      "message": "OCR Greek 'δυναµις' not found in Strong's"
+    },
+    {
+      "key": "cl:pap:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:mind-evr:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπαναμιμήσκω' not found in Strong's"
+    },
+    {
+      "key": "cl:minded-55:4",
+      "stage": "match",
+      "message": "OCR Greek 'βουλεύομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:miserable-atost:0",
+      "stage": "match",
+      "message": "OCR Greek 'μον' not found in Strong's"
+    },
+    {
+      "key": "cl:mixture:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἄκρατον' not found in Strong's"
+    },
+    {
+      "key": "cl:moon:0",
+      "stage": "match",
+      "message": "OCR Greek 'σελνη' not found in Strong's"
+    },
+    {
+      "key": "cl:more-so-mucu-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'πα' not found in Strong's"
+    },
+    {
+      "key": "cl:morrow-on-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῆ' not found in Strong's"
+    },
+    {
+      "key": "cl:moth:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:moses:0",
+      "stage": "match",
+      "message": "OCR Greek 'Μωσῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:mother-turpereer-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'µητραλώας' not found in Strong's"
+    },
+    {
+      "key": "cl:mount:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὄρνυμι' not found in Strong's"
+    },
+    {
+      "key": "cl:much-as:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:much-as-in-me-is-1s:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:perplexed:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:multitude-an-innumerable:0",
+      "stage": "match",
+      "message": "OCR Greek 'υριάς' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-6",
+      "stage": "match",
+      "message": "OCR Greek 'ΣΦ' not found in Strong's"
+    },
+    {
+      "key": "cl:my-affairs:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:my-burial-for:0",
+      "stage": "match",
+      "message": "OCR Greek 'το' not found in Strong's"
+    },
+    {
+      "key": "cl:my-state:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:my-trust-commirrep-to:0",
+      "stage": "match",
+      "message": "OCR Greek 'πιστευόμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:named-so:0",
+      "stage": "match",
+      "message": "OCR Greek 'κληθὲν' not found in Strong's"
+    },
+    {
+      "key": "cl:namely:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:natural-tat-wniice-18:0",
+      "stage": "match",
+      "message": "OCR Greek 'ψυχικόν' not found in Strong's"
+    },
+    {
+      "key": "cl:necessary-sucw-as-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:need-so-require:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὕτως' not found in Strong's"
+    },
+    {
+      "key": "cl:nephews:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἔκγονα' not found in Strong's"
+    },
+    {
+      "key": "cl:next:4",
+      "stage": "match",
+      "message": "OCR Greek 'έπειμι' not found in Strong's"
+    },
+    {
+      "key": "cl:night-xy-tue:0",
+      "stage": "match",
+      "message": "OCR Greek 'νυκτός' not found in Strong's"
+    },
+    {
+      "key": "cl:none:0",
+      "stage": "match",
+      "message": "OCR Greek 'ΜΑΝ' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-7",
+      "stage": "match",
+      "message": "OCR Greek 'ον' not found in Strong's"
+    },
+    {
+      "key": "cl:not:4",
+      "stage": "match",
+      "message": "OCR Greek 'τεσπα' not found in Strong's"
+    },
+    {
+      "key": "cl:not:2",
+      "stage": "match",
+      "message": "OCR Greek 'ντ' not found in Strong's"
+    },
+    {
+      "key": "cl:nothing:7",
+      "stage": "match",
+      "message": "OCR Greek 'οὐθείς' not found in Strong's"
+    },
+    {
+      "key": "cl:nourished-up-in-xe:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐντρέφομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:obedient-unto-z:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὑποτόσσω' not found in Strong's"
+    },
+    {
+      "key": "cl:occupation-of-like:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:of:0-3",
+      "stage": "match",
+      "message": "OCR Greek 'Ἴ.ο' not found in Strong's"
+    },
+    {
+      "key": "cl:of-them:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:offence-none:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπρόσκοπτος' not found in Strong's"
+    },
+    {
+      "key": "cl:offence-vor-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπρόσκοπτος' not found in Strong's"
+    },
+    {
+      "key": "cl:offence-wirnovt:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπρόσκοπτος' not found in Strong's"
+    },
+    {
+      "key": "cl:offscouring:0",
+      "stage": "match",
+      "message": "OCR Greek 'περίψημα' not found in Strong's"
+    },
+    {
+      "key": "cl:oft:2",
+      "stage": "match",
+      "message": "OCR Greek 'πολλά' not found in Strong's"
+    },
+    {
+      "key": "cl:often:3",
+      "stage": "match",
+      "message": "OCR Greek 'πυκνά' not found in Strong's"
+    },
+    {
+      "key": "cl:oftener-rue:0",
+      "stage": "match",
+      "message": "OCR Greek 'πυκνότερον' not found in Strong's"
+    },
+    {
+      "key": "cl:oldness:2",
+      "stage": "match",
+      "message": "OCR Greek 'πρεσβύτηρος' not found in Strong's"
+    },
+    {
+      "key": "cl:one-hour-after-rue-spacer-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαστάσης' not found in Strong's"
+    },
+    {
+      "key": "cl:one-xo-nor:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὐκ' not found in Strong's"
+    },
+    {
+      "key": "cl:one-thing:2",
+      "stage": "match",
+      "message": "OCR Greek 'τι' not found in Strong's"
+    },
+    {
+      "key": "cl:openly:6",
+      "stage": "match",
+      "message": "OCR Greek 'δημοσίᾳ' not found in Strong's"
+    },
+    {
+      "key": "cl:ordain-before:2",
+      "stage": "match",
+      "message": "OCR Greek 'προετιμάζω' not found in Strong's"
+    },
+    {
+      "key": "cl:ordinances-subject:0",
+      "stage": "match",
+      "message": "OCR Greek 'δογματίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:other-matters:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑτέρων' not found in Strong's"
+    },
+    {
+      "key": "cl:other-side-rue:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:other-side-of-on-rue:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑτέρου' not found in Strong's"
+    },
+    {
+      "key": "cl:others-crerrary:0",
+      "stage": "match",
+      "message": "OCR Greek 'τινες' not found in Strong's"
+    },
+    {
+      "key": "cl:others-or:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὴν' not found in Strong's"
+    },
+    {
+      "key": "cl:other-rue:1",
+      "stage": "match",
+      "message": "OCR Greek 'λοιπός' not found in Strong's"
+    },
+    {
+      "key": "cl:others:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἄλλοι' not found in Strong's"
+    },
+    {
+      "key": "cl:ought-not-rurgs-which-they:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:our-deeds:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπράξαμεν' not found in Strong's"
+    },
+    {
+      "key": "cl:ourselves:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:ourselves:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:ourselves:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:ourselves:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτούς' not found in Strong's"
+    },
+    {
+      "key": "cl:ourselves-we:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:overcharged-sr:0",
+      "stage": "match",
+      "message": "OCR Greek 'βαρύνομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:overcome:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἡττάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:parchment:0",
+      "stage": "match",
+      "message": "OCR Greek 'µεμβράνα' not found in Strong's"
+    },
+    {
+      "key": "cl:parted:0",
+      "stage": "match",
+      "message": "OCR Greek 'διίστηµι' not found in Strong's"
+    },
+    {
+      "key": "cl:partaker-with-pe:0",
+      "stage": "match",
+      "message": "OCR Greek 'συμμερίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:pass-by:6",
+      "stage": "match",
+      "message": "OCR Greek 'διαπορεύοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:passed-rar:0",
+      "stage": "match",
+      "message": "OCR Greek 'πολλή' not found in Strong's"
+    },
+    {
+      "key": "cl:pavement:0",
+      "stage": "match",
+      "message": "OCR Greek 'Διθόστρωτον' not found in Strong's"
+    },
+    {
+      "key": "cl:perceive-ed-est-ing:4",
+      "stage": "match",
+      "message": "OCR Greek 'εἶδον' not found in Strong's"
+    },
+    {
+      "key": "cl:perceive-ed-est-ing:6",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:perish-vrrerty:0",
+      "stage": "match",
+      "message": "OCR Greek 'καταφείρω' not found in Strong's"
+    },
+    {
+      "key": "cl:perplexed-sr:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπορέομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:persecution:1-2",
+      "stage": "match",
+      "message": "OCR Greek '-----ᾱε' not found in Strong's"
+    },
+    {
+      "key": "cl:persis:0",
+      "stage": "match",
+      "message": "OCR Greek 'Ἠερσίς' not found in Strong's"
+    },
+    {
+      "key": "cl:persuaded-59:0",
+      "stage": "match",
+      "message": "OCR Greek 'πεισθέντες' not found in Strong's"
+    },
+    {
+      "key": "cl:pervert-1ng:3",
+      "stage": "match",
+      "message": "OCR Greek 'μεταστέφω' not found in Strong's"
+    },
+    {
+      "key": "cl:pieces-broken:0",
+      "stage": "match",
+      "message": "OCR Greek 'τι' not found in Strong's"
+    },
+    {
+      "key": "cl:pierce-through:1",
+      "stage": "match",
+      "message": "OCR Greek 'διέρχοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:pitiful:0",
+      "stage": "match",
+      "message": "OCR Greek 'εὔσπλαγχος' not found in Strong's"
+    },
+    {
+      "key": "cl:pitiful-very:0",
+      "stage": "match",
+      "message": "OCR Greek 'πολύσπλαγχος' not found in Strong's"
+    },
+    {
+      "key": "cl:plait:0",
+      "stage": "match",
+      "message": "OCR Greek 'τόπους' not found in Strong's"
+    },
+    {
+      "key": "cl:places-in-att:0",
+      "stage": "match",
+      "message": "OCR Greek 'ον' not found in Strong's"
+    },
+    {
+      "key": "cl:please-things-that:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:pleasing-things-that-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:pleasure-therr-own:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:pollution-s:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἀλίσγημα' not found in Strong's"
+    },
+    {
+      "key": "cl:poor:1",
+      "stage": "match",
+      "message": "OCR Greek 'πτοχός' not found in Strong's"
+    },
+    {
+      "key": "cl:possesseth:0",
+      "stage": "match",
+      "message": "OCR Greek '«τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:possible-if-11-be:0",
+      "stage": "match",
+      "message": "OCR Greek 'δυνατόν' not found in Strong's"
+    },
+    {
+      "key": "cl:possible-nor:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀδύνατον' not found in Strong's"
+    },
+    {
+      "key": "cl:potter:0",
+      "stage": "match",
+      "message": "OCR Greek 'κεραμεός' not found in Strong's"
+    },
+    {
+      "key": "cl:power-brine-under:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐξουσιάξω' not found in Strong's"
+    },
+    {
+      "key": "cl:praises-unto-srye:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐξουσιάξω' not found in Strong's"
+    },
+    {
+      "key": "cl:prayer-ake-lona:0",
+      "stage": "match",
+      "message": "OCR Greek 'μακρά' not found in Strong's"
+    },
+    {
+      "key": "cl:prayers-make-lona:3",
+      "stage": "match",
+      "message": "OCR Greek 'καταγγελάω' not found in Strong's"
+    },
+    {
+      "key": "cl:precious:0",
+      "stage": "match",
+      "message": "OCR Greek 'ώτερος' not found in Strong's"
+    },
+    {
+      "key": "cl:present:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐνεστῶτα' not found in Strong's"
+    },
+    {
+      "key": "cl:pressed-sr:0",
+      "stage": "match",
+      "message": "OCR Greek 'βαρέοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:privy-to-55:0",
+      "stage": "match",
+      "message": "OCR Greek 'σύνοιδα' not found in Strong's"
+    },
+    {
+      "key": "cl:profitable-se:0",
+      "stage": "match",
+      "message": "OCR Greek 'ας' not found in Strong's"
+    },
+    {
+      "key": "cl:profitable-se:5",
+      "stage": "match",
+      "message": "OCR Greek 'τό' not found in Strong's"
+    },
+    {
+      "key": "cl:profitably:0",
+      "stage": "match",
+      "message": "OCR Greek 'Φερον' not found in Strong's"
+    },
+    {
+      "key": "cl:profit:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπαγγελλομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:promise:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπαγγέλλομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:promise-is-made:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπαγγέλλομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:prophecy-or:0",
+      "stage": "match",
+      "message": "OCR Greek 'προφετικός' not found in Strong's"
+    },
+    {
+      "key": "cl:prosper:0",
+      "stage": "match",
+      "message": "OCR Greek 'εὐοδόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:psalm-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'Ημ' not found in Strong's"
+    },
+    {
+      "key": "cl:publicly:0",
+      "stage": "match",
+      "message": "OCR Greek 'δημοσίᾳ' not found in Strong's"
+    },
+    {
+      "key": "cl:purged-rorger-that-one-was:0",
+      "stage": "match",
+      "message": "OCR Greek 'λήθην' not found in Strong's"
+    },
+    {
+      "key": "cl:purloin:0",
+      "stage": "match",
+      "message": "OCR Greek 'νοσθίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:purple:2",
+      "stage": "match",
+      "message": "OCR Greek 'πορφυρεος' not found in Strong's"
+    },
+    {
+      "key": "cl:purpose-for-this-same:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:purpose:0",
+      "stage": "match",
+      "message": "OCR Greek 'τίθηµι' not found in Strong's"
+    },
+    {
+      "key": "cl:purpose:6",
+      "stage": "match",
+      "message": "OCR Greek 'προαιρέω' not found in Strong's"
+    },
+    {
+      "key": "cl:put-away:5",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποτίθεμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:quarters-tre-same:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:rage:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'κλύδιον' not found in Strong's"
+    },
+    {
+      "key": "cl:rainbow:0",
+      "stage": "match",
+      "message": "OCR Greek 'Εππ.' not found in Strong's"
+    },
+    {
+      "key": "cl:raise-up-the-people:0",
+      "stage": "match",
+      "message": "OCR Greek 'σύστασις' not found in Strong's"
+    },
+    {
+      "key": "cl:ranks-1:0",
+      "stage": "match",
+      "message": "OCR Greek 'πρασιαὶ' not found in Strong's"
+    },
+    {
+      "key": "cl:receive-up:0",
+      "stage": "match",
+      "message": "OCR Greek 'δῶσιν' not found in Strong's"
+    },
+    {
+      "key": "cl:receiving:1",
+      "stage": "match",
+      "message": "OCR Greek 'λήψις' not found in Strong's"
+    },
+    {
+      "key": "cl:the-same:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὴν' not found in Strong's"
+    },
+    {
+      "key": "cl:reconciled-nr:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαλλάσσομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:refreshed-15:0",
+      "stage": "match",
+      "message": "OCR Greek 'συναναπαύω' not found in Strong's"
+    },
+    {
+      "key": "cl:regions-beyond:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:reins:0",
+      "stage": "match",
+      "message": "OCR Greek 'γεφρός' not found in Strong's"
+    },
+    {
+      "key": "cl:rejoice-against:0",
+      "stage": "match",
+      "message": "OCR Greek 'κατακαυχάοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:relief:0",
+      "stage": "match",
+      "message": "OCR Greek 'οιακονία' not found in Strong's"
+    },
+    {
+      "key": "cl:religious:2",
+      "stage": "match",
+      "message": "OCR Greek 'σέβω' not found in Strong's"
+    },
+    {
+      "key": "cl:remnant:0",
+      "stage": "match",
+      "message": "OCR Greek 'λοιπός' not found in Strong's"
+    },
+    {
+      "key": "cl:renewed-55:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνανεόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:renounce:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:repay:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποτίω' not found in Strong's"
+    },
+    {
+      "key": "cl:repent-rp:1",
+      "stage": "match",
+      "message": "OCR Greek 'µετανοέω' not found in Strong's"
+    },
+    {
+      "key": "cl:repent-rp:2",
+      "stage": "match",
+      "message": "OCR Greek 'μεταμέλομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:report-ave-goon:0",
+      "stage": "match",
+      "message": "OCR Greek 'µαρτυρέω' not found in Strong's"
+    },
+    {
+      "key": "cl:reproach-suvrrer:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὀνειδείζω' not found in Strong's"
+    },
+    {
+      "key": "cl:residue-rue:0",
+      "stage": "match",
+      "message": "OCR Greek 'αι' not found in Strong's"
+    },
+    {
+      "key": "cl:rest-tur:0",
+      "stage": "match",
+      "message": "OCR Greek 'λοιπός' not found in Strong's"
+    },
+    {
+      "key": "cl:restore-again:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποκαθιστάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:restrain-p:0",
+      "stage": "match",
+      "message": "OCR Greek 'καταπάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:right-side-on-rue:0",
+      "stage": "match",
+      "message": "OCR Greek 'δεξιοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:roll-unto:0",
+      "stage": "match",
+      "message": "OCR Greek 'προσκυλύω' not found in Strong's"
+    },
+    {
+      "key": "cl:roll-to:2",
+      "stage": "match",
+      "message": "OCR Greek 'ὑπερῴος' not found in Strong's"
+    },
+    {
+      "key": "cl:round-about:1",
+      "stage": "match",
+      "message": "OCR Greek 'κύκλος' not found in Strong's"
+    },
+    {
+      "key": "cl:ruins:0",
+      "stage": "match",
+      "message": "OCR Greek 'κατεσκαμμένα' not found in Strong's"
+    },
+    {
+      "key": "cl:run-greedily:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκχύνω' not found in Strong's"
+    },
+    {
+      "key": "cl:run-violently:0",
+      "stage": "match",
+      "message": "OCR Greek 'δρμάω' not found in Strong's"
+    },
+    {
+      "key": "cl:sabbath-on-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῇ' not found in Strong's"
+    },
+    {
+      "key": "cl:sail-by:1",
+      "stage": "match",
+      "message": "OCR Greek 'παραλέγω' not found in Strong's"
+    },
+    {
+      "key": "cl:saints:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἅγιοι' not found in Strong's"
+    },
+    {
+      "key": "cl:saltness-1088:2",
+      "stage": "match",
+      "message": "OCR Greek 'νι' not found in Strong's"
+    },
+    {
+      "key": "cl:or:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'σωτήριος' not found in Strong's"
+    },
+    {
+      "key": "cl:same-rue:10",
+      "stage": "match",
+      "message": "OCR Greek 'Άσο.' not found in Strong's"
+    },
+    {
+      "key": "cl:same-rar:0",
+      "stage": "match",
+      "message": "OCR Greek 'ολ' not found in Strong's"
+    },
+    {
+      "key": "cl:same-here-ries:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὗτοι' not found in Strong's"
+    },
+    {
+      "key": "cl:sanctify:0",
+      "stage": "match",
+      "message": "OCR Greek 'κοινόν' not found in Strong's"
+    },
+    {
+      "key": "cl:sanctuary:2",
+      "stage": "match",
+      "message": "OCR Greek 'Ῥ].' not found in Strong's"
+    },
+    {
+      "key": "cl:sapphire:0",
+      "stage": "match",
+      "message": "OCR Greek 'σαπῴειρος' not found in Strong's"
+    },
+    {
+      "key": "cl:we:0",
+      "stage": "match",
+      "message": "OCR Greek 'σωζομένων' not found in Strong's"
+    },
+    {
+      "key": "cl:saved-svc-should-be:0",
+      "stage": "match",
+      "message": "OCR Greek 'σωζόμενοι' not found in Strong's"
+    },
+    {
+      "key": "cl:saving:2",
+      "stage": "match",
+      "message": "OCR Greek 'περιποίῃησις' not found in Strong's"
+    },
+    {
+      "key": "cl:say-ing-est-said-st-saith:2",
+      "stage": "match",
+      "message": "OCR Greek 'εἷπον' not found in Strong's"
+    },
+    {
+      "key": "cl:say-ing-est-said-st-saith:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἐρῶ' not found in Strong's"
+    },
+    {
+      "key": "cl:ig:0",
+      "stage": "match",
+      "message": "OCR Greek 'γων' not found in Strong's"
+    },
+    {
+      "key": "cl:of:7-2",
+      "stage": "match",
+      "message": "OCR Greek 'Βίνίος' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-8",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπε' not found in Strong's"
+    },
+    {
+      "key": "cl:one:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ΞΞ-.---͵-ὐθ' not found in Strong's"
+    },
+    {
+      "key": "cl:say-ruar-1s:0",
+      "stage": "match",
+      "message": "OCR Greek 'λέγεται' not found in Strong's"
+    },
+    {
+      "key": "cl:say-before:0",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:say-against:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀντεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:say-against:2",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπον' not found in Strong's"
+    },
+    {
+      "key": "cl:said-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:scourge:0",
+      "stage": "match",
+      "message": "OCR Greek 'οι' not found in Strong's"
+    },
+    {
+      "key": "cl:scripture-s:1",
+      "stage": "match",
+      "message": "OCR Greek 'ασ' not found in Strong's"
+    },
+    {
+      "key": "cl:seas-meet-wuere-two:0",
+      "stage": "match",
+      "message": "OCR Greek 'διθάλασσης' not found in Strong's"
+    },
+    {
+      "key": "cl:season-for-a:1",
+      "stage": "match",
+      "message": "OCR Greek 'ὁλίγον' not found in Strong's"
+    },
+    {
+      "key": "cl:secret-place-4:0",
+      "stage": "match",
+      "message": "OCR Greek 'κρυπτήν' not found in Strong's"
+    },
+    {
+      "key": "cl:security:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:see:1",
+      "stage": "match",
+      "message": "OCR Greek 'εἶδον' not found in Strong's"
+    },
+    {
+      "key": "cl:see:10",
+      "stage": "match",
+      "message": "OCR Greek 'ὀπτάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:see-before:1",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖδον' not found in Strong's"
+    },
+    {
+      "key": "cl:seek-kst-eth-ing-sought:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'δοκεῖ' not found in Strong's"
+    },
+    {
+      "key": "cl:selfsame-thing-ror-tre:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:send-away:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'πο' not found in Strong's"
+    },
+    {
+      "key": "cl:send-for:1",
+      "stage": "match",
+      "message": "OCR Greek 'σι' not found in Strong's"
+    },
+    {
+      "key": "cl:send-with:2",
+      "stage": "match",
+      "message": "OCR Greek 'συνπέμπω' not found in Strong's"
+    },
+    {
+      "key": "cl:serpent:5",
+      "stage": "match",
+      "message": "OCR Greek 'ὑπηρέτες' not found in Strong's"
+    },
+    {
+      "key": "cl:set-forth:2",
+      "stage": "match",
+      "message": "OCR Greek 'προτίθημι' not found in Strong's"
+    },
+    {
+      "key": "cl:set-steadfastly:0",
+      "stage": "match",
+      "message": "OCR Greek 'Ἱστηρίζω' not found in Strong's"
+    },
+    {
+      "key": "cl:set-forth-zn:0",
+      "stage": "match",
+      "message": "OCR Greek 'ποόκειμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:set-before-sucu-as:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:severally:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἰδίᾳ' not found in Strong's"
+    },
+    {
+      "key": "cl:shaken-things-which-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:shall-be-that-there:0",
+      "stage": "match",
+      "message": "OCR Greek 'μέλλειν' not found in Strong's"
+    },
+    {
+      "key": "cl:shall-be-made:0",
+      "stage": "match",
+      "message": "OCR Greek 'Π2ΡΣ' not found in Strong's"
+    },
+    {
+      "key": "cl:she:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἥδε' not found in Strong's"
+    },
+    {
+      "key": "cl:she-had-ruar:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:shield:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:short-space-a:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὀλίγον' not found in Strong's"
+    },
+    {
+      "key": "cl:should-be-tar-there:0",
+      "stage": "match",
+      "message": "OCR Greek 'μέλλειν' not found in Strong's"
+    },
+    {
+      "key": "cl:should-not-be-1:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὐκ' not found in Strong's"
+    },
+    {
+      "key": "cl:should-wnat:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:shout:0",
+      "stage": "match",
+      "message": "OCR Greek 'κέλευσμα' not found in Strong's"
+    },
+    {
+      "key": "cl:show:2",
+      "stage": "match",
+      "message": "OCR Greek 'μόγος' not found in Strong's"
+    },
+    {
+      "key": "cl:show-d-est-eth-ing:1",
+      "stage": "match",
+      "message": "OCR Greek 'δείκνυμι' not found in Strong's"
+    },
+    {
+      "key": "cl:show-bread:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἄρτοι' not found in Strong's"
+    },
+    {
+      "key": "cl:sick-people:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἳ' not found in Strong's"
+    },
+    {
+      "key": "cl:sign-was-wuose:0",
+      "stage": "match",
+      "message": "OCR Greek 'πο' not found in Strong's"
+    },
+    {
+      "key": "cl:single:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἁπλόος' not found in Strong's"
+    },
+    {
+      "key": "cl:singleness:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἁφελότες' not found in Strong's"
+    },
+    {
+      "key": "cl:sit-down:7",
+      "stage": "match",
+      "message": "OCR Greek 'καταλίνω' not found in Strong's"
+    },
+    {
+      "key": "cl:sit-with:2",
+      "stage": "match",
+      "message": "OCR Greek 'συνκάθημαι' not found in Strong's"
+    },
+    {
+      "key": "cl:skin-of-a:0",
+      "stage": "match",
+      "message": "OCR Greek 'δερµάτινος' not found in Strong's"
+    },
+    {
+      "key": "cl:slay-slarn-stew:4",
+      "stage": "match",
+      "message": "OCR Greek 'κατασφάζω' not found in Strong's"
+    },
+    {
+      "key": "cl:slip-ter:0",
+      "stage": "match",
+      "message": "OCR Greek 'παραῤῥέω' not found in Strong's"
+    },
+    {
+      "key": "cl:so-as:2",
+      "stage": "match",
+      "message": "OCR Greek 'οἷα' not found in Strong's"
+    },
+    {
+      "key": "cl:sober:2",
+      "stage": "match",
+      "message": "OCR Greek 'νηφάλιος' not found in Strong's"
+    },
+    {
+      "key": "cl:soldier-s:3",
+      "stage": "match",
+      "message": "OCR Greek 'στρατεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:another:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἄλλοι' not found in Strong's"
+    },
+    {
+      "key": "cl:some-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'τινα' not found in Strong's"
+    },
+    {
+      "key": "cl:something:0",
+      "stage": "match",
+      "message": "OCR Greek 'τι' not found in Strong's"
+    },
+    {
+      "key": "cl:son:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἄνθρωποι' not found in Strong's"
+    },
+    {
+      "key": "cl:son:1",
+      "stage": "match",
+      "message": "OCR Greek 'τομ' not found in Strong's"
+    },
+    {
+      "key": "cl:sores-or:0",
+      "stage": "match",
+      "message": "OCR Greek 'μέγαν' not found in Strong's"
+    },
+    {
+      "key": "cl:sores-or:4",
+      "stage": "match",
+      "message": "OCR Greek 'πολλα' not found in Strong's"
+    },
+    {
+      "key": "cl:sorrowful:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἄλυπος' not found in Strong's"
+    },
+    {
+      "key": "cl:soundness:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὑλοκληρία' not found in Strong's"
+    },
+    {
+      "key": "cl:space-of-one-hour-after:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαστάσης' not found in Strong's"
+    },
+    {
+      "key": "cl:speak-before:0",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:speak-evil-of:1",
+      "stage": "match",
+      "message": "OCR Greek 'βλασφηµέω' not found in Strong's"
+    },
+    {
+      "key": "cl:speak-one:3",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπον' not found in Strong's"
+    },
+    {
+      "key": "cl:speak-one:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἐρῶ' not found in Strong's"
+    },
+    {
+      "key": "cl:spoken-of-he-that-was:0",
+      "stage": "match",
+      "message": "OCR Greek 'ῥηθέν' not found in Strong's"
+    },
+    {
+      "key": "cl:spoken-or-it-which-was:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:speaker-curef:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἡγούμενος' not found in Strong's"
+    },
+    {
+      "key": "cl:speech-of-lycaonia:0",
+      "stage": "match",
+      "message": "OCR Greek 'Δυκαονιστί' not found in Strong's"
+    },
+    {
+      "key": "cl:speedily:0",
+      "stage": "match",
+      "message": "OCR Greek 'ταχῷς' not found in Strong's"
+    },
+    {
+      "key": "cl:spent-zr:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκδαπανάομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:spent-wen-the-day-was:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὥρας' not found in Strong's"
+    },
+    {
+      "key": "cl:spill-ep:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκχύνω' not found in Strong's"
+    },
+    {
+      "key": "cl:spiritual-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'αμ' not found in Strong's"
+    },
+    {
+      "key": "cl:you:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:spoil:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἔσται' not found in Strong's"
+    },
+    {
+      "key": "cl:stand-zst-stoop:4",
+      "stage": "match",
+      "message": "OCR Greek 'συνίστημι' not found in Strong's"
+    },
+    {
+      "key": "cl:stand-round-about:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐστάθην' not found in Strong's"
+    },
+    {
+      "key": "cl:state-your:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:steadfastness:1",
+      "stage": "match",
+      "message": "OCR Greek 'στηριγµός' not found in Strong's"
+    },
+    {
+      "key": "cl:stony-ground:0",
+      "stage": "match",
+      "message": "OCR Greek '«τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:stop-ep:2",
+      "stage": "match",
+      "message": "OCR Greek 'συγέχω' not found in Strong's"
+    },
+    {
+      "key": "cl:shall-stop-me-of:0",
+      "stage": "match",
+      "message": "OCR Greek 'φραγήσεται' not found in Strong's"
+    },
+    {
+      "key": "cl:straitest-arost:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀκριβής' not found in Strong's"
+    },
+    {
+      "key": "cl:strange:0",
+      "stage": "match",
+      "message": "OCR Greek 'ένος' not found in Strong's"
+    },
+    {
+      "key": "cl:strangers:0",
+      "stage": "match",
+      "message": "OCR Greek 'φιλοξενία' not found in Strong's"
+    },
+    {
+      "key": "cl:street-s:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἐξοοσία' not found in Strong's"
+    },
+    {
+      "key": "cl:strengthen-ing:1",
+      "stage": "match",
+      "message": "OCR Greek 'δυναµόω' not found in Strong's"
+    },
+    {
+      "key": "cl:stretch-out:1",
+      "stage": "match",
+      "message": "OCR Greek 'στρώννυµι' not found in Strong's"
+    },
+    {
+      "key": "cl:stricken-in-years-wett:0",
+      "stage": "match",
+      "message": "OCR Greek 'προβεβηκὼς' not found in Strong's"
+    },
+    {
+      "key": "cl:string:0",
+      "stage": "match",
+      "message": "OCR Greek 'δεσμός' not found in Strong's"
+    },
+    {
+      "key": "cl:stripes:0",
+      "stage": "match",
+      "message": "OCR Greek 'ώλωψ' not found in Strong's"
+    },
+    {
+      "key": "cl:passions:0",
+      "stage": "match",
+      "message": "OCR Greek 'θε' not found in Strong's"
+    },
+    {
+      "key": "cl:such:6",
+      "stage": "match",
+      "message": "OCR Greek 'ἥδε' not found in Strong's"
+    },
+    {
+      "key": "cl:such-as-should-be-saved:0",
+      "stage": "match",
+      "message": "OCR Greek 'σωζόμενοι' not found in Strong's"
+    },
+    {
+      "key": "cl:such-things-as-one-hath:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:such-things-as-ye-have:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:suffer-not:0",
+      "stage": "match",
+      "message": "OCR Greek 'κωλόω' not found in Strong's"
+    },
+    {
+      "key": "cl:sum:2",
+      "stage": "match",
+      "message": "OCR Greek 'τιµή' not found in Strong's"
+    },
+    {
+      "key": "cl:superstitious-roo:0",
+      "stage": "match",
+      "message": "OCR Greek 'δεισιδαίμων' not found in Strong's"
+    },
+    {
+      "key": "cl:surname-8-onn-s:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπικαλέω' not found in Strong's"
+    },
+    {
+      "key": "cl:swear-sware-sworn:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὄμνυμι' not found in Strong's"
+    },
+    {
+      "key": "cl:sycamore-tree:0",
+      "stage": "match",
+      "message": "OCR Greek 'συκομοραία' not found in Strong's"
+    },
+    {
+      "key": "cl:table-s:3",
+      "stage": "match",
+      "message": "OCR Greek 'σκνήωμα' not found in Strong's"
+    },
+    {
+      "key": "cl:take-en-eth-took:14",
+      "stage": "match",
+      "message": "OCR Greek 'προσδέχοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:taken-from-se:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπορφανίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:tanner:0",
+      "stage": "match",
+      "message": "OCR Greek 'βύρσα' not found in Strong's"
+    },
+    {
+      "key": "cl:tear-s:0",
+      "stage": "match",
+      "message": "OCR Greek 'διδακτικό' not found in Strong's"
+    },
+    {
+      "key": "cl:tbaching:8",
+      "stage": "match",
+      "message": "OCR Greek 'διηγέοµαι' not found in Strong's"
+    },
+    {
+      "key": "cl:tell-before:0",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:tell-in-times-past:0",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:tempter:0",
+      "stage": "match",
+      "message": "OCR Greek 'πειράζων' not found in Strong's"
+    },
+    {
+      "key": "cl:tender:2",
+      "stage": "match",
+      "message": "OCR Greek 'σπλάγχνα' not found in Strong's"
+    },
+    {
+      "key": "cl:terrify-1p:0",
+      "stage": "match",
+      "message": "OCR Greek 'πτυέω' not found in Strong's"
+    },
+    {
+      "key": "cl:thankworthy:18",
+      "stage": "match",
+      "message": "OCR Greek 'ταύτην' not found in Strong's"
+    },
+    {
+      "key": "cl:thankworthy:21",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:dedede:0",
+      "stage": "match",
+      "message": "OCR Greek 'τος' not found in Strong's"
+    },
+    {
+      "key": "cl:that-is-afar-off:0",
+      "stage": "match",
+      "message": "OCR Greek 'δι' not found in Strong's"
+    },
+    {
+      "key": "cl:that-way:0",
+      "stage": "match",
+      "message": "OCR Greek 'τῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:that-which-is-committed:0",
+      "stage": "match",
+      "message": "OCR Greek 'παρακαθήκη' not found in Strong's"
+    },
+    {
+      "key": "cl:the:2",
+      "stage": "match",
+      "message": "OCR Greek 'ταύτην' not found in Strong's"
+    },
+    {
+      "key": "cl:the:3",
+      "stage": "match",
+      "message": "OCR Greek 'αὑτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:thee-wuat-havei-to-do-with:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:thee-what-have-we-to-do-with:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:their-own:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:their-own:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:their-own-pleasure:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:their-own-selves:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῦς' not found in Strong's"
+    },
+    {
+      "key": "cl:them-amonea:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:themselves:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῦς' not found in Strong's"
+    },
+    {
+      "key": "cl:themselves:5",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:themselves:7",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:themselves:8",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτούς' not found in Strong's"
+    },
+    {
+      "key": "cl:they-themselves:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:themselves-mone:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:then:6",
+      "stage": "match",
+      "message": "OCR Greek 'ἄραγε' not found in Strong's"
+    },
+    {
+      "key": "cl:thereat:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῆς' not found in Strong's"
+    },
+    {
+      "key": "cl:no:0",
+      "stage": "match",
+      "message": "OCR Greek 'ταύτης' not found in Strong's"
+    },
+    {
+      "key": "cl:therein:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:thereinto:0",
+      "stage": "match",
+      "message": "OCR Greek 'αυτην' not found in Strong's"
+    },
+    {
+      "key": "cl:thereof:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτῳ' not found in Strong's"
+    },
+    {
+      "key": "cl:these:1",
+      "stage": "match",
+      "message": "OCR Greek 'οὗτοι' not found in Strong's"
+    },
+    {
+      "key": "cl:these:2",
+      "stage": "match",
+      "message": "OCR Greek 'αὗται' not found in Strong's"
+    },
+    {
+      "key": "cl:these:8",
+      "stage": "match",
+      "message": "OCR Greek 'ταύτας' not found in Strong's"
+    },
+    {
+      "key": "cl:these-things:4",
+      "stage": "match",
+      "message": "OCR Greek 'τάδε' not found in Strong's"
+    },
+    {
+      "key": "cl:they-themselves:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:they:1",
+      "stage": "match",
+      "message": "OCR Greek 'κἀκεῖνοι' not found in Strong's"
+    },
+    {
+      "key": "cl:they:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'αιτιγες' not found in Strong's"
+    },
+    {
+      "key": "cl:thine:4",
+      "stage": "match",
+      "message": "OCR Greek 'τι' not found in Strong's"
+    },
+    {
+      "key": "cl:things-the:2",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-that-be:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-that-belong-to-rue:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-that-be-tuhose:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-which-are-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:tained-in-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-which-be-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-which-concern:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:things-which-make-for:0",
+      "stage": "match",
+      "message": "OCR Greek 'τά' not found in Strong's"
+    },
+    {
+      "key": "cl:think-on:1",
+      "stage": "match",
+      "message": "OCR Greek 'μογίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:this:10",
+      "stage": "match",
+      "message": "OCR Greek 'ταύτην' not found in Strong's"
+    },
+    {
+      "key": "cl:thither:0",
+      "stage": "match",
+      "message": "OCR Greek 'ούτων' not found in Strong's"
+    },
+    {
+      "key": "cl:this-very-thing-upon:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:this-wise:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὕτως' not found in Strong's"
+    },
+    {
+      "key": "cl:thorns-or:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνάνθινος' not found in Strong's"
+    },
+    {
+      "key": "cl:those:6",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοι' not found in Strong's"
+    },
+    {
+      "key": "cl:those:7",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:coming-on:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'τᾶ' not found in Strong's"
+    },
+    {
+      "key": "cl:thousand-f1frr:0",
+      "stage": "match",
+      "message": "OCR Greek 'πένε' not found in Strong's"
+    },
+    {
+      "key": "cl:threaten-rp:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπελέω' not found in Strong's"
+    },
+    {
+      "key": "cl:eleven:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'οἵο.' not found in Strong's"
+    },
+    {
+      "key": "cl:throng:3",
+      "stage": "match",
+      "message": "OCR Greek 'συμπνίγνω' not found in Strong's"
+    },
+    {
+      "key": "cl:thine-own:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἐαυτόν' not found in Strong's"
+    },
+    {
+      "key": "cl:thine-own-self:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱ' not found in Strong's"
+    },
+    {
+      "key": "cl:thine-rmar-18:0",
+      "stage": "match",
+      "message": "OCR Greek 'σόν' not found in Strong's"
+    },
+    {
+      "key": "cl:time-to-come-acarys-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:time-for-a-long:0",
+      "stage": "match",
+      "message": "OCR Greek 'χρόνοι' not found in Strong's"
+    },
+    {
+      "key": "cl:time-for-this:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:time-come-ervtt:0",
+      "stage": "match",
+      "message": "OCR Greek 'πίμπλημι' not found in Strong's"
+    },
+    {
+      "key": "cl:time-past:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'προεῖπον' not found in Strong's"
+    },
+    {
+      "key": "cl:to-day:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἥμερον' not found in Strong's"
+    },
+    {
+      "key": "cl:transfigured-zr:0",
+      "stage": "match",
+      "message": "OCR Greek 'μεταμορφοόμαι' not found in Strong's"
+    },
+    {
+      "key": "cl:tread-out-the-corn:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'κορβανᾶς' not found in Strong's"
+    },
+    {
+      "key": "cl:tribute:2",
+      "stage": "match",
+      "message": "OCR Greek 'κῆσος' not found in Strong's"
+    },
+    {
+      "key": "cl:trim:0",
+      "stage": "match",
+      "message": "OCR Greek 'κοσµέω' not found in Strong's"
+    },
+    {
+      "key": "cl:trust-committed-to-my:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐπιστεύθην' not found in Strong's"
+    },
+    {
+      "key": "cl:turn-aside:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκτρέπομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:turn-away:3",
+      "stage": "match",
+      "message": "OCR Greek 'ἀποτρέπομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:turn-away:4",
+      "stage": "match",
+      "message": "OCR Greek 'µεθίστηµι' not found in Strong's"
+    },
+    {
+      "key": "cl:turned-zr:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἐκτρέπομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:under:5",
+      "stage": "match",
+      "message": "OCR Greek 'κατωτέρω' not found in Strong's"
+    },
+    {
+      "key": "cl:understand:2",
+      "stage": "match",
+      "message": "OCR Greek 'νοέω' not found in Strong's"
+    },
+    {
+      "key": "cl:understand:4",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:unholy-thing:0",
+      "stage": "match",
+      "message": "OCR Greek 'κοινόν' not found in Strong's"
+    },
+    {
+      "key": "cl:unprofitable:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνωφελές' not found in Strong's"
+    },
+    {
+      "key": "cl:unprofitable-become:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀχρειόομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:untaken-away:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνακαλυπτάμενον' not found in Strong's"
+    },
+    {
+      "key": "cl:unto:31",
+      "stage": "match",
+      "message": "OCR Greek 'δά' not found in Strong's"
+    },
+    {
+      "key": "cl:urge:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐγέχω' not found in Strong's"
+    },
+    {
+      "key": "cl:us-ao:0",
+      "stage": "match",
+      "message": "OCR Greek 'ας' not found in Strong's"
+    },
+    {
+      "key": "cl:uttermost-of-your-matter:0",
+      "stage": "match",
+      "message": "OCR Greek 'διαγνώσομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:vapour:0",
+      "stage": "match",
+      "message": "OCR Greek 'ατµίς' not found in Strong's"
+    },
+    {
+      "key": "cl:vehemently:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'κάλυμμα' not found in Strong's"
+    },
+    {
+      "key": "cl:veil-wutcnr:0",
+      "stage": "match",
+      "message": "OCR Greek 'τι' not found in Strong's"
+    },
+    {
+      "key": "cl:very:3",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτήν' not found in Strong's"
+    },
+    {
+      "key": "cl:very:4",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτά' not found in Strong's"
+    },
+    {
+      "key": "cl:very-thing:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:very-thing-rms:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:vigilant:0",
+      "stage": "match",
+      "message": "OCR Greek 'νηφάλιος' not found in Strong's"
+    },
+    {
+      "key": "cl:vigilant-88:0",
+      "stage": "match",
+      "message": "OCR Greek 'γρηγορέω' not found in Strong's"
+    },
+    {
+      "key": "cl:violence-svrrer:0",
+      "stage": "match",
+      "message": "OCR Greek 'βιάζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:wake:0",
+      "stage": "match",
+      "message": "OCR Greek 'γρηγορέω' not found in Strong's"
+    },
+    {
+      "key": "cl:want-rp-1na:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'στρατεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:ware-of-1:2",
+      "stage": "match",
+      "message": "OCR Greek 'συνεῖδον' not found in Strong's"
+    },
+    {
+      "key": "cl:varfare:0",
+      "stage": "match",
+      "message": "OCR Greek 'στρατεύω' not found in Strong's"
+    },
+    {
+      "key": "cl:watch-kp-1ng:1",
+      "stage": "match",
+      "message": "OCR Greek 'γρηγορέω' not found in Strong's"
+    },
+    {
+      "key": "cl:watchful:0",
+      "stage": "match",
+      "message": "OCR Greek 'γρηγορέω' not found in Strong's"
+    },
+    {
+      "key": "cl:watering-tead-away:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀπαγαγὼ' not found in Strong's"
+    },
+    {
+      "key": "cl:we:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ὁδῷ' not found in Strong's"
+    },
+    {
+      "key": "cl:go:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'κί' not found in Strong's"
+    },
+    {
+      "key": "cl:weak-things:0",
+      "stage": "match",
+      "message": "OCR Greek 'γνωστόν' not found in Strong's"
+    },
+    {
+      "key": "cl:weak-things:1",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:we-know:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀσθενῆ' not found in Strong's"
+    },
+    {
+      "key": "cl:weaker:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀσθενεστέρος' not found in Strong's"
+    },
+    {
+      "key": "cl:weak:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:well-verry:1",
+      "stage": "match",
+      "message": "OCR Greek 'κάλλιων' not found in Strong's"
+    },
+    {
+      "key": "cl:well-verry:2",
+      "stage": "match",
+      "message": "OCR Greek 'βελτίων' not found in Strong's"
+    },
+    {
+      "key": "cl:well-pleasing-wuicu-is:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:what-manner-of:1-2",
+      "stage": "match",
+      "message": "OCR Greek 'τιν' not found in Strong's"
+    },
+    {
+      "key": "cl:what-things-soever:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:what-was-befallen-to:0",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:what-have-we-to-do-with:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:what-way:5",
+      "stage": "match",
+      "message": "OCR Greek 'τι' not found in Strong's"
+    },
+    {
+      "key": "cl:what-way:2-2",
+      "stage": "match",
+      "message": "OCR Greek 'ὅσα' not found in Strong's"
+    },
+    {
+      "key": "cl:when-as-yet-he-had-no:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὐκ' not found in Strong's"
+    },
+    {
+      "key": "cl:spent:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὥρας' not found in Strong's"
+    },
+    {
+      "key": "cl:morrow:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'οἵτινες' not found in Strong's"
+    },
+    {
+      "key": "cl:to-deceive:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὴν' not found in Strong's"
+    },
+    {
+      "key": "cl:wherefore-orw-herefore:10",
+      "stage": "match",
+      "message": "OCR Greek 'τί' not found in Strong's"
+    },
+    {
+      "key": "cl:wherefore-orw-herefore:16",
+      "stage": "match",
+      "message": "OCR Greek 'ἄραγε' not found in Strong's"
+    },
+    {
+      "key": "cl:wheresoever:0",
+      "stage": "match",
+      "message": "OCR Greek 'μα' not found in Strong's"
+    },
+    {
+      "key": "cl:whereon:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὅν' not found in Strong's"
+    },
+    {
+      "key": "cl:whereinsoever:0",
+      "stage": "match",
+      "message": "OCR Greek 'τίνων' not found in Strong's"
+    },
+    {
+      "key": "cl:whether:7",
+      "stage": "match",
+      "message": "OCR Greek 'πότερος' not found in Strong's"
+    },
+    {
+      "key": "cl:wherewith-soever:0",
+      "stage": "match",
+      "message": "OCR Greek 'οσα' not found in Strong's"
+    },
+    {
+      "key": "cl:whether-or-not:7",
+      "stage": "match",
+      "message": "OCR Greek 'αὕτη' not found in Strong's"
+    },
+    {
+      "key": "cl:which-concern-rue-tures:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:which-is-spoken:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:which-make-for-rue-rurnes:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:which-ruose:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὅσα' not found in Strong's"
+    },
+    {
+      "key": "cl:which-thing-s:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἅτινα' not found in Strong's"
+    },
+    {
+      "key": "cl:while:10",
+      "stage": "match",
+      "message": "OCR Greek 'ὀλίγον' not found in Strong's"
+    },
+    {
+      "key": "cl:while-a-goon:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἡμέρας' not found in Strong's"
+    },
+    {
+      "key": "cl:white-rp:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἱο.' not found in Strong's"
+    },
+    {
+      "key": "cl:wicked-one-rue:2",
+      "stage": "match",
+      "message": "OCR Greek 'ηναικεος' not found in Strong's"
+    },
+    {
+      "key": "cl:will-have:0",
+      "stage": "match",
+      "message": "OCR Greek 'παπα' not found in Strong's"
+    },
+    {
+      "key": "cl:wind-driven-with-the:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἀνεμίζομαι' not found in Strong's"
+    },
+    {
+      "key": "cl:wine-press:1",
+      "stage": "match",
+      "message": "OCR Greek 'ληνό' not found in Strong's"
+    },
+    {
+      "key": "cl:wink-at:0",
+      "stage": "match",
+      "message": "OCR Greek 'ὑπερεῖδον' not found in Strong's"
+    },
+    {
+      "key": "cl:wish-cay:0",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:continue:0",
+      "stage": "match",
+      "message": "OCR Greek 'τα' not found in Strong's"
+    },
+    {
+      "key": "cl:without-thoose-things-that-are:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:without-any:0",
+      "stage": "match",
+      "message": "OCR Greek 'μηδεμίαν' not found in Strong's"
+    },
+    {
+      "key": "cl:witness-also-ear:2",
+      "stage": "match",
+      "message": "OCR Greek 'συνεπιµαρτυρέω' not found in Strong's"
+    },
+    {
+      "key": "cl:witness-opraty:0",
+      "stage": "match",
+      "message": "OCR Greek 'µαρτυρέω' not found in Strong's"
+    },
+    {
+      "key": "cl:woe-s:9",
+      "stage": "match",
+      "message": "OCR Greek 'θήλεια' not found in Strong's"
+    },
+    {
+      "key": "cl:wonder-kp-rn:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐθαύμαζον' not found in Strong's"
+    },
+    {
+      "key": "cl:wonder-at:0",
+      "stage": "match",
+      "message": "OCR Greek 'ς«ς' not found in Strong's"
+    },
+    {
+      "key": "cl:wonderful-thing:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:word-srrv-a:2",
+      "stage": "match",
+      "message": "OCR Greek 'εἶπον' not found in Strong's"
+    },
+    {
+      "key": "cl:workman:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἐονάτης' not found in Strong's"
+    },
+    {
+      "key": "cl:world-began-since:0",
+      "stage": "match",
+      "message": "OCR Greek 'αἰώνος' not found in Strong's"
+    },
+    {
+      "key": "cl:world-standeth-wuts-tue:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸν' not found in Strong's"
+    },
+    {
+      "key": "cl:worse:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὸ' not found in Strong's"
+    },
+    {
+      "key": "cl:worse-thing-a:0",
+      "stage": "match",
+      "message": "OCR Greek 'χειρόν' not found in Strong's"
+    },
+    {
+      "key": "cl:worthy-deed-very:1",
+      "stage": "match",
+      "message": "OCR Greek 'οἶδα' not found in Strong's"
+    },
+    {
+      "key": "cl:wound:1",
+      "stage": "match",
+      "message": "OCR Greek 'πλεγή' not found in Strong's"
+    },
+    {
+      "key": "cl:wrangling-without:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἐντυλίττω' not found in Strong's"
+    },
+    {
+      "key": "cl:wrestle-not-we:0",
+      "stage": "match",
+      "message": "OCR Greek 'οὐκ' not found in Strong's"
+    },
+    {
+      "key": "cl:ye:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἴα' not found in Strong's"
+    },
+    {
+      "key": "cl:ye-yourselves:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:ye-yourselves:2",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:yell-bout:0",
+      "stage": "match",
+      "message": "OCR Greek 'πλείους' not found in Strong's"
+    },
+    {
+      "key": "cl:yield-p:4",
+      "stage": "match",
+      "message": "OCR Greek 'παριστάνω' not found in Strong's"
+    },
+    {
+      "key": "cl:ar:0-9",
+      "stage": "match",
+      "message": "OCR Greek 'νει' not found in Strong's"
+    },
+    {
+      "key": "cl:you-yourselves:0",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:young:1",
+      "stage": "match",
+      "message": "OCR Greek 'νεώτερος' not found in Strong's"
+    },
+    {
+      "key": "cl:you:3-2",
+      "stage": "match",
+      "message": "OCR Greek 'νεώτερος' not found in Strong's"
+    },
+    {
+      "key": "cl:younger:1",
+      "stage": "match",
+      "message": "OCR Greek 'νεώτερος' not found in Strong's"
+    },
+    {
+      "key": "cl:your-own:4",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:your-own-conceits:0",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:your-affairs:0",
+      "stage": "match",
+      "message": "OCR Greek 'φρονιμοι' not found in Strong's"
+    },
+    {
+      "key": "cl:your-own-selves:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτῶν' not found in Strong's"
+    },
+    {
+      "key": "cl:your-behalf-oy:2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:your-state:0",
+      "stage": "match",
+      "message": "OCR Greek 'τὰ' not found in Strong's"
+    },
+    {
+      "key": "cl:yourselves-for:1",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:yourselves:0-2",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:yourselves:0-3",
+      "stage": "match",
+      "message": "OCR Greek 'ἑαυτοῖς' not found in Strong's"
+    },
+    {
+      "key": "cl:yourselves:0-4",
+      "stage": "match",
+      "message": "OCR Greek 'αὐτοί' not found in Strong's"
+    },
+    {
+      "key": "cl:youthful:0",
+      "stage": "match",
+      "message": "OCR Greek 'γεωτερικός' not found in Strong's"
+    }
+  ],
+  "warning_count": 907,
+  "file_sha256": "3c9821d71e1dd1f9523c0c010a3683190362e016ddcb9baf30f25839de41381c",
+  "entries": 9381,
+  "strongs_matched": 8474
+}

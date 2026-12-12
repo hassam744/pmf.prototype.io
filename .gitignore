@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+# Large generated / source data: rebuilt with `python -m ingest extract ...`
+data/raw/
+data/sources/*.pdf
+data/review/
+data/processed/*.jsonl

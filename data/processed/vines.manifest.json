@@ -1,0 +1,2143 @@
+{
+  "source": "vines",
+  "source_info": {
+    "name": "Vine's Expository Dictionary of New Testament Words",
+    "type": "website",
+    "url": "https://studybible.info/vines/"
+  },
+  "source_version": "studybible.info crawl; 3438 cached pages",
+  "extracted_at": "2026-12-11T22:33:08Z",
+  "counts": {
+    "word_knowledge_base": 7725
+  },
+  "warnings": [
+    {
+      "key": "According_to__a4e6d857.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Across__1d974918.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Afore_Aforehand__2d24f1d2.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Against__3b1a9b9f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Alike__ee760252.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Although__b21b299a.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Among__0483149d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Anon__7a2bbe23.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Any__3c117cad.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Anything__97329bc0.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Around__01502cd9.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "As__85658951.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Astonish_Astonishment__8992792a.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "At__99c09b9e.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Aught__d305ee53.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Await__f09736bc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Away__b2e02aa2.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Bear_animal___5cddc6f1.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Because__9e17c882.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Being__266f4880.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Belong__0fc1857d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Bewray__c50280be.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Boisterous__174fc1e1.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Both__3137e9d6.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "By__bb3c53f5.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Concern_-eth___00630e4d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Concerning__3e339f24.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Concupiscence__036a1cfd.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Conditions__74745997.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Confidence_Noun_or_Verb_with_have_quot_Confident_-ly_quot___0c675831.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Consecrate__34219ab4.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Contemptible__122f9bda.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Coupled__20398cb7.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Crave__a0b8f86d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Curious__4360a54b.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Delicacies__dc78d7a9.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Demand__aa494446.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Deride__607b81c4.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Devotion__cd92830d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Doomed__3bedd9dc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Down__3b41914f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Dressed__a2f5e751.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Dresser__89dd4bde.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "During__edfbcb43.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Engrafted__ed70b78a.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Ephphatha__b6030a54.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Ere__030a4a65.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Even_Adjective___1d29a423.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Expire__364c5a29.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Faithfulness__a5c0de68.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "For_and_Forasmuch__a2444295.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Forward_be_Forwardness__095ab5e2.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Frankly__76cb694c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Furtherance__5552e556.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Garment__5279f2fe.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Goatskin__1b98a484.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Godward__c0360b3c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Grudgingly__4983895d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Hands_lay_hands_on___55c4b85c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Henceforth_from_and_negatives_Henceforward__3b3dbbe2.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Hereafter__5f21f322.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Hereby__25a2fc3d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Herein__a866328d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Hereof__321d5d78.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Hereunto__bda7e4dc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "His_His_own__33cadd15.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Hitherto__35028ab0.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Inflicted__4b52a7b5.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "It__83b3458b.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Itself__d44a1cea.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Lament__9a8fbfbd.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Lee__0026faf3.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Licence__a2ee46b6.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Light_to_light_upon___a14f10fc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Lively__7146b3ff.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Lower_Verb_to_let_down___dbdfaf79.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Mainsail__bc3f7cdf.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Marred__98182b6a.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Me__b971eb08.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Men__f53d7307.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Midday__45e3365f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Mixed_with___7aa947d9.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Musician__2041e212.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Mutual__d61a961f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Namely__aa4ec46e.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Neighborhood__1ef5b36e.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Nephews__c9b11a73.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Next_day__60dc67e8.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "No_man_No_one_Neither_any_man__4b58ef92.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Notwithstanding__c811241c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Of__52364fa5.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Omitted__f06468b4.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "One_another_or_One_..._another_One_..._the_other__f59ce729.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Our_Ours__0543f3b8.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Ourselves__d9468224.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Out_Out_of__a72b5ca0.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Over_Over_against__386c922a.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Own_Adjective___b62bd1aa.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Owneth__ba621974.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Palm_of_the_hand___6f28c30f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Partly__e02bd28f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Pipers__c3e0570e.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Plentifully__f23b7123.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Premeditate__d262e423.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Prison_Keeper__e4c33bb6.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Protest__91515118.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Quicksands__f1e1a5e7.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Raiment__7e0c42bc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Revenge_and_Revenger__4aae2d65.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Rise_Rising__c70ec29d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Scoffers__6209ef36.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Selfsame__583ddeed.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Separations__ab9d90f1.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Shamefully_entreat___8d66ea5a.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "She__f6ea760c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Shewbread__2118a7bf.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Similitude__7d5e6770.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "So__92ffbe79.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Some_Someone_Something_Somewhat__c517feb6.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Speaker_chief___a173dd0b.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Special__4b87b744.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Speed_Speedily__5972d393.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Straitly__b7c7bd0e.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Strike__224952dc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Study__ea777a50.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Subtilty__c7f31793.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Such_as__20f211d3.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Support__cbc01c32.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Surely__0157a3ea.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Tempter__7b6f0ce8.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thee__3f8367f3.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Their_Theirs__8ab15471.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Them_Themselves__0069b00c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thereabout__a334b48b.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thereat__d64e5859.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thereby__eb0c0f06.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Therein_Thereinto_Thereof_Thereon_Thereout_Thereto_Thereunto_Thereupon_Therewith__954508bb.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "They_They_themselves__e936488c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "This_These__07ac02bb.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thither_Thitherward__5d3c4853.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thoroughly_thoroughly___4eab8f80.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thou__90f91795.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Thy_Thine_Thine_own_Thyself__97b1b4d6.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Trow__467339bc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Unawares__735ed7db.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Unwilling__e9c9755d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Up__9088d6d9.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Uppermost__bc766a69.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Urge__1fcdc845.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Us__7b2177bc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Usury__60e43b13.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Vehement__b40d5a0c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Very__51f24518.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Voluntary__9168cb79.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Wail_Wailing__8dddc6e0.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Was_Wast_Were_Wert__e80663a5.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "We__0fc3f191.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Well-nigh__4810dc21.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "What__cbd5aaaa.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Whatsoever__6a80a3a0.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Wherefore__a240ed83.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Which__e6eded0d.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "While_Whiles_Whilst__5978a31b.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Who_Whom_Whose__57e34827.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Whoso_Whosoever__61e444b9.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Willingly__eac6b2bf.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Window__2239ff9f.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Within__1056f778.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Without__cbd93681.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Wonderful_thing_Work___1348aeaa.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Wot__555d1607.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Would__37af32ac.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Ye_You_Yourselves_Your_own_selves__acf8e1bc.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Yet__6a2f128c.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "Your_Yours__b951fcd9.html",
+      "stage": "parse",
+      "message": "no sub-entries found (unusual layout)"
+    },
+    {
+      "key": "vines:abundance-abundant-abundantly-abound:d-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1537'"
+    },
+    {
+      "key": "vines:adjure:3",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1722 + G3726'"
+    },
+    {
+      "key": "vines:all:c-1",
+      "stage": "join",
+      "message": "transliteration 'hosa' vs Strong's 'hósos'"
+    },
+    {
+      "key": "vines:alone-let-alone:b-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2651'"
+    },
+    {
+      "key": "vines:alway-always:4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3839 + G3842'"
+    },
+    {
+      "key": "vines:amen:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 26'"
+    },
+    {
+      "key": "vines:amend:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2192 + G2866'"
+    },
+    {
+      "key": "vines:another:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G243 + G2087'"
+    },
+    {
+      "key": "vines:apart:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2596 + G2398'"
+    },
+    {
+      "key": "vines:apparel-apparelled:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2066 + G2067'"
+    },
+    {
+      "key": "vines:appearance:a-4",
+      "stage": "join",
+      "message": "transliteration 'eidea' vs Strong's 'phantázō'"
+    },
+    {
+      "key": "vines:asleep-sleep:c-1",
+      "stage": "join",
+      "message": "transliteration 'hupnos' vs Strong's 'hypoménō'"
+    },
+    {
+      "key": "vines:assurance-assure-assuredly:b-3",
+      "stage": "join",
+      "message": "transliteration 'peitho' vs Strong's 'opheilḗ'"
+    },
+    {
+      "key": "vines:authority:b-2",
+      "stage": "join",
+      "message": "transliteration 'katexousiazo' vs Strong's 'euōdía'"
+    },
+    {
+      "key": "vines:awe:1",
+      "stage": "join",
+      "message": "transliteration 'deos' vs Strong's 'phobéō'"
+    },
+    {
+      "key": "vines:baggage:1",
+      "stage": "join",
+      "message": "transliteration 'episkeuazo' vs Strong's 'aposkeuázō'"
+    },
+    {
+      "key": "vines:banded:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G4160 + G4963'"
+    },
+    {
+      "key": "vines:behold-beheld:4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2396 + G2400'"
+    },
+    {
+      "key": "vines:behold-beheld:5",
+      "stage": "join",
+      "message": "transliteration 'epide' vs Strong's 'epeîdon'"
+    },
+    {
+      "key": "vines:better:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2570 + G3123'"
+    },
+    {
+      "key": "vines:between:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G303 + G3349'"
+    },
+    {
+      "key": "vines:bid-bidden-bade-bid-again:3",
+      "stage": "join",
+      "message": "transliteration 'eipon' vs Strong's 'légō'"
+    },
+    {
+      "key": "vines:bid-farewell:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G575 + G782'"
+    },
+    {
+      "key": "vines:bond:5",
+      "stage": "join",
+      "message": "transliteration 'gramma' vs Strong's 'gongysmós'"
+    },
+    {
+      "key": "vines:bounty-bountifully:3",
+      "stage": "join",
+      "message": "transliteration 'charis' vs Strong's 'hadrótēs'"
+    },
+    {
+      "key": "vines:break-breaker-breaking-brake:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2806'"
+    },
+    {
+      "key": "vines:briefly:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1223 + G3641'"
+    },
+    {
+      "key": "vines:burst-asunder:2",
+      "stage": "join",
+      "message": "transliteration 'lakeo / lasko' vs Strong's 'láschō'"
+    },
+    {
+      "key": "vines:call-called-calling:a-11",
+      "stage": "join",
+      "message": "transliteration 'chrematizo' vs Strong's 'phaûlos'"
+    },
+    {
+      "key": "vines:call-called-calling:a-12",
+      "stage": "join",
+      "message": "transliteration 'eipon' vs Strong's 'légō'"
+    },
+    {
+      "key": "vines:can-canst-could-cannot:5",
+      "stage": "join",
+      "message": "transliteration 'oida' vs Strong's 'eídō'"
+    },
+    {
+      "key": "vines:can-canst-could-cannot:6",
+      "stage": "join",
+      "message": "transliteration 'esti' vs Strong's 'eimí'"
+    },
+    {
+      "key": "vines:care-noun-and-verb-careful-carefully-carefulness:c-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4708'"
+    },
+    {
+      "key": "vines:carpenter:1",
+      "stage": "join",
+      "message": "transliteration 'tekton' vs Strong's 'Phoînix'"
+    },
+    {
+      "key": "vines:cast:a-9",
+      "stage": "join",
+      "message": "transliteration 'amphiballo' vs Strong's 'bállō'"
+    },
+    {
+      "key": "vines:cast:a-17",
+      "stage": "join",
+      "message": "transliteration 'ektithemi' vs Strong's 'dialogízomai'"
+    },
+    {
+      "key": "vines:catch:3",
+      "stage": "join",
+      "message": "transliteration 'agreuo' vs Strong's 'abarḗs'"
+    },
+    {
+      "key": "vines:catch:5",
+      "stage": "join",
+      "message": "transliteration 'zogreo' vs Strong's 'Alexandreús'"
+    },
+    {
+      "key": "vines:cattle:2",
+      "stage": "join",
+      "message": "transliteration 'ktenos' vs Strong's 'basíleios'"
+    },
+    {
+      "key": "vines:cause-noun-and-verb:a-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for '473 5127'"
+    },
+    {
+      "key": "vines:cause-noun-and-verb:a-5",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1223 5124'"
+    },
+    {
+      "key": "vines:cause-noun-and-verb:a-6",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1752 5127'"
+    },
+    {
+      "key": "vines:cause-noun-and-verb:a-7",
+      "stage": "join",
+      "message": "no Strong's Greek match for '473 5484'"
+    },
+    {
+      "key": "vines:cause-noun-and-verb:a-8",
+      "stage": "join",
+      "message": "no Strong's Greek match for '846 5124'"
+    },
+    {
+      "key": "vines:chamberlain:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1909 + G2849'"
+    },
+    {
+      "key": "vines:chance:2",
+      "stage": "join",
+      "message": "transliteration 'ei tuchoi' vs Strong's 'tynchánō'"
+    },
+    {
+      "key": "vines:chief-chiefest-chiefly:d-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3029'"
+    },
+    {
+      "key": "vines:clothing-cloths-clothes-cloke-coat:1",
+      "stage": "join",
+      "message": "transliteration 'phelones / phailones' vs Strong's 'apárti'"
+    },
+    {
+      "key": "vines:commend-commendation:a-5",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4921'"
+    },
+    {
+      "key": "vines:commit-commission:b-2",
+      "stage": "join",
+      "message": "transliteration 'epitrope' vs Strong's 'aneúthetos'"
+    },
+    {
+      "key": "vines:commodius-not:1",
+      "stage": "join",
+      "message": "transliteration 'aneuthetos' vs Strong's 'epitropḗ'"
+    },
+    {
+      "key": "vines:common-commonly:a-1",
+      "stage": "join",
+      "message": "transliteration 'koinos' vs Strong's 'Knídos'"
+    },
+    {
+      "key": "vines:conceits:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1722 + G1438'"
+    },
+    {
+      "key": "vines:conceits:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3844 + G1438'"
+    },
+    {
+      "key": "vines:concourse:1",
+      "stage": "join",
+      "message": "transliteration 'suntrophe' vs Strong's 'systrophḗ'"
+    },
+    {
+      "key": "vines:consent:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '575 3391'"
+    },
+    {
+      "key": "vines:consent:b-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1537 4859'"
+    },
+    {
+      "key": "vines:consider:1",
+      "stage": "join",
+      "message": "transliteration 'eidon' vs Strong's 'horáō'"
+    },
+    {
+      "key": "vines:consider:4",
+      "stage": "join",
+      "message": "transliteration 'noeo' vs Strong's 'noiéō'"
+    },
+    {
+      "key": "vines:content-to-be-contentment:a-1",
+      "stage": "join",
+      "message": "transliteration 'arkeo' vs Strong's 'akánthinos'"
+    },
+    {
+      "key": "vines:continual-continually-see-also-continue:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1519 5056'"
+    },
+    {
+      "key": "vines:continual-continually-see-also-continue:a-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1275'"
+    },
+    {
+      "key": "vines:continual-continually-see-also-continue:a-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1519 1336'"
+    },
+    {
+      "key": "vines:correct-correction-corrector-correcting:b-1",
+      "stage": "join",
+      "message": "transliteration 'paideuo' vs Strong's 'anáptō'"
+    },
+    {
+      "key": "vines:corrupt-verb-and-adjective-corruption-corruptible-incorrupti:b-4",
+      "stage": "join",
+      "message": "transliteration 'aphthoria' vs Strong's 'phthorá'"
+    },
+    {
+      "key": "vines:countenance:3",
+      "stage": "join",
+      "message": "transliteration 'eidea' vs Strong's 'idéa'"
+    },
+    {
+      "key": "vines:courteous-courteously:a-1",
+      "stage": "join",
+      "message": "transliteration 'tapeinophron' vs Strong's 'philóphrōn'"
+    },
+    {
+      "key": "vines:creep-creeping-crept:a-2",
+      "stage": "join",
+      "message": "transliteration 'pareisduno' vs Strong's 'anastrophḗ'"
+    },
+    {
+      "key": "vines:curse-cursing-noun-and-verb-cursed-accursed:a-3",
+      "stage": "join",
+      "message": "transliteration 'anathema' vs Strong's 'áge'"
+    },
+    {
+      "key": "vines:desire-noun-and-verb-desirous:b-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2442'"
+    },
+    {
+      "key": "vines:disease-diseased-be:b-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2192 2560'"
+    },
+    {
+      "key": "vines:dispute-disputer-disputing:a-3",
+      "stage": "join",
+      "message": "transliteration 'diaparatribe' vs Strong's 'paradiatribḗ'"
+    },
+    {
+      "key": "vines:divers:a-1",
+      "stage": "join",
+      "message": "transliteration 'disphoros' vs Strong's 'diáphoros'"
+    },
+    {
+      "key": "vines:division:2",
+      "stage": "join",
+      "message": "transliteration 'dichostasia' vs Strong's 'diaphanḗs'"
+    },
+    {
+      "key": "vines:doubt-be-in-make-to-doubtful-doubting:a-6",
+      "stage": "join",
+      "message": "no Strong's Greek match for '5590 142'"
+    },
+    {
+      "key": "vines:dust:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '5522'"
+    },
+    {
+      "key": "vines:early:a-1",
+      "stage": "join",
+      "message": "transliteration 'othros' vs Strong's 'órthros'"
+    },
+    {
+      "key": "vines:earnest-earnestness-earnestly:d-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1722 1616'"
+    },
+    {
+      "key": "vines:eat-eat-with-eating:a-9",
+      "stage": "join",
+      "message": "no Strong's Greek match for '3542 2192'"
+    },
+    {
+      "key": "vines:enroll-enrollment:b-1",
+      "stage": "join",
+      "message": "transliteration 'apagraphe' vs Strong's 'apographḗ'"
+    },
+    {
+      "key": "vines:exceed-exceeding-exceedingly:b-6",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G4053'"
+    },
+    {
+      "key": "vines:faint:2",
+      "stage": "join",
+      "message": "transliteration 'enkakeo / ekkakeo' vs Strong's 'ekkakéō'"
+    },
+    {
+      "key": "vines:fellow:where",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'the most authentic mss. have heterois'"
+    },
+    {
+      "key": "vines:fill-fill-up:a-5",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4130'"
+    },
+    {
+      "key": "vines:fill-fill-up:a-6",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1705'"
+    },
+    {
+      "key": "vines:flesh:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 111'"
+    },
+    {
+      "key": "vines:follow-follow-after:10",
+      "stage": "join",
+      "message": "transliteration 'epeimi' vs Strong's 'epí'"
+    },
+    {
+      "key": "vines:forbear-forbearance:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 183'"
+    },
+    {
+      "key": "vines:forefather:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G4253 + G3962'"
+    },
+    {
+      "key": "vines:form-noun:from-gillford",
+      "stage": "join",
+      "message": "no Strong's Greek match for '\" pp. 16'"
+    },
+    {
+      "key": "vines:foundation-to-lay-founded:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2310'"
+    },
+    {
+      "key": "vines:frankincense:1",
+      "stage": "join",
+      "message": "transliteration 'libanos' vs Strong's 'epóptēs'"
+    },
+    {
+      "key": "vines:fraud:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G575 + G5302'"
+    },
+    {
+      "key": "vines:fruit-bear-fruitful-unfruitful:a-2",
+      "stage": "join",
+      "message": "transliteration 'genema' vs Strong's 'gínomai'"
+    },
+    {
+      "key": "vines:gather-gathering:a-6",
+      "stage": "join",
+      "message": "transliteration 'athroizo' vs Strong's 'áthlēsis'"
+    },
+    {
+      "key": "vines:give:9",
+      "stage": "join",
+      "message": "transliteration 'doreo' vs Strong's 'aisthánomai'"
+    },
+    {
+      "key": "vines:glory-to-boast-glorying:a-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2744'"
+    },
+    {
+      "key": "vines:grief-grieve:b-2",
+      "stage": "join",
+      "message": "transliteration 'sunlupeo' vs Strong's 'syllypéō'"
+    },
+    {
+      "key": "vines:hades:1",
+      "stage": "join",
+      "message": "transliteration 'hades' vs Strong's 'háidēs'"
+    },
+    {
+      "key": "vines:handle:4",
+      "stage": "join",
+      "message": "transliteration 'antimazo' vs Strong's 'atimázō'"
+    },
+    {
+      "key": "vines:haply-if-lest:1",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1487 + G686'"
+    },
+    {
+      "key": "vines:haply-if-lest:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1487 + G686 + G1065'"
+    },
+    {
+      "key": "vines:haply-if-lest:5",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3381 + G4458'"
+    },
+    {
+      "key": "vines:hard-harden-hardening-hardness:b-1",
+      "stage": "join",
+      "message": "transliteration 'skelerotes' vs Strong's 'sklērótēs'"
+    },
+    {
+      "key": "vines:he-that:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3739 + G1065'"
+    },
+    {
+      "key": "vines:heir:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 177'"
+    },
+    {
+      "key": "vines:help-holpen:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '484'"
+    },
+    {
+      "key": "vines:herd:1",
+      "stage": "join",
+      "message": "transliteration 'aglee' vs Strong's 'agélē'"
+    },
+    {
+      "key": "vines:holiness-holy-holily:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 108'"
+    },
+    {
+      "key": "vines:humble-adjective-and-verb:a-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G5424'"
+    },
+    {
+      "key": "vines:idols-offered-to-sacrificed-to:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2413 + G2380'"
+    },
+    {
+      "key": "vines:inasmuch-as:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1909 + G3745'"
+    },
+    {
+      "key": "vines:inasmuch-as:4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2596 + G3745'"
+    },
+    {
+      "key": "vines:indeed:5",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2532 + G1063'"
+    },
+    {
+      "key": "vines:indeed:6",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3761 + G1063'"
+    },
+    {
+      "key": "vines:indeed:7",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G235 + G2532'"
+    },
+    {
+      "key": "vines:instruct-instruction-instructor:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 163'"
+    },
+    {
+      "key": "vines:insurrection:a-2",
+      "stage": "join",
+      "message": "transliteration 'stasiastes' vs Strong's 'systasiastḗs'"
+    },
+    {
+      "key": "vines:jesus:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 26'"
+    },
+    {
+      "key": "vines:kindle:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G4012 + G681'"
+    },
+    {
+      "key": "vines:know-known-knowledge-unknown:a-2",
+      "stage": "join",
+      "message": "transliteration 'oida' vs Strong's 'eídō'"
+    },
+    {
+      "key": "vines:leave-left:15",
+      "stage": "join",
+      "message": "transliteration 'apaspazomai' vs Strong's 'aspázomai'"
+    },
+    {
+      "key": "vines:lend-lender:a-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '5531 / 5531'"
+    },
+    {
+      "key": "vines:lend-lender:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1157'"
+    },
+    {
+      "key": "vines:less:3",
+      "stage": "join",
+      "message": "transliteration 'hesson' vs Strong's 'hḗtton'"
+    },
+    {
+      "key": "vines:lest:5",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3361 + G4225'"
+    },
+    {
+      "key": "vines:letter:1",
+      "stage": "join",
+      "message": "transliteration 'amma' vs Strong's 'grámma'"
+    },
+    {
+      "key": "vines:lie-in-wait:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1747 / 1749'"
+    },
+    {
+      "key": "vines:life-living-lifetime-life-giving:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 154'"
+    },
+    {
+      "key": "vines:light-noun-and-verb-bring-to-give-lighten:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 159'"
+    },
+    {
+      "key": "vines:like-like-as-to-unto-be-like-make-like-like-things-liken:b-2",
+      "stage": "join",
+      "message": "transliteration 'eoika' vs Strong's 'eíkō'"
+    },
+    {
+      "key": "vines:live:2",
+      "stage": "join",
+      "message": "transliteration 'sunzao' vs Strong's 'syzáō'"
+    },
+    {
+      "key": "vines:live:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 173'"
+    },
+    {
+      "key": "vines:long-adjective-and-adverb:b-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1909 2425'"
+    },
+    {
+      "key": "vines:long-adjective-and-adverb:b-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2193 4219'"
+    },
+    {
+      "key": "vines:longsuffering-noun-and-verb:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 183'"
+    },
+    {
+      "key": "vines:look:a-7",
+      "stage": "join",
+      "message": "transliteration 'eidon' vs Strong's 'horáō'"
+    },
+    {
+      "key": "vines:male:1",
+      "stage": "join",
+      "message": "transliteration 'arsen / arren' vs Strong's 'árrhēn'"
+    },
+    {
+      "key": "vines:manner:c-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '3779'"
+    },
+    {
+      "key": "vines:marvel-noun-and-verb-marvellous:b-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2296'"
+    },
+    {
+      "key": "vines:meek-meekness:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4239'"
+    },
+    {
+      "key": "vines:meek-meekness:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4240'"
+    },
+    {
+      "key": "vines:meek-meekness:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 294'"
+    },
+    {
+      "key": "vines:merchandise-noun-and-verb-to-make:akin-to-no-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '\"one on a journey\" (en'"
+    },
+    {
+      "key": "vines:merciful-adjective-and-verb-to-be-mercy-noun-and-verb-to-hav:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 340'"
+    },
+    {
+      "key": "vines:merciful-adjective-and-verb-to-be-mercy-noun-and-verb-to-hav:c-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for '448'"
+    },
+    {
+      "key": "vines:mindful-of-to-be:1",
+      "stage": "join",
+      "message": "transliteration 'mimnesko' vs Strong's 'Phoiníkē'"
+    },
+    {
+      "key": "vines:mock-mocker-mocking:a-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G5512'"
+    },
+    {
+      "key": "vines:moon:2",
+      "stage": "join",
+      "message": "transliteration 'neomenia' vs Strong's 'noumēnía'"
+    },
+    {
+      "key": "vines:moreover:4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G235 + G2532'"
+    },
+    {
+      "key": "vines:moreover:5",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1161 + G2532'"
+    },
+    {
+      "key": "vines:moreover:6",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2532 + G1161'"
+    },
+    {
+      "key": "vines:morning-in-the-early-in-the:a-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '3721'"
+    },
+    {
+      "key": "vines:much-as:lit",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'or among'"
+    },
+    {
+      "key": "vines:mystery:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 256'"
+    },
+    {
+      "key": "vines:need-needs-needful:b-1",
+      "stage": "join",
+      "message": "transliteration 'chrezo' vs Strong's 'deî'"
+    },
+    {
+      "key": "vines:need-needs-needful:b-3",
+      "stage": "join",
+      "message": "transliteration 'deon' vs Strong's 'deî'"
+    },
+    {
+      "key": "vines:new:from-notes-on-galations",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 337'"
+    },
+    {
+      "key": "vines:new:3",
+      "stage": "join",
+      "message": "transliteration 'prosphatos' vs Strong's 'stereóō'"
+    },
+    {
+      "key": "vines:ninety:1",
+      "stage": "join",
+      "message": "transliteration 'enenekonta / ennen' vs Strong's 'ennéa'"
+    },
+    {
+      "key": "vines:ninth:1",
+      "stage": "join",
+      "message": "transliteration 'enatos / enn' vs Strong's 'énnatos'"
+    },
+    {
+      "key": "vines:no-wise-in-anywise-in:3",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3756 + G3843'"
+    },
+    {
+      "key": "vines:nothing:5",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3756 + G5101'"
+    },
+    {
+      "key": "vines:nothing:6",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3361 + G5100'"
+    },
+    {
+      "key": "vines:nothing:7",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3361 + G5100'"
+    },
+    {
+      "key": "vines:nothing:8",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3761 + G5100'"
+    },
+    {
+      "key": "vines:nought-for-bring-to-come-to-set-at:c-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1847'"
+    },
+    {
+      "key": "vines:obedience-obedient-obey:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 254'"
+    },
+    {
+      "key": "vines:openly:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 106'"
+    },
+    {
+      "key": "vines:oppositions:1",
+      "stage": "join",
+      "message": "transliteration 'antithesis' vs Strong's 'aníēmi'"
+    },
+    {
+      "key": "vines:perceive:3",
+      "stage": "join",
+      "message": "transliteration 'eidon' vs Strong's 'horáō'"
+    },
+    {
+      "key": "vines:perceive:6",
+      "stage": "join",
+      "message": "transliteration 'noeo' vs Strong's 'noiéō'"
+    },
+    {
+      "key": "vines:possess-possession:a-4",
+      "stage": "join",
+      "message": "transliteration 'diamonizomai' vs Strong's 'daimonízomai'"
+    },
+    {
+      "key": "vines:private-privately:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2596 2398'"
+    },
+    {
+      "key": "vines:prove:a-6",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4921'"
+    },
+    {
+      "key": "vines:pure-pureness-purity:a-3",
+      "stage": "join",
+      "message": "transliteration 'elikrines' vs Strong's 'eilikrinḗs'"
+    },
+    {
+      "key": "vines:purge:3",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1223 + G2508'"
+    },
+    {
+      "key": "vines:question-noun-and-verb-questioning:a-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2214'"
+    },
+    {
+      "key": "vines:quickly:4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1722 + G5034'"
+    },
+    {
+      "key": "vines:receive-receiving:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '3028'"
+    },
+    {
+      "key": "vines:remnant:3",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G5259 + G3005'"
+    },
+    {
+      "key": "vines:rend-rent-verb-and-noun:a-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1284'"
+    },
+    {
+      "key": "vines:rend-rent-verb-and-noun:a-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4048'"
+    },
+    {
+      "key": "vines:report-noun-and-verb:b-1",
+      "stage": "join",
+      "message": "transliteration 'euphemos' vs Strong's 'katadikázō'"
+    },
+    {
+      "key": "vines:reveal:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 41'"
+    },
+    {
+      "key": "vines:revelation:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 228'"
+    },
+    {
+      "key": "vines:righteousness:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 246'"
+    },
+    {
+      "key": "vines:riot-rioting-riotous-riotously:a-1",
+      "stage": "join",
+      "message": "transliteration 'astia' vs Strong's 'asōtía'"
+    },
+    {
+      "key": "vines:robber:1",
+      "stage": "join",
+      "message": "transliteration 'lestes' vs Strong's 'lēistḗs'"
+    },
+    {
+      "key": "vines:roll-noun-and-verb:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '617'"
+    },
+    {
+      "key": "vines:roll-noun-and-verb:a-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G2947'"
+    },
+    {
+      "key": "vines:roll-noun-and-verb:a-4",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1507'"
+    },
+    {
+      "key": "vines:room:a-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '508'"
+    },
+    {
+      "key": "vines:rough:1",
+      "stage": "join",
+      "message": "transliteration 'skleros' vs Strong's 'Solomṓn'"
+    },
+    {
+      "key": "vines:run-ran:11",
+      "stage": "join",
+      "message": "transliteration 'epikello / epokello' vs Strong's 'zēlōtḗs'"
+    },
+    {
+      "key": "vines:salt-noun-adjective-and-verb-saltness:a-1",
+      "stage": "join",
+      "message": "transliteration 'halas' vs Strong's 'háls'"
+    },
+    {
+      "key": "vines:sanctification-sanctify:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 115'"
+    },
+    {
+      "key": "vines:sanctification-sanctify:from-notes-on-thessalonians-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 113'"
+    },
+    {
+      "key": "vines:savior:1",
+      "stage": "join",
+      "message": "transliteration 'soter' vs Strong's 'parektós'"
+    },
+    {
+      "key": "vines:say:4",
+      "stage": "join",
+      "message": "transliteration 'eiro' vs Strong's 'légō'"
+    },
+    {
+      "key": "vines:seam-without:1",
+      "stage": "join",
+      "message": "transliteration 'araphos / arrhaphos' vs Strong's 'árrhaphos'"
+    },
+    {
+      "key": "vines:search:1",
+      "stage": "join",
+      "message": "transliteration 'eraunao / ereunao' vs Strong's 'ereunáō'"
+    },
+    {
+      "key": "vines:secret-secretly:perfect-participle",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'lit.'"
+    },
+    {
+      "key": "vines:send:12",
+      "stage": "join",
+      "message": "transliteration 'sunpempo' vs Strong's 'sympémpō'"
+    },
+    {
+      "key": "vines:sepulchre:2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G3418 + G3419'"
+    },
+    {
+      "key": "vines:shadow-noun:mayor",
+      "stage": "join",
+      "message": "no Strong's Greek match for '\"The meaning of the passage will then be'"
+    },
+    {
+      "key": "vines:shine-shining:a-8",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2017'"
+    },
+    {
+      "key": "vines:shortly:4",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1722 + G5034'"
+    },
+    {
+      "key": "vines:sing-singing:1",
+      "stage": "join",
+      "message": "transliteration 'ado' vs Strong's 'áidō'"
+    },
+    {
+      "key": "vines:slothful:2",
+      "stage": "join",
+      "message": "transliteration 'okneros' vs Strong's 'Nineuḯtēs'"
+    },
+    {
+      "key": "vines:smite:6",
+      "stage": "join",
+      "message": "transliteration 'hapizo' vs Strong's 'rhapízō'"
+    },
+    {
+      "key": "vines:smite:av",
+      "stage": "join",
+      "message": "no Strong's Greek match for '\" RV margin'"
+    },
+    {
+      "key": "vines:smooth:1",
+      "stage": "join",
+      "message": "transliteration 'leois' vs Strong's 'leîos'"
+    },
+    {
+      "key": "vines:son:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 167-169'"
+    },
+    {
+      "key": "vines:son:from-notes-on-galatians-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 99'"
+    },
+    {
+      "key": "vines:song:1",
+      "stage": "join",
+      "message": "transliteration 'qde' vs Strong's 'ōidḗ'"
+    },
+    {
+      "key": "vines:sorry:1st-part",
+      "stage": "join",
+      "message": "no Strong's Greek match for '\"make sorry\" (as in 2 Corinthians 7:8'"
+    },
+    {
+      "key": "vines:speak:13",
+      "stage": "join",
+      "message": "transliteration 'eiro' vs Strong's 'légō'"
+    },
+    {
+      "key": "vines:speechless:1",
+      "stage": "join",
+      "message": "transliteration 'eneos' vs Strong's 'enneós'"
+    },
+    {
+      "key": "vines:spirit:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp 204'"
+    },
+    {
+      "key": "vines:substance:1",
+      "stage": "join",
+      "message": "transliteration 'ouisia' vs Strong's 'ousía'"
+    },
+    {
+      "key": "vines:tell:4",
+      "stage": "join",
+      "message": "transliteration 'eiro' vs Strong's 'légō'"
+    },
+    {
+      "key": "vines:tetrarch:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '5076'"
+    },
+    {
+      "key": "vines:tetrarch:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '5075'"
+    },
+    {
+      "key": "vines:thief-thieves:from-notes-on-thessalonians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 153'"
+    },
+    {
+      "key": "vines:thief-thieves:2",
+      "stage": "join",
+      "message": "transliteration 'lestes' vs Strong's 'lēistḗs'"
+    },
+    {
+      "key": "vines:think:3",
+      "stage": "join",
+      "message": "transliteration 'noeo' vs Strong's 'noiéō'"
+    },
+    {
+      "key": "vines:think:14",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1223 + G1760'"
+    },
+    {
+      "key": "vines:third-thirdly:cp-heaven",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'No. 1 (c)'"
+    },
+    {
+      "key": "vines:tongue-s:b-1",
+      "stage": "join",
+      "message": "transliteration 'heteroglossos' vs Strong's 'Klaúdios'"
+    },
+    {
+      "key": "vines:translate-translation:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '3179'"
+    },
+    {
+      "key": "vines:understand-understood:a-2",
+      "stage": "join",
+      "message": "transliteration 'noeo' vs Strong's 'noiéō'"
+    },
+    {
+      "key": "vines:unprofitable-unprofitableness:b-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '889'"
+    },
+    {
+      "key": "vines:utter:translated-hard-of-interpretation-rv",
+      "stage": "join",
+      "message": "no Strong's Greek match for '\"dyspeptic'"
+    },
+    {
+      "key": "vines:vehemently:3",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'G1537 + G4053'"
+    },
+    {
+      "key": "vines:villany:1",
+      "stage": "join",
+      "message": "transliteration 'rhadiourgia' vs Strong's 'rhaidiourgía'"
+    },
+    {
+      "key": "vines:villany:2",
+      "stage": "join",
+      "message": "transliteration 'rhadiourgema' vs Strong's 'rhaidioúrgēma'"
+    },
+    {
+      "key": "vines:wash:2",
+      "stage": "join",
+      "message": "transliteration 'apanipto' vs Strong's 'aponíptō'"
+    },
+    {
+      "key": "vines:will-would:autou",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'by the Devil; the RV'"
+    },
+    {
+      "key": "vines:wise-wiser-wisely:c-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '4920'"
+    },
+    {
+      "key": "vines:wist:1",
+      "stage": "join",
+      "message": "transliteration 'oida' vs Strong's 'hōs'"
+    },
+    {
+      "key": "vines:witness-noun-and-verb:a-1",
+      "stage": "join",
+      "message": "no Strong's Greek match for '3144'"
+    },
+    {
+      "key": "vines:work-noun-and-verb-wrought:a-1",
+      "stage": "join",
+      "message": "transliteration 'eron' vs Strong's 'érgon'"
+    },
+    {
+      "key": "vines:work-noun-and-verb-wrought:from-notes-on-galatians",
+      "stage": "join",
+      "message": "no Strong's Greek match for 'pp. 114'"
+    },
+    {
+      "key": "vines:worse:a-2",
+      "stage": "join",
+      "message": "no Strong's Greek match for '1640'"
+    },
+    {
+      "key": "vines:worse:a-3",
+      "stage": "join",
+      "message": "no Strong's Greek match for '2276'"
+    },
+    {
+      "key": "vines:wranglings:1",
+      "stage": "join",
+      "message": "transliteration 'diaparatribe' vs Strong's 'paradiatribḗ'"
+    },
+    {
+      "key": "vines:yesterday:1",
+      "stage": "join",
+      "message": "transliteration 'echthes / chthes' vs Strong's 'chthés'"
+    },
+    {
+      "key": "vines:yokefellow:1",
+      "stage": "join",
+      "message": "transliteration 'sunzugos / suzugos' vs Strong's 'sýzygos'"
+    },
+    {
+      "key": "vines:young-young-children-daughter-man-men-woman-women:5",
+      "stage": "join",
+      "message": "transliteration 'nossos / neossos' vs Strong's 'neossós'"
+    }
+  ],
+  "warning_count": 425,
+  "file_sha256": "5b44dc33c0e0b5787a59533481ad2cbc904c837fd709be50a63f4ac4344276e3",
+  "pages_with_entries": 2705
+}

@@ -1,0 +1,31 @@
+{
+  "source": "alphabets",
+  "source_info": {
+    "name": "Hebrew and Greek alphabets and numerical values",
+    "type": "website+book",
+    "references": [
+      {
+        "name": "Menorah Bible – Alphabets and numerical values",
+        "url": "https://menorah-bible.jimdofree.com/english/structure-of-the-bible/alphabets-and-numerical-values/",
+        "note": "Letter/value tables are images; values transcribed by hand and visually checked (22 Hebrew, 27 Greek)."
+      },
+      {
+        "name": "E. W. Bullinger, Number in Scripture (1894)",
+        "printed_pages": [
+          48,
+          49
+        ],
+        "url": "https://archive.org/details/numberinscriptur0000bull",
+        "note": "Source of the alternative final-letter values 500–900."
+      }
+    ]
+  },
+  "source_version": "alphabets.csv sha256:a487b176e6017129",
+  "extracted_at": "2026-12-11T22:32:49Z",
+  "counts": {
+    "alphabet_numerical_values": 136
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "file_sha256": "3851ff880b65c24136fa4c02bb5c61f820662d0d99856e62ddd351a662f8f4d7"
+}

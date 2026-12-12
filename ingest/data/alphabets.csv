@@ -1,0 +1,58 @@
+language,character,name,transliteration,position,base_letter,is_final_form,archaic,standard_value,bullinger_value,ordinal_value,notes
+hbo,א,Alef,ʼ,1,,false,false,1,1,1,
+hbo,ב,Bet,b/v,2,,false,false,2,2,2,
+hbo,ג,Gimel,g,3,,false,false,3,3,3,
+hbo,ד,Dalet,d,4,,false,false,4,4,4,
+hbo,ה,He,h,5,,false,false,5,5,5,
+hbo,ו,Vav,v/w,6,,false,false,6,6,6,
+hbo,ז,Zayin,z,7,,false,false,7,7,7,
+hbo,ח,Het,ḥ,8,,false,false,8,8,8,
+hbo,ט,Tet,ṭ,9,,false,false,9,9,9,
+hbo,י,Yod,y,10,,false,false,10,10,10,
+hbo,כ,Kaf,k/kh,11,,false,false,20,20,11,
+hbo,ל,Lamed,l,12,,false,false,30,30,12,
+hbo,מ,Mem,m,13,,false,false,40,40,13,
+hbo,נ,Nun,n,14,,false,false,50,50,14,
+hbo,ס,Samekh,s,15,,false,false,60,60,15,
+hbo,ע,Ayin,ʻ,16,,false,false,70,70,16,
+hbo,פ,Pe,p/ph,17,,false,false,80,80,17,
+hbo,צ,Tsadi,ts,18,,false,false,90,90,18,
+hbo,ק,Qof,q,19,,false,false,100,100,19,
+hbo,ר,Resh,r,20,,false,false,200,200,20,
+hbo,ש,Shin/Sin,sh/s,21,,false,false,300,300,21,
+hbo,ת,Tav,t,22,,false,false,400,400,22,
+hbo,ך,Final Kaf,k/kh,11,כ,true,false,20,500,11,Final form. Standard counts it as its base letter; Bullinger 1894 p. 48 table gives 500.
+hbo,ם,Final Mem,m,13,מ,true,false,40,600,13,Final form. Standard counts it as its base letter; Bullinger 1894 p. 48 table gives 600.
+hbo,ן,Final Nun,n,14,נ,true,false,50,700,14,Final form. Standard counts it as its base letter; Bullinger 1894 p. 48 table gives 700.
+hbo,ף,Final Pe,p/ph,17,פ,true,false,80,800,17,Final form. Standard counts it as its base letter; Bullinger 1894 p. 48 table gives 800.
+hbo,ץ,Final Tsadi,ts,18,צ,true,false,90,900,18,Final form. Standard counts it as its base letter; Bullinger 1894 p. 48 table gives 900.
+grc,α,Alpha,a,1,,false,false,1,1,1,
+grc,β,Beta,b,2,,false,false,2,2,2,
+grc,γ,Gamma,g,3,,false,false,3,3,3,
+grc,δ,Delta,d,4,,false,false,4,4,4,
+grc,ε,Epsilon,e,5,,false,false,5,5,5,
+grc,ϛ,Stigma,st,,,false,true,6,6,,Archaic numeral letter (later form of digamma). Not used in NT words.
+grc,ϝ,Digamma,w,,ϛ,false,true,6,6,,Archaic numeral letter; same value as stigma.
+grc,ζ,Zeta,z,6,,false,false,7,7,6,
+grc,η,Eta,ē,7,,false,false,8,8,7,
+grc,θ,Theta,th,8,,false,false,9,9,8,
+grc,ι,Iota,i,9,,false,false,10,10,9,
+grc,κ,Kappa,k,10,,false,false,20,20,10,
+grc,λ,Lambda,l,11,,false,false,30,30,11,
+grc,μ,Mu,m,12,,false,false,40,40,12,
+grc,ν,Nu,n,13,,false,false,50,50,13,
+grc,ξ,Xi,x,14,,false,false,60,60,14,
+grc,ο,Omicron,o,15,,false,false,70,70,15,
+grc,π,Pi,p,16,,false,false,80,80,16,
+grc,ϙ,Koppa (archaic),q,,,false,true,90,90,,Archaic numeral letter.
+grc,ϟ,Koppa,q,,ϙ,false,true,90,90,,Archaic numeral letter (numeral form).
+grc,ρ,Rho,r,17,,false,false,100,100,17,
+grc,σ,Sigma,s,18,,false,false,200,200,18,
+grc,ς,Final Sigma,s,18,σ,true,false,200,200,18,Final sigma is sigma (200). It is NOT stigma (6) despite Bullinger's p. 49 remark.
+grc,τ,Tau,t,19,,false,false,300,300,19,
+grc,υ,Upsilon,u/y,20,,false,false,400,400,20,
+grc,φ,Phi,ph,21,,false,false,500,500,21,
+grc,χ,Chi,ch,22,,false,false,600,600,22,
+grc,ψ,Psi,ps,23,,false,false,700,700,23,
+grc,ω,Omega,ō,24,,false,false,800,800,24,
+grc,ϡ,Sampi,ss/ts,,,false,true,900,900,,Archaic numeral letter.

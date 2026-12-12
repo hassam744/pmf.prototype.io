@@ -1,0 +1,157 @@
+{
+  "source": "stepbible_bible",
+  "source_info": {
+    "name": "STEPBible tagged Bible: TAHOT (Hebrew OT) and TAGNT (Greek NT), every word with Strong's, gloss, grammar",
+    "type": "dataset",
+    "url": "https://github.com/STEPBible/STEPBible-Data",
+    "license": "CC BY 4.0 – STEPBible.org / Tyndale House, Cambridge"
+  },
+  "source_version": "STEPBible-Data git 5de0a47",
+  "extracted_at": "2026-12-11T23:16:19Z",
+  "counts": {
+    "word_occurrences": 447743,
+    "bible_verses": 31219
+  },
+  "warnings": [
+    {
+      "key": "Jdg.16.25#02=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Rut.3.12#05=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "1Sa.9.1#04=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "1Sa.24.8(24.9)#06=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "2Sa.13.33#15=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "2Ki.5.18#23=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "2Ch.34.6#07=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Isa.44.24#16=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Jer.38.16#10=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Jer.39.12#11=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Jer.51.3#03=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Lam.1.6#02=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Lam.4.3#10=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    },
+    {
+      "key": "Ezk.48.16#12=Q(K)",
+      "stage": "calc",
+      "message": "['no_letters']"
+    }
+  ],
+  "warning_count": 14,
+  "file_sha256": "fcb25d9c7db181f01cd06a4f8b4d8eebb5f6e341c02ab986621b5d8d6b19b7fe",
+  "books": [
+    "Gen",
+    "Exo",
+    "Lev",
+    "Num",
+    "Deu",
+    "Jos",
+    "Jdg",
+    "Rut",
+    "1Sa",
+    "2Sa",
+    "1Ki",
+    "2Ki",
+    "1Ch",
+    "2Ch",
+    "Ezr",
+    "Neh",
+    "Est",
+    "Job",
+    "Psa",
+    "Pro",
+    "Ecc",
+    "Sng",
+    "Isa",
+    "Jer",
+    "Lam",
+    "Ezk",
+    "Dan",
+    "Hos",
+    "Jol",
+    "Amo",
+    "Oba",
+    "Jon",
+    "Mic",
+    "Nam",
+    "Hab",
+    "Zep",
+    "Hag",
+    "Zec",
+    "Mal",
+    "Mat",
+    "Mrk",
+    "Luk",
+    "Jhn",
+    "Act",
+    "Rom",
+    "1Co",
+    "2Co",
+    "Gal",
+    "Eph",
+    "Php",
+    "Col",
+    "1Th",
+    "2Th",
+    "1Ti",
+    "2Ti",
+    "Tit",
+    "Phm",
+    "Heb",
+    "Jas",
+    "1Pe",
+    "2Pe",
+    "1Jn",
+    "2Jn",
+    "3Jn",
+    "Jud",
+    "Rev"
+  ]
+}
