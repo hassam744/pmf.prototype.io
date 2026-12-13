@@ -1,0 +1,12 @@
+.venv
+.env
+data/raw
+data/sources
+data/review
+data/processed/*.jsonl
+tests
+ingest
+scripts
+Dockerfile
+render.yaml
+Procfile

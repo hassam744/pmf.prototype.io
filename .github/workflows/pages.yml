@@ -3,10 +3,7 @@
 # Settings > Secrets and variables > Actions > Variables > API_BASE_URL = https://<your-app>.onrender.com
 name: Deploy front end to GitHub Pages
 on:
-  push:
-    branches: [main]
-    paths: ["web/**", ".github/workflows/pages.yml"]
-  workflow_dispatch:
+  workflow_dispatch:   # manual only; the site is hosted on Vercel
 permissions:
   contents: read
   pages: write

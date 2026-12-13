@@ -33,7 +33,7 @@ tests/               pytest (calculation golden tests, parser tests)
 ```bash
 cd ~/Desktop/Hassam/PMF
 python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # website only: requirements.txt
 
 python scripts/check_atlas.py          # should print OK
 python -m ingest load all              # upserts data/processed/* into Atlas, writes ingestion_logs

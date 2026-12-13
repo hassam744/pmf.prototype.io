@@ -1,0 +1,6 @@
+# Everything for ingestion, tests and local tools (the website itself only needs requirements.txt)
+-r requirements.txt
+httpx>=0.27
+pymupdf>=1.24
+mongomock>=4.1
+pytest>=8.0
