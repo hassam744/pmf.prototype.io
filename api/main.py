@@ -6,10 +6,12 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from functools import lru_cache
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse, JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pymongo.errors import PyMongoError
 
@@ -22,6 +24,9 @@ from db import ALPHABET, LOGS, SIGNIFICANCE, WORDS, get_db
 
 log = logging.getLogger("api")
 app = FastAPI(title="Ancient Word Research API", version="0.1.0")
+# Read-only API: allow the GitHub Pages front end (or any origin listed in CORS_ORIGINS) to call it.
+app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in os.getenv("CORS_ORIGINS", "*").split(",")],
+                   allow_methods=["GET"], allow_headers=["*"])
 
 
 @lru_cache(maxsize=1)
@@ -135,9 +140,5 @@ def sources():
 
 
 WEB = ROOT / "web"
-app.mount("/static", StaticFiles(directory=WEB), name="static")
-
-
-@app.get("/")
-def index():
-    return FileResponse(WEB / "index.html")
+app.mount("/static", StaticFiles(directory=WEB), name="static")      # old links keep working
+app.mount("/", StaticFiles(directory=WEB, html=True), name="web")    # index.html, app.js, styles.css, config.js

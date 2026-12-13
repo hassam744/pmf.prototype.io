@@ -11,3 +11,4 @@ data/raw/
 data/sources/*.pdf
 data/review/
 data/processed/*.jsonl
+.DS_Store

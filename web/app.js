@@ -10,8 +10,11 @@
   const sigCache = new Map();
 
   // ---------- helpers ----------
+  const API_BASE = String(window.API_BASE || "").replace(/\/$/, "");
   async function api(path) {
-    const r = await fetch(path);
+    let r;
+    try { r = await fetch(API_BASE + path); }
+    catch (_) { throw new Error(API_BASE ? `Cannot reach the API at ${API_BASE} (it may be waking up – try again in a minute).` : "Cannot reach the API."); }
     if (!r.ok) {
       let msg = r.statusText;
       try { const j = await r.json(); msg = j.detail || j.error || msg; } catch (_) {}
