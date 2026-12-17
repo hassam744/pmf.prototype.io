@@ -29,7 +29,7 @@ class SignificanceService:
         self.db = db
 
     def lookup(self, n: int, include_blocks: bool = False, include_candidates: bool = True) -> dict:
-        doc = self.db[SIGNIFICANCE].find_one({"number": n}, {"content_hash": 0})
+        doc = self.db[SIGNIFICANCE].find_one({"number": n, "source.key": "bullinger_nis"}, {"content_hash": 0})
         out: dict = {"number": n, "exact": None, "related": [], "mentions": [], "gematria_examples": [],
                      "addenda": [], "notices": [], "source": None}
         if doc:
@@ -61,7 +61,8 @@ class SignificanceService:
             out["notices"].append(f"Number in Scripture has no chapter on {n}, and the number is not "
                                   "referenced in the extracted text.")
         # Reverse relations: other numbers whose documented relations point to n
-        for other in self.db[SIGNIFICANCE].find({"related.number": n}, {"number": 1, "title": 1, "related": 1}):
+        for other in self.db[SIGNIFICANCE].find({"related.number": n, "source.key": "bullinger_nis"},
+                                                {"number": 1, "title": 1, "related": 1}):
             if other["number"] == n:
                 continue
             for r in other.get("related", []):
@@ -83,7 +84,7 @@ class SignificanceService:
         # Titles + one-line summaries for related numbers that have chapters
         nums = sorted({r["number"] for r in out["related"]})
         info = {d["number"]: d for d in self.db[SIGNIFICANCE].find(
-            {"number": {"$in": nums}}, {"number": 1, "title": 1, "has_chapter": 1, "significance_summary": 1,
+            {"number": {"$in": nums}, "source.key": "bullinger_nis"}, {"number": 1, "title": 1, "has_chapter": 1, "significance_summary": 1,
                                          "significance_excerpt": 1, "page_range": 1})}
         for r in out["related"]:
             d = info.get(r["number"])
@@ -95,6 +96,13 @@ class SignificanceService:
         out["related"].sort(key=lambda r: (r["status"] != "source_stated", r["number"]))
         if not out["exact"] and not out["related"]:
             out["notices"].append("No documented related interpretation either. No meaning is generated.")
+        # Second documented source: Mahan, Palmoni (1863)
+        pal = self.db[SIGNIFICANCE].find_one({"number": n, "source.key": "palmoni"}, {"content_hash": 0})
+        out["palmoni"] = ({"statements": pal.get("statements", []), "passages": pal.get("passages", [])[:6],
+                           "sections": pal.get("sections", []), "things_mentioned": pal.get("things_mentioned", []),
+                           "source": pal.get("source"), "ocr_note": pal.get("ocr_note")} if pal else None)
+        out["things_mentioned"] = {"bullinger": (doc or {}).get("things_mentioned", []),
+                                   "palmoni": (pal or {}).get("things_mentioned", [])}
         out["same_value_words"] = list(self.db[WORDS].find(
             {"calc.total": n, "source.key": "strongs"},
             {"_id": 0, "lemma": 1, "transliteration": 1, "strongs": 1, "language": 1, "english_terms": 1}

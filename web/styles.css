@@ -95,3 +95,23 @@ details summary { cursor: pointer; color: var(--accent-2); font-size: 13.5px; ma
 .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--bad); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 14px; }
 .foot { text-align: center; color: var(--muted); font-size: 12px; padding: 20px; border-top: 1px solid var(--line); }
 [dir="rtl"] { unicode-bidi: isolate; }
+
+/* analysis */
+.analysis { border-left: 4px solid var(--accent); }
+.an-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+.legend2 { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.kind { display: inline-block; font: 600 10.5px var(--ui); padding: 1px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: .03em; vertical-align: 1px; }
+.k-documented { background: #e3f0e5; color: #2f6b3a; } .k-calculated { background: #efe9f7; color: #5b3e8a; }
+.k-textual { background: #e9f1f4; color: #1f5c74; } .k-interpretive { background: #fbefd9; color: #9a5b00; }
+.narrative .npara { margin: 14px 0; } .narrative h3 { font: 600 16px var(--grc); margin: 0 0 4px; }
+.narrative p { margin: 4px 0; font: 15.5px/1.65 var(--grc); }
+.cite2 { font: 12px var(--ui); color: var(--muted); }
+.chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 2px 9px; font: 13px var(--grc); cursor: pointer; margin: 2px; }
+.grid-ev { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; } @media (max-width: 860px) { .grid-ev { grid-template-columns: 1fr; } }
+.tests { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } @media (max-width: 860px) { .tests { grid-template-columns: 1fr; } }
+.test { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; background: #fffdf8; }
+.test .tn { font: 600 12px var(--ui); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+.big2 { font: 600 28px var(--grc); color: var(--accent); }
+table.mt td { vertical-align: top; }
+.rel-strong { color: #2f6b3a; font-weight: 600; } .rel-moderate { color: #1f5c74; font-weight: 600; } .rel-weak { color: #9a5b00; } .rel-none { color: var(--muted); }
+.hebi { font-family: var(--heb); font-size: 1.08em; }

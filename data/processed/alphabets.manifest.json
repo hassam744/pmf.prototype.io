@@ -21,11 +21,11 @@
     ]
   },
   "source_version": "alphabets.csv sha256:a487b176e6017129",
-  "extracted_at": "2026-12-11T22:32:49Z",
+  "extracted_at": "2026-12-17T17:45:21Z",
   "counts": {
-    "alphabet_numerical_values": 136
+    "alphabet_numerical_values": 163
   },
   "warnings": [],
   "warning_count": 0,
-  "file_sha256": "3851ff880b65c24136fa4c02bb5c61f820662d0d99856e62ddd351a662f8f4d7"
+  "file_sha256": "730a32b4c53ddaa8b46dcc4a1f14a17963fb12a7a804ab7d0dcdf043e05a79ce"
 }

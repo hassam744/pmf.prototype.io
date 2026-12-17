@@ -26,8 +26,8 @@ from config import PROCESSED_DIR, ROOT
 from db import LOGS, ensure_indexes
 
 log = logging.getLogger(__name__)
-ORDER = ["alphabets", "strongs", "stepbible_lexicons", "vines", "critical_lexicon", "bullinger_nis",
-         "stepbible_forms"]
+ORDER = ["alphabets", "strongs", "stepbible_lexicons", "vines", "critical_lexicon", "bullinger_nis", "palmoni",
+         "semantic", "stepbible_forms"]
 BATCH = int(__import__("os").getenv("INGEST_BATCH", "2000"))
 
 
@@ -43,6 +43,7 @@ SOURCE_QUERY = {
     "numerical_significance": lambda s: {"source.key": s},
     "word_occurrences": lambda s: {},
     "word_forms": lambda s: {},
+    "term_stats": lambda s: {"source.key": s},
     "bible_verses": lambda s: {},
 }
 

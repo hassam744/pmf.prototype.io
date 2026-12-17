@@ -74,3 +74,28 @@ def test_language_detection_and_keys():
     assert detect_language("ἀγάπη") == "grc"
     assert hebrew_key("שָׁלוֹם") == "שלומ"
     assert greek_key("Ἰησοῦς") == "ιησουσ"
+
+
+def test_mispar_katan_and_kolel_inputs(calc):
+    assert calc.calculate("גּוֹי", "hbo").total == 19                       # 3 + 6 + 10
+    assert calc.calculate("גּוֹי", "hbo", "mispar_katan").total == 10       # 3 + 6 + 1
+    assert calc.calculate("חוה", "hbo").total == 19                         # Eve – Bullinger p. 262
+    assert calc.calculate("איוב", "hbo").total == 19                        # Job – Bullinger p. 262
+    assert calc.calculate("חג", "hbo").total == 11                          # not 19
+
+
+def test_number_helpers():
+    from core.numbers import factor_string, int_to_words, properties
+    assert int_to_words(153) == "one hundred and fifty-three"
+    assert factor_string(561) == "3 × 11 × 17"
+    assert "19 is prime" in properties(19)
+    assert any("triangular number of 17" in p for p in properties(153))
+
+
+def test_semantic_overlap():
+    from core.semantics import cosine, vector
+    idf = {"nation": 3.0, "people": 2.0, "locust": 4.0, "woman": 3.5}
+    a = vector("a foreign nation people", idf)
+    b = vector("a nation", idf)
+    c = vector("the first woman", idf)
+    assert cosine(a, b)[0] > cosine(a, c)[0] == 0

@@ -1,0 +1,16 @@
+{
+  "source": "semantic",
+  "source_info": {
+    "name": "Semantic index: IDF weights over lexicon definitions (computed)",
+    "type": "computed",
+    "url": null
+  },
+  "source_version": "computed from processed strongs + stepbible_lexicons",
+  "extracted_at": "2026-12-17T17:48:10Z",
+  "counts": {
+    "term_stats": 2
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "file_sha256": "443f046c2ef962dfe21b899ba7bedb43c0b4493f0b2bf781eea46981db28382b"
+}

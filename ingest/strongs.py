@@ -12,7 +12,7 @@ from pathlib import Path
 import httpx
 
 from config import RAW_DIR
-from core.calc import DEFAULT_SYSTEM, Calculator, alphabet_rows_from_csv
+from core.calc import DEFAULT_SYSTEM, SYSTEMS, Calculator, alphabet_rows_from_csv
 from core.textnorm import (english_key, english_stem, greek_letters, hebrew_letters, lemma_key,
                            translit_key)
 from ingest.alphabets import CSV as ALPHABET_CSV
@@ -100,6 +100,12 @@ def extract() -> dict:
                     calc_doc["alternatives"] = [{"system": alt.system, "total": alt.total}]
             if not c.complete:
                 w.warn(num, "calc", f"incomplete calculation: {c.flags}")
+            # Alternative methods, stored once so same-value matching is an indexed lookup
+            calc_alt = {}
+            for system, key in (("bullinger_1894_finals", "gadol"), ("hebrew_ordinal", "ordinal"),
+                                ("mispar_katan", "katan"), ("greek_ordinal", "ordinal")):
+                if system in SYSTEMS[lang]:
+                    calc_alt[key] = calc.calculate(lemma, lang, system).total
             deriv = e.get("derivation") or ""
             doc = {
                 "_id": f"strongs:{num}",
@@ -127,6 +133,7 @@ def extract() -> dict:
                 }],
                 "characters": list(letters),
                 "calc": calc_doc,
+                "calc_alt": calc_alt,
                 "source": {"key": "strongs", "name": info["name"], "url": info["url"],
                            "entry_label": num, "license": info["license"], "page": None},
                 "status": "verified",

@@ -19,7 +19,7 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
 EXTRACT_ORDER = ["alphabets", "strongs", "stepbible_lexicons", "vines", "critical_lexicon", "bullinger_nis",
-                 "stepbible_forms"]
+                 "palmoni", "semantic", "stepbible_forms"]
 EXTRACTORS = {"stepbible_lexicons": ("ingest.stepbible", "extract_lexicons"),
               "stepbible_bible": ("ingest.stepbible", "extract_bible"),          # per-word layout (needs >512 MB)
               "stepbible_forms": ("ingest.stepbible", "extract_bible_compact")}  # compact layout (default)
@@ -71,7 +71,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if failed else 0
     elif a.cmd == "status":
         total = 0
-        for coll in (WORDS, ALPHABET, SIGNIFICANCE, FORMS, OCCURRENCES, VERSES, LOGS):
+        for coll in (WORDS, ALPHABET, SIGNIFICANCE, FORMS, VERSES, "term_stats", LOGS):
             try:
                 st = db.command("collStats", coll)
                 size, idx = st.get("size", 0), st.get("totalIndexSize", 0)

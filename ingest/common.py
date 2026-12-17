@@ -56,6 +56,17 @@ SOURCES = {
         "url": "https://github.com/STEPBible/STEPBible-Data",
         "license": "CC BY 4.0 – STEPBible.org / Tyndale House, Cambridge",
     },
+    "semantic": {
+        "name": "Semantic index: IDF weights over lexicon definitions (computed)",
+        "type": "computed",
+        "url": None,
+    },
+    "palmoni": {
+        "name": "Palmoni; or, The Numerals of Scripture (Milo Mahan, 1863)",
+        "type": "book_pdf",
+        "url": "https://archive.org/details/palmoniornumeral00maha",
+        "local_file": "data/sources/palmoni-mahan-1863.pdf",
+    },
     "critical_lexicon": {
         "name": "A Critical Lexicon and Concordance to the English and Greek New Testament (E. W. Bullinger, 1877)",
         "type": "book_pdf",

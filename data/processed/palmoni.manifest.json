@@ -1,0 +1,17 @@
+{
+  "source": "palmoni",
+  "source_info": {
+    "name": "Palmoni; or, The Numerals of Scripture (Milo Mahan, 1863)",
+    "type": "book_pdf",
+    "url": "https://archive.org/details/palmoniornumeral00maha",
+    "local_file": "data/sources/palmoni-mahan-1863.pdf"
+  },
+  "source_version": "palmoni-mahan-1863.pdf sha256:67b00adb9345edb6",
+  "extracted_at": "2026-12-17T17:47:05Z",
+  "counts": {
+    "numerical_significance": 9
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "file_sha256": "40fc0a70cc61325aa0c2ce4a95890d7f1df2bd02e7f426a90576b5f8e79b9ba1"
+}

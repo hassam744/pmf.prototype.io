@@ -23,6 +23,7 @@ import httpx
 
 from config import SOURCES_DIR
 from ingest.common import SOURCES, JsonlWriter, file_sha256
+from ingest.numtext import things_mentioned
 
 PDF_NAME = "numberinscriptur0000bull.pdf"
 PAGE_OFFSET = 12          # printed page = pdf page - 12 (verified across 254 running headers)
@@ -268,6 +269,8 @@ def extract() -> dict:
             "explanation_blocks": ch["blocks"],
             "page_range": {"printed": [ch["printed_start"], ch["printed_end"]], "pdf": [ch["pdf_start"], ch["pdf_end"]]},
             "has_chapter": True,
+            # Bullinger's first test: groups of N things named in his chapter on N
+            "things_mentioned": things_mentioned(n, ch["blocks"]),
         })
         # relations stated in the opening sentence(s)
         head_text = ch["heading"] + " " + opening

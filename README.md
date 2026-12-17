@@ -126,3 +126,32 @@ The web app needs only `api/`, `core/`, `web/`, `config.py` and `db.py`. The ing
 # pmf_prototype.io
 # pmf_prototype.io
 # pmf.prototype.io
+
+## One-search analysis (`/api/analyze`)
+
+A search for a word (e.g. *Gentile*) produces one explanation, built from stored facts only. No language model is used. Every sentence carries an evidence label:
+
+| Label | Meaning |
+|---|---|
+| Documented | Stated by a source: Strong's, the STEPBible lexicons, Bullinger's *Number in Scripture*, Mahan's *Palmoni*. The page or entry is given. |
+| Calculated | Computed here: letter values, alternative methods, factors, rankings. |
+| Textual | Counted or quoted from the tagged Hebrew OT / Greek NT (STEPBible TAHOT/TAGNT), with Sefaria and STEPBible links. |
+| Interpretive | A hypothesis that combines the above, always worded as such. It is only offered when a source or the meanings support it. |
+
+Steps:
+1. **Word:** the most-used translation equivalent in each language, chosen by how often the tagged Bible glosses it with the searched English word.
+2. **Value:** standard gematria / isopsephy, plus Mispar Gadol (finals 500–900), ordinal and Mispar Katan (reduced).
+3. **Words sharing the value**, in separate tiers: exact, Kolel ±1, same reduced value, same Gadol value. Each match is ranked by:
+   - *words the source itself names* (e.g. Bullinger p. 262: "It is the gematria of Eve and of Job");
+   - definition overlap (TF-IDF over lexicon definitions, no embeddings);
+   - shared English renderings;
+   - verses where both words occur.
+4. **Bullinger's three tests:**
+   - *things mentioned*: groups of N things named in the Bullinger and Mahan chapters, with pages;
+   - *occurrences*: how often the word occurs in Scripture, and its factors;
+   - *words used for a thing*: how many Hebrew or Greek words the KJV renders by the English term.
+5. **Significance:** Bullinger's chapter, the relations it states, Mahan's statements, and arithmetic links. Arithmetic links are labelled as calculated, not as Bullinger's claims.
+
+Storage after this enhancement: about 224 MB (target ≤ 350 MB).
+*Foundations of Dispensational Truth* is not yet included; add the PDF to `data/sources/` when available.
+Moulton's *Grammar of NT Greek* was reviewed but not ingested: it has no word meanings or number data.

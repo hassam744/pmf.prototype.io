@@ -113,13 +113,47 @@ def main() -> int:
         lines.append(f"| {n} | {title} | {rel or '—'} | {gem} | {ok} |")
         print(f"{ok:<6} number {n:<6} exact={title:<30} related={rel} gematria={gem}", flush=True)
 
+    # One-search analysis checks (meaning -> value -> matches -> tests -> significance)
+    from core.analysis import Analyzer
+    an = Analyzer(db, calc)
+    ANALYSIS = [
+        ("Gentile", "H1471", 19, {"named": {"H2332", "H347"}, "exact_chapter": True}),   # Bullinger p. 262: gematria of Eve and Job
+        ("love", "H157", 8, {"exact_chapter": True}),
+        ("light", "H216", 207, {}),
+        ("peace", "H7965", 376, {}),
+        ("God", "H430", 86, {}),
+        ("word", "G3056", 373, {}),
+    ]
+    lines += ["", "| Analysis | Word | Value | Occurrences | Named by source | Narrative kinds | Check |", "|---|---|---:|---:|---|---|---|"]
+    for q, want, val, exp in ANALYSIS:
+        a = an.analyze(q)
+        w = next((x for x in a["words"] if x["strongs"] == want), None)
+        problems = []
+        if not w:
+            problems.append(f"{want} not analysed (got {[x['strongs'] for x in a['words']]})")
+        else:
+            if w["gematria"]["value"] != val:
+                problems.append(f"value {w['gematria']['value']} != {val}")
+            named = {r["strongs"] for m in w["matches"] for r in m["top"] if r.get("named_by_source")}
+            for s_ in exp.get("named", set()):
+                if s_ not in named:
+                    problems.append(f"{s_} not marked as named by Bullinger")
+            if exp.get("exact_chapter") and not w["significance"].get("exact"):
+                problems.append("no exact chapter")
+        kinds = sorted({s["kind"] for p in a["narrative"] for s in p["sentences"]})
+        ok = "OK" if not problems else "FAIL: " + ", ".join(problems)
+        failures += bool(problems)
+        lines.append(f"| {q} | {want} | {val} | {w['occurrences']['words'] if w else '–'} | "
+                     f"{sorted(named) if w else '–'} | {', '.join(kinds)} | {ok} |")
+        print(f"{ok:<6} analyze {q:<8} {want} = {val}  occ={w['occurrences']['words'] if w else '-'}  kinds={kinds}", flush=True)
+
     o = occurrences(db, "G25", limit=3)
     print(f"OK     occurrences G25: {o['total']} verses / {o['total_words']} words; first: {[r['ref'] for r in o['rows']]}")
     lines += ["", f"Occurrences of G25 (ἀγαπάω): {o['total']}; first {[r['ref'] for r in o['rows']]}"]
     out = ROOT / "data" / "review"
     out.mkdir(parents=True, exist_ok=True)
     (out / "search_smoke_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"\n{len(CASES) + len(NUMBERS)} checks, {failures} failed. Report: data/review/search_smoke_report.md")
+    print(f"\n{len(CASES) + len(NUMBERS) + 6} checks, {failures} failed. Report: data/review/search_smoke_report.md")
     return 1 if failures else 0
 
 

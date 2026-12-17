@@ -17,6 +17,7 @@ from pymongo.errors import PyMongoError
 
 from config import PROCESSED_DIR, ROOT
 from core.calc import SYSTEM_LABELS, SYSTEMS, Calculator
+from core.analysis import Analyzer
 from core.search import SearchService, occurrences, verse
 from core.significance import SignificanceService
 from core.textnorm import detect_language
@@ -46,6 +47,7 @@ async def db_unavailable(_, exc: PyMongoError):
     log.error("Database error: %s", str(exc)[:300])
     get_db.cache_clear()
     calculator.cache_clear()
+    analyzer.cache_clear()
     msg = str(exc)
     if "resolution lifetime expired" in msg or "DNS" in msg:
         hint = ("Your network's DNS could not resolve the Atlas SRV record. Set MONGODB_HOSTS and "
@@ -76,6 +78,20 @@ def health():
 def search(q: str = Query(..., min_length=1, max_length=80), lang: str = "auto", system: str | None = None):
     svc = SearchService(get_db(), calculator())
     return svc.search(q, None if lang == "auto" else lang, system_hbo=system)
+
+
+@lru_cache(maxsize=1)
+def analyzer() -> Analyzer:
+    return Analyzer(get_db(), calculator())
+
+
+@app.get("/api/analyze")
+def analyze(q: str = Query("", max_length=80), lang: str = "auto", strongs: str | None = Query(None, max_length=8)):
+    """One search -> meaning, gematria, same-value words, three tests, documented significance, explanation."""
+    if not q and not strongs:
+        raise HTTPException(400, "Give q (a word) or strongs (e.g. H1471)")
+    return json.loads(json.dumps(analyzer().analyze(q.strip(), None if lang == "auto" else lang, strongs),
+                                 default=str))
 
 
 @app.get("/api/calculate")

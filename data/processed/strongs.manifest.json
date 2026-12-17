@@ -7,11 +7,11 @@
     "license": "Strong's text (1890) public domain; JSON edition © Open Scriptures, CC-BY-SA"
   },
   "source_version": "strongs-hebrew-dictionary.js sha256:5ce6aeed551c709f; strongs-greek-dictionary.js sha256:7624ee738ae47e80",
-  "extracted_at": "2026-12-11T22:32:50Z",
+  "extracted_at": "2026-12-17T17:45:26Z",
   "counts": {
     "word_knowledge_base": 14197
   },
   "warnings": [],
   "warning_count": 0,
-  "file_sha256": "67fe39b9322ff8f4efd314995a1fe2f66842253edbd8318cf541f2581f89ab7d"
+  "file_sha256": "f3a3669b502b683c05c10b3531aba6d5e6595e182ddc3d7386229b3023d098a2"
 }

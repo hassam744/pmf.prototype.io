@@ -16,13 +16,14 @@ from dataclasses import asdict, dataclass, field
 from core.textnorm import _decompose_hebrew
 
 SYSTEMS = {
-    "hbo": ["mispar_hechrechi_standard", "bullinger_1894_finals", "hebrew_ordinal"],
+    "hbo": ["mispar_hechrechi_standard", "bullinger_1894_finals", "hebrew_ordinal", "mispar_katan"],
     "grc": ["greek_isopsephy_standard", "greek_ordinal"],
 }
 DEFAULT_SYSTEM = {"hbo": "mispar_hechrechi_standard", "grc": "greek_isopsephy_standard"}
 SYSTEM_LABELS = {
     "mispar_hechrechi_standard": "Standard Hebrew gematria (final letters = base value)",
-    "bullinger_1894_finals": "Bullinger 1894 table (final letters 500–900)",
+    "bullinger_1894_finals": "Mispar Gadol – final letters 500–900 (Bullinger 1894 table, p. 48)",
+    "mispar_katan": "Mispar Katan – reduced value (zeros dropped: י=1, ק=1, ת=4)",
     "hebrew_ordinal": "Hebrew ordinal (alphabet position)",
     "greek_isopsephy_standard": "Standard Greek isopsephy",
     "greek_ordinal": "Greek ordinal (position in the 24-letter alphabet)",
@@ -121,11 +122,13 @@ def alphabet_rows_from_csv(path) -> list[dict]:
     rows = []
     sys_cols = {
         "hbo": [("mispar_hechrechi_standard", "standard_value"), ("bullinger_1894_finals", "bullinger_value"),
-                ("hebrew_ordinal", "ordinal_value")],
+                ("hebrew_ordinal", "ordinal_value"), ("mispar_katan", "katan_value")],
         "grc": [("greek_isopsephy_standard", "standard_value"), ("greek_ordinal", "ordinal_value")],
     }
     with open(path, encoding="utf-8") as f:
         for r in csv.DictReader(f):
+            # Mispar Katan: the standard value with its zeros dropped (finals as their base letter)
+            r["katan_value"] = str(r["standard_value"]).rstrip("0") if r["language"] == "hbo" else ""
             for system, col in sys_cols[r["language"]]:
                 if not r[col]:
                     continue

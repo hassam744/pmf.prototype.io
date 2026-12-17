@@ -17,6 +17,7 @@ SIGNIFICANCE = "numerical_significance"
 LOGS = "ingestion_logs"
 OCCURRENCES = "word_occurrences"   # per-word layout (only on clusters with room for it)
 FORMS = "word_forms"
+TERMS = "term_stats"
 VERSES = "bible_verses"
 
 _override: Database | None = None
@@ -52,6 +53,8 @@ INDEXES: dict[str, list[IndexModel]] = {
         IndexModel([("language", ASCENDING), ("lemma_key", ASCENDING)], name="lang_lemma_key"),
         IndexModel([("strongs", ASCENDING)], name="strongs"),
         IndexModel([("calc.total", ASCENDING)], name="calc_total"),
+        IndexModel([("calc_alt.katan", ASCENDING)], name="calc_katan", sparse=True),
+        IndexModel([("calc_alt.gadol", ASCENDING)], name="calc_gadol", sparse=True),
         IndexModel([("source.key", ASCENDING)], name="source_key"),
         IndexModel([("transliteration_key", ASCENDING)], name="translit_key"),
         IndexModel([("transliteration", TEXT), ("english_terms", TEXT), ("headword", TEXT)],
@@ -60,7 +63,7 @@ INDEXES: dict[str, list[IndexModel]] = {
     ALPHABET: [IndexModel([("language", ASCENDING), ("character", ASCENDING), ("system", ASCENDING)],
                           name="lang_char_system", unique=True)],
     SIGNIFICANCE: [
-        IndexModel([("number", ASCENDING)], name="number", unique=True),
+        IndexModel([("number", ASCENDING), ("source.key", ASCENDING)], name="number_source", unique=True),
         IndexModel([("related.number", ASCENDING)], name="related_number"),
     ],
     FORMS: [
@@ -71,7 +74,7 @@ INDEXES: dict[str, list[IndexModel]] = {
     VERSES: [IndexModel([("order", ASCENDING)], name="order")],
     LOGS: [IndexModel([("source", ASCENDING), ("started_at", DESCENDING)], name="source_started")],
 }
-OBSOLETE = {WORDS: ["text_fallback", "mentions_number"], SIGNIFICANCE: ["mentions_number"]}
+OBSOLETE = {WORDS: ["text_fallback", "mentions_number"], SIGNIFICANCE: ["mentions_number", "number"]}
 
 
 def ensure_indexes(db: Database) -> list[str]:
