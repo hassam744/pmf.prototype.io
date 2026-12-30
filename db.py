@@ -19,6 +19,7 @@ OCCURRENCES = "word_occurrences"   # per-word layout (only on clusters with room
 FORMS = "word_forms"
 TERMS = "term_stats"
 VERSES = "bible_verses"
+LEXOCC = "lexeme_occurrences"   # per-Strong's occurrence lists (dispensational counts)
 
 _override: Database | None = None
 

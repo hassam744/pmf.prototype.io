@@ -155,3 +155,33 @@ Steps:
 Storage after this enhancement: about 224 MB (target ≤ 350 MB).
 *Foundations of Dispensational Truth* is not yet included; add the PDF to `data/sources/` when available.
 Moulton's *Grammar of NT Greek* was reviewed but not ingested: it has no word meanings or number data.
+
+## Top-down (dispensational) counts
+
+The client's feedback was that one English word stands for several Hebrew and Greek words, so a
+single Bible-wide meaning cannot match. The analysis therefore also works top down:
+dispensation → book → chapter → word.
+
+* `core/dispensations.py`: the boundary table from Bullinger's *Companion Bible*, App. 195 (seven ages and
+  how each ends) and App. 198 (text ranges). Verses are tagged by **where the text is written**. Hebrews,
+  James–Jude, Philemon and Revelation 1–19 are not placed by the appendices; their placement is this
+  application's, and the table says so.
+* `ingest/occurrences.py` → collection `lexeme_occurrences` (about 11 MB). Each Strong's number gets every
+  occurrence in Bible order. Greek occurrences carry edition flags: **TR** (Scrivener 1894, the KJV's
+  Greek) and **NA28**. Hebrew uses the Leningrad text with Qere readings.
+* `core/dispensational.py`:
+  * counts for the whole Bible, each dispensation, each App. 198 section, each book and each chapter;
+  * the first occurrence in the Bible, in each dispensation and in each book;
+  * the glosses used in each dispensation;
+  * Bullinger's chapter, if any, for every count;
+  * a **chance check**. NIS has a chapter for every number from 1 to 15, so small counts always "match".
+    The check reports how many counts above 15 land on a chapter number, against the number expected
+    by chance.
+* API: `/api/dispensations` (the table) and `/api/dispensation/{strongs}` (one word's profile).
+  `/api/analyze` now includes `top_down` and per-word `dispensational`.
+* Test 2 now uses the edition-exact count: TR for Greek, Leningrad + Qere for Hebrew.
+
+Rebuild:
+
+    python -m ingest extract stepbible_occurrences
+    python -m ingest load stepbible_occurrences

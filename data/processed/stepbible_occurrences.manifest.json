@@ -1,0 +1,20 @@
+{
+  "source": "stepbible_occurrences",
+  "source_info": {
+    "name": "STEPBible tagged Bible: every occurrence of each Strong's number, with NA28/TR edition flags (for dispensational counts)",
+    "type": "dataset",
+    "url": "https://github.com/STEPBible/STEPBible-Data",
+    "license": "CC BY 4.0 – STEPBible.org / Tyndale House, Cambridge"
+  },
+  "source_version": "STEPBible-Data git 5de0a47",
+  "extracted_at": "2026-12-30T20:54:35Z",
+  "counts": {
+    "lexeme_occurrences": 14018
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "file_sha256": "ed35ab7290d85516d2a341fbd46455c4ec5f3b5b4d92d9c5d00b97674dda2126",
+  "rows": 447743,
+  "skipped_rows": 473,
+  "lexemes": 14018
+}

@@ -19,10 +19,11 @@ warnings.filterwarnings("ignore", category=FutureWarning)
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
 EXTRACT_ORDER = ["alphabets", "strongs", "stepbible_lexicons", "vines", "critical_lexicon", "bullinger_nis",
-                 "palmoni", "semantic", "stepbible_forms"]
+                 "palmoni", "semantic", "stepbible_forms", "stepbible_occurrences"]
 EXTRACTORS = {"stepbible_lexicons": ("ingest.stepbible", "extract_lexicons"),
               "stepbible_bible": ("ingest.stepbible", "extract_bible"),          # per-word layout (needs >512 MB)
-              "stepbible_forms": ("ingest.stepbible", "extract_bible_compact")}  # compact layout (default)
+              "stepbible_forms": ("ingest.stepbible", "extract_bible_compact"),
+              "stepbible_occurrences": ("ingest.occurrences", "extract")}  # compact layout (default)
 
 
 def run_extract(names: list[str]) -> None:
@@ -58,7 +59,7 @@ def main(argv: list[str] | None = None) -> int:
         vines_crawl.main()
         return 0
 
-    from db import ALPHABET, FORMS, LOGS, OCCURRENCES, SIGNIFICANCE, VERSES, WORDS, ensure_indexes, get_db
+    from db import ALPHABET, FORMS, LEXOCC, LOGS, OCCURRENCES, SIGNIFICANCE, VERSES, WORDS, ensure_indexes, get_db
 
     db = get_db()
     if a.cmd == "indexes":
@@ -71,7 +72,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1 if failed else 0
     elif a.cmd == "status":
         total = 0
-        for coll in (WORDS, ALPHABET, SIGNIFICANCE, FORMS, VERSES, "term_stats", LOGS):
+        for coll in (WORDS, ALPHABET, SIGNIFICANCE, FORMS, VERSES, LEXOCC, "term_stats", LOGS):
             try:
                 st = db.command("collStats", coll)
                 size, idx = st.get("size", 0), st.get("totalIndexSize", 0)

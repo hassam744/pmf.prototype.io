@@ -56,6 +56,12 @@ SOURCES = {
         "url": "https://github.com/STEPBible/STEPBible-Data",
         "license": "CC BY 4.0 – STEPBible.org / Tyndale House, Cambridge",
     },
+    "stepbible_occurrences": {
+        "name": "STEPBible tagged Bible: every occurrence of each Strong's number, with NA28/TR edition flags (for dispensational counts)",
+        "type": "dataset",
+        "url": "https://github.com/STEPBible/STEPBible-Data",
+        "license": "CC BY 4.0 – STEPBible.org / Tyndale House, Cambridge",
+    },
     "semantic": {
         "name": "Semantic index: IDF weights over lexicon definitions (computed)",
         "type": "computed",

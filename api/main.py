@@ -94,6 +94,21 @@ def analyze(q: str = Query("", max_length=80), lang: str = "auto", strongs: str 
                                  default=str))
 
 
+@app.get("/api/dispensations")
+def dispensations():
+    """The dispensation boundary table (Companion Bible App. 195/198)."""
+    return analyzer().disp.boundary_table()
+
+
+@app.get("/api/dispensation/{strongs}")
+def dispensation_profile(strongs: str, chapters: int = Query(20, le=200)):
+    """Counts of one Strong's number by dispensation, section, book and chapter, with significance."""
+    p = analyzer().disp.profile(strongs.upper(), chapter_limit=chapters)
+    if not p:
+        raise HTTPException(404, "No occurrences for that Strong's number")
+    return json.loads(json.dumps(p, default=str))
+
+
 @app.get("/api/calculate")
 def calculate(word: str = Query(..., min_length=1, max_length=80), lang: str = "auto", system: str | None = None):
     lg = detect_language(word) if lang == "auto" else lang

@@ -17,11 +17,12 @@ from collections import Counter, OrderedDict
 from pymongo.database import Database
 
 from core.calc import SYSTEM_LABELS, Calculator
+from core.dispensational import DispensationService
 from core.numbers import factor_string, int_to_words, properties
 from core.search import SearchService
 from core.semantics import cosine, describe, relation_label, vector
 from core.significance import SignificanceService
-from db import FORMS, SIGNIFICANCE, TERMS, VERSES, WORDS
+from db import FORMS, LEXOCC, SIGNIFICANCE, TERMS, VERSES, WORDS
 
 SEFARIA = dict(zip(
     ["Gen", "Exo", "Lev", "Num", "Deu", "Jos", "Jdg", "Rut", "1Sa", "2Sa", "1Ki", "2Ki", "1Ch", "2Ch", "Ezr", "Neh",
@@ -69,6 +70,7 @@ class Analyzer:
         self.sig = SignificanceService(db)
         self._idf: dict[str, dict] = {}
         self._chapters: dict[int, dict] | None = None
+        self.disp = DispensationService(self)
 
     # ---------------------------------------------------------------- helpers
     def idf(self, lang: str) -> dict:
@@ -134,7 +136,15 @@ class Analyzer:
             samples.append({"ref": v["_id"], "label": pretty_ref(v["_id"]), "text": v.get("text"),
                             "gloss": v.get("english_gloss"), "links": verse_links(v["_id"]), "order": v.get("order")})
         samples.sort(key=lambda x: x["order"])
-        return {"words": words, "verses": len(verses), "books": books.most_common(6),
+        # Edition-exact word count (TR for Greek, Leningrad+Qere for Hebrew) when available;
+        # word_forms mixes every edition's readings, so its total can be slightly higher.
+        lx = self.db[LEXOCC].find_one({"_id": strongs}, {"o": 1, "e": 1, "n_na": 1})
+        all_editions, nverses = words, len(verses)
+        if lx:
+            keep = [o for o, b in zip(lx["o"], lx.get("e") or [2] * len(lx["o"])) if b & 2]
+            words, nverses = len(keep), len(set(keep))
+        return {"words": words, "words_all_editions": all_editions, "words_na28": (lx or {}).get("n_na"),
+                "verses": nverses, "books": books.most_common(6),
                 "forms": sorted(forms, key=lambda x: -x["count"])[:8], "samples": samples}
 
     # ---------------------------------------------------------------- same-value matching
@@ -301,7 +311,14 @@ class Analyzer:
                 t = term
             w = self.word_analysis(s, t)
             if w:
+                w["dispensational"] = self.disp.profile(s)
                 words.append(w)
+        top_down = None
+        if res.get("language") == "en" and term:
+            cands = [g["strongs"] for g in res["groups"] if g.get("strongs")][:40]
+            cands += [d["strongs"] for d in self.db[WORDS].find(
+                {"source.key": "strongs", "english_terms_norm": term}, {"strongs": 1}).limit(40)]
+            top_down = self.disp.term_profile(term, list(dict.fromkeys(cands)))
         out = {
             "query": q, "language": res.get("language"), "english_terms": res.get("english_terms", []),
             "alternatives": [{"strongs": g["strongs"], "lemma": g.get("lemma"), "language": g["language"],
@@ -309,6 +326,8 @@ class Analyzer:
                               "value": (g.get("calculation") or {}).get("total"), "match": g["match"]}
                              for g in res["groups"] if g.get("strongs")][:24],
             "words": words,
+            "top_down": top_down,
+            "dispensation_table": self.disp.boundary_table(),
             "narrative": compose(q, words),
             "evidence_kinds": {
                 "documented": "Stated by a source (lexicon, Bullinger, Mahan) – page or entry given",
@@ -425,6 +444,29 @@ def compose(q: str, words: list[dict]) -> list[dict]:
                 sent.append(S(f"{o['words']} = {o['count_factors']}{extra}.", "calculated"))
         else:
             sent.append(S(f"Test 2 – occurrences: {lemma} is not found in the tagged Bible text.", "textual"))
+        dp = w.get("dispensational")
+        if dp and dp.get("dispensations"):
+            ed = dp["editions"][0]["key"]
+            parts = []
+            for r in dp["dispensations"]:
+                n_ = r["counts"][ed]
+                ch_ = (r["sig"].get(str(n_)) or {}).get("chapter")
+                parts.append(f"{r['name'].split('. ', 1)[-1]} {n_}" + (f" (Bullinger: {ch_['title']})" if ch_ else ""))
+            ed_name = "" if ed == "all" else " in the Textus Receptus"
+            sent.append(S(f"By dispensation{ed_name}: " + "; ".join(parts) + ".", "textual",
+                          ["STEPBible TAHOT/TAGNT", "Companion Bible App. 195, 198"]))
+            if ed == "tr":
+                diff = [r["name"].split(". ", 1)[-1] for r in [dp["whole"]] + dp["dispensations"]
+                        if r["counts"].get("tr") != r["counts"].get("na")]
+                if diff:
+                    sent.append(S(f"Nestle-Aland 28 gives a different count for: {', '.join(diff)} "
+                                  f"(whole Bible NA28 {dp['whole']['counts'].get('na')}).", "textual",
+                                  ["STEPBible TAGNT edition columns"]))
+            b = dp["baseline"]
+            if b["groupings_above_15"]:
+                sent.append(S(f"Chance check: {b['hits_above_15']} of {b['groupings_above_15']} counts above 15 land on a "
+                              f"number Bullinger has a chapter for, against about {b['expected_above_15']} expected by chance.",
+                              "calculated"))
         w3 = t["words_for_thing"]
         if w3["term"]:
             names = ", ".join(f"{x['lemma']} ({x['strongs']})" for x in w3["words"][:6])

@@ -147,13 +147,45 @@ def main() -> int:
                      f"{sorted(named) if w else '–'} | {', '.join(kinds)} | {ok} |")
         print(f"{ok:<6} analyze {q:<8} {want} = {val}  occ={w['occurrences']['words'] if w else '-'}  kinds={kinds}", flush=True)
 
+    # Top-down (dispensational) counts: client's "wisdom" example (Eph 1:17 sophia vs sunesis, epignosis)
+    DISP_CASES = [  # strongs, whole count (main edition), {dispensation: count}, first ref in Bible
+        ("G4678", 51, {"law": 38, "grace": 9, "judgment": 4}, "Mat.11.19"),
+        ("G4907", 7, {"law": 3, "grace": 4}, "Mrk.12.33"),
+        ("G1922", 20, {"law": 8, "grace": 12}, "Rom.1.28"),
+        ("G1108", 29, {"law": 25, "grace": 4}, "Luk.1.77"),
+        ("H2451", 153, {"law": 153}, "Exo.28.3"),
+    ]
+    lines += ["", "| Top-down | Whole | By dispensation | First | Check |", "|---|---:|---|---|---|"]
+    for s_, whole, by, first in DISP_CASES:
+        p = an.disp.profile(s_)
+        ed = p["editions"][0]["key"]
+        got = {r["key"]: r["counts"][ed] for r in p["dispensations"]}
+        problems = []
+        if p["whole"]["counts"][ed] != whole:
+            problems.append(f"whole {p['whole']['counts'][ed]} != {whole}")
+        if got != by:
+            problems.append(f"by dispensation {got} != {by}")
+        if p["whole"]["first"][ed]["ref"] != first:
+            problems.append(f"first {p['whole']['first'][ed]['ref']} != {first}")
+        ok = "OK" if not problems else "FAIL: " + ", ".join(problems)
+        failures += bool(problems)
+        lines.append(f"| {s_} | {whole} | {got} | {first} | {ok} |")
+        print(f"{ok:<6} top-down {s_} whole={p['whole']['counts'][ed]} {got}", flush=True)
+    td = an.analyze("wisdom")["top_down"]
+    grace = next((d for d in td["dispensations"] if d["id"] == "grace"), None)
+    gw = [w["strongs"] for w in grace["words"]] if grace else []
+    ok = "OK" if gw == ["G4678"] else f"FAIL: grace words {gw}"
+    failures += ok != "OK"
+    lines.append(f"| wisdom (term) | | grace words {gw} | | {ok} |")
+    print(f"{ok:<6} top-down term 'wisdom': grace -> {gw}", flush=True)
+
     o = occurrences(db, "G25", limit=3)
     print(f"OK     occurrences G25: {o['total']} verses / {o['total_words']} words; first: {[r['ref'] for r in o['rows']]}")
     lines += ["", f"Occurrences of G25 (ἀγαπάω): {o['total']}; first {[r['ref'] for r in o['rows']]}"]
     out = ROOT / "data" / "review"
     out.mkdir(parents=True, exist_ok=True)
     (out / "search_smoke_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"\n{len(CASES) + len(NUMBERS) + 6} checks, {failures} failed. Report: data/review/search_smoke_report.md")
+    print(f"\n{len(CASES) + len(NUMBERS) + len(ANALYSIS) + len(DISP_CASES) + 1} checks, {failures} failed. Report: data/review/search_smoke_report.md")
     return 1 if failures else 0
 
 
