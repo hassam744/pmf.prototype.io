@@ -43,3 +43,13 @@ def test_edition_bits_and_variants():
     alt = ALT.findall("Ἀμὼν (t=Amōn) Amon - G0300=N-NSM-P in: TR+Byz")
     assert alt == [("Amon", "G0300", "TR+Byz")]
     assert clean_gloss("[The] book/ <the>") == "book"
+
+
+def test_factor_reading_uses_documented_numbers_only():
+    from core.significance import MEANINGS, factor_reading
+    r = factor_reading(552)
+    assert [d["number"] for d in r["divisors"]][:3] == [24, 12, 8]
+    assert all(d["number"] in MEANINGS and 552 % d["number"] == 0 for d in r["divisors"])
+    assert r["kind"] == "interpretive"
+    assert factor_reading(73)["divisors"] == [] and "prime" in factor_reading(73)["headline"]
+    assert factor_reading(21)["neighbours"][0]["number"] == 20

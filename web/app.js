@@ -173,9 +173,8 @@
     if (!s) return "";
     const pg = Array.isArray(s.chapter?.pages) ? (s.chapter.pages[0] === s.chapter.pages[1] ? `p. ${s.chapter.pages[0]}` : `pp. ${s.chapter.pages.join("–")}`) : (s.chapter?.pages ? `p. ${s.chapter.pages}` : "");
     if (s.chapter) return `<span class="kind k-documented" title="${esc(s.chapter.summary || s.chapter.theme || "")}">Bullinger ch. ${esc(s.number)}: ${esc(s.chapter.title || "")}${pg ? `, ${esc(pg)}` : ""}</span>`;
-    const div = (s.divisors || []).map((d) => d.number).join(", ");
     const fac = s.factors && s.factors.includes("×") ? s.factors : (s.number > 1 ? "prime" : "");
-    return `<span class="small muted">no chapter${fac ? ` · ${esc(fac)}` : ""}${div ? ` · multiple of ${esc(div)}` : ""}</span>`;
+    return `<span class="small muted">no chapter${fac ? ` · ${esc(fac)}` : ""}</span>${s.reading ? `<div class="small"><span class="kind k-interpretive">By factor rule</span> ${esc(s.reading)}</div>` : ""}`;
   }
 
   function dispCountCells(r, eds) {
@@ -404,7 +403,18 @@
         <button class="link small" data-full="${esc(n)}" data-box="${boxId}">Read the full chapter text (${esc(x.block_count)} page${x.block_count === 1 ? "" : "s"})</button>
         <div id="${boxId}"></div></div>`;
     } else {
-      h += `<div class="notice">No exact match: <i>Number in Scripture</i> has no chapter on ${esc(n)}. No meaning is generated.</div>`;
+      h += `<div class="notice info">Bullinger has no chapter on ${esc(n)} (his book has chapters on 40 numbers only), so it is read below by his own factor rule.</div>`;
+    }
+    const fr = d.factor_reading;
+    if (fr) {
+      h += `<h4>Reading by Bullinger's factor rule <span class="kind k-interpretive">Interpretive</span></h4>
+        <div class="exact"><div class="title">${esc(fr.headline)}</div>
+        <div class="small muted" style="margin:4px 0">${esc(n)} = ${esc(fr.factors)}</div>
+        ${fr.divisors.length ? `<table class="calc mt"><thead><tr><th>Factor</th><th>× </th><th>Bullinger's meaning of the factor</th><th>Page</th></tr></thead><tbody>
+          ${fr.divisors.map((x) => `<tr><td class="v"><button class="link" data-number="${esc(x.number)}">${esc(x.number)}</button></td><td>${esc(x.quotient)}</td><td>${esc(x.meaning)}</td><td class="small">p. ${esc(x.page)}</td></tr>`).join("")}</tbody></table>` : ""}
+        ${fr.neighbours.length ? `<div class="small" style="margin-top:6px">${fr.neighbours.map((x) => `${esc(n)} is ${esc(x.relation)} <button class="link" data-number="${esc(x.number)}">${esc(x.number)}</button> (${esc(x.meaning)}, p. ${esc(x.page)})`).join("<br>")}</div>` : ""}
+        <div class="quote small" style="margin-top:8px">${esc(fr.rule)}</div>
+        <div class="small muted">${esc(fr.caution)}</div></div>`;
     }
     const stated = d.related.filter((r) => r.status !== "candidate"), cand = d.related.filter((r) => r.status === "candidate");
     const relHtml = (r) => `<div class="rel ${r.status === "candidate" ? "cand" : ""}">

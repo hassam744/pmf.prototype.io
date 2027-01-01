@@ -404,16 +404,13 @@ def compose(q: str, words: list[dict]) -> list[dict]:
         for gx in (sig.get("gematria_examples") or [])[:2]:
             sent.append(S(f"Bullinger cites “{gx['word_as_printed']}” as having the value {n} (p. {gx['printed_page']}).",
                           "documented", [f"Bullinger, NIS p. {gx['printed_page']}"]))
-        divs = w.get("documented_divisors") or []
-        if divs and not ex:
-            d0 = divs[-1]
-            what = d0.get("summary") or d0.get("theme") or d0.get("title")
-            sent.append(S(f"{n} = {d0['number']} × {d0['quotient']}, and Bullinger has a chapter on {d0['number']}"
-                          + (f" (“{what}”)" if what else "") + ". This is an arithmetic link found by the application, "
-                          "not one Bullinger makes for this value.", "calculated",
-                          [f"Bullinger, NIS pp. {d0['pages'][0]}–{d0['pages'][1]}" if d0.get("pages") else "Bullinger, NIS"]))
-        if not ex and not stated and not divs and not (sig.get("palmoni") or {}).get("statements"):
-            sent.append(S(f"No documented significance for {n} was found in the sources.", "documented"))
+        fr = sig.get("factor_reading")
+        if fr and not ex:
+            sent.append(S(f"Reading {n} by Bullinger's own factor rule: {fr['headline']}. "
+                          "He states the rule (a multiple partakes of the significance of its factor) but does not "
+                          f"discuss {n} itself, so this is an application, not his statement.", "interpretive",
+                          ["Bullinger, NIS pp. 256, 265 (the rule)"]
+                          + [f"NIS p. {d['page']} ({d['number']})" for d in (fr['divisors'][:3] or fr['neighbours'])]))
         paras.append({"title": f"What the sources say about {n}", "sentences": sent})
         # 4. three tests
         t = w["tests"]

@@ -24,6 +24,60 @@ STATUS_LABELS = {
 }
 
 
+# One-line meaning of each number Bullinger gives a chapter to, condensed from the opening of that chapter
+# in Number in Scripture (printed page given). Used to read numbers he does not discuss by their factors.
+MEANINGS = {
+    1: ("unity; primacy", 50), 2: ("difference; division; witness", 92), 3: ("Divine perfection; completeness", 107),
+    4: ("creation; the world", 123), 5: ("grace", 135), 6: ("man; human imperfection", 150),
+    7: ("spiritual perfection", 158), 8: ("resurrection; regeneration; a new beginning", 196),
+    9: ("finality; judgment", 235), 10: ("ordinal perfection; Divine order", 243),
+    11: ("disorder; disintegration", 251), 12: ("governmental perfection", 253), 13: ("rebellion; apostasy", 205),
+    14: ("a double measure of spiritual perfection", 256), 15: ("grace with Divine perfection", 257),
+    17: ("spiritual order (7 + 10)", 258), 19: ("Divine order connected with judgment", 262),
+    20: ("expectancy; waiting", 262), 22: ("disorganization; disintegration", 262),
+    24: ("heavenly government and worship", 264), 25: ("grace intensified (5 × 5)", 265),
+    27: ("Divine perfection intensified (3 × 3 × 3)", 265), 28: ("spiritual perfection with creation (4 × 7)", 265),
+    29: ("expectation with judgment (20 + 9)", 265), 30: ("Divine order; the right moment", 265),
+    31: ("Deity (El)", 265), 40: ("probation; trial; chastisement", 266), 42: ("Antichrist", 268),
+    50: ("jubilee; deliverance", 268), 51: ("Divine revelation", 269), 65: ("apostasy (Ephraim)", 269),
+    70: ("perfect spiritual order (7 × 10)", 270), 120: ("a Divinely appointed period of probation", 271),
+    153: ("the elect; the sons of God", 273), 200: ("insufficiency", 279), 390: ("Israel", 279),
+    400: ("a Divinely perfect period", 280), 430: ("the sojourning (Abraham to the Exodus)", 280),
+    490: ("seventy sevens", 280), 666: ("the number of man; Antichrist", 282),
+}
+FACTOR_RULE = ("Bullinger reads a number he does not discuss through its factors: “Fourteen, being a multiple of seven, "
+               "partakes of its significance” (p. 256); “Twenty-Eight is a multiple, and therefore has the significance "
+               "of seven” (p. 265). He also reads a number as one more or one less than another "
+               "(eleven as 10 + 1 and 12 \u2212 1, p. 251; twenty as 21 \u2212 1, p. 262).")
+
+
+def meaning_of(n: int) -> dict | None:
+    m = MEANINGS.get(n)
+    return {"number": n, "meaning": m[0], "page": m[1]} if m else None
+
+
+def factor_reading(n: int) -> dict:
+    """Apply Bullinger's factor rule to n. Interpretive: he states the rule, not its application to n."""
+    from core.numbers import factor_string
+    divs = [dict(meaning_of(d), quotient=n // d) for d in sorted(MEANINGS, reverse=True) if 1 < d < n and n % d == 0]
+    near = []
+    for d, rel in ((n - 1, "one more than"), (n + 1, "one less than")):
+        if d in MEANINGS:
+            near.append(dict(meaning_of(d), relation=rel))
+    if divs:
+        top = divs[:3]
+        headline = f"{n} = " + "; ".join(f"{d['number']} ({d['meaning']}) × {d['quotient']}" for d in top)
+    elif near:
+        headline = f"{n} is " + "; ".join(f"{x['relation']} {x['number']} ({x['meaning']})" for x in near)
+    else:
+        headline = (f"{n} is prime and has no factor Bullinger discusses" if n > 1 and factor_string(n) == str(n)
+                    else f"{n} has no factor Bullinger discusses")
+    return {"number": n, "factors": factor_string(n) if n > 1 else str(n), "divisors": divs, "neighbours": near,
+            "headline": headline, "rule": FACTOR_RULE, "kind": "interpretive",
+            "caution": ("This applies Bullinger's stated rule to a number he does not discuss. Nearly every number has "
+                        "small factors such as 2, 3 or 4, so the largest factor is the most specific reading.")}
+
+
 class SignificanceService:
     def __init__(self, db: Database):
         self.db = db
@@ -95,7 +149,7 @@ class SignificanceService:
             r["related_page_range"] = d.get("page_range") if d else None
         out["related"].sort(key=lambda r: (r["status"] != "source_stated", r["number"]))
         if not out["exact"] and not out["related"]:
-            out["notices"].append("No documented related interpretation either. No meaning is generated.")
+            out["notices"].append("No related number is documented either; see the reading by Bullinger's factor rule.")
         # Second documented source: Mahan, Palmoni (1863)
         pal = self.db[SIGNIFICANCE].find_one({"number": n, "source.key": "palmoni"}, {"content_hash": 0})
         out["palmoni"] = ({"statements": pal.get("statements", []), "passages": pal.get("passages", [])[:6],
@@ -103,6 +157,7 @@ class SignificanceService:
                            "source": pal.get("source"), "ocr_note": pal.get("ocr_note")} if pal else None)
         out["things_mentioned"] = {"bullinger": (doc or {}).get("things_mentioned", []),
                                    "palmoni": (pal or {}).get("things_mentioned", [])}
+        out["factor_reading"] = None if out["exact"] else factor_reading(n)
         out["same_value_words"] = list(self.db[WORDS].find(
             {"calc.total": n, "source.key": "strongs"},
             {"_id": 0, "lemma": 1, "transliteration": 1, "strongs": 1, "language": 1, "english_terms": 1}

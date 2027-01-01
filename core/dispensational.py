@@ -20,6 +20,7 @@ from collections import Counter, defaultdict
 from core.dispensations import (BOOK_NAMES, DISPENSATIONS, NT_START, SECTIONS, dispensation_of,
                                 parse_order, ref_of, section_of, table)
 from core.numbers import factor_string
+from core.significance import factor_reading
 from db import LEXOCC, VERSES, WORDS
 
 NA, TR = 1, 2
@@ -49,6 +50,7 @@ class DispensationService:
     def sig(self, n: int) -> dict:
         ch = self.an.chapter_ref(n) if n else None
         return {"number": n, "chapter": ch, "factors": factor_string(n) if n > 1 else None,
+                "reading": None if ch or not n else factor_reading(n)["headline"],
                 "divisors": [{"number": d["number"], "title": d["title"], "quotient": d["quotient"]}
                              for d in self.an.documented_divisors(n)][-4:] if n > 1 else []}
 
